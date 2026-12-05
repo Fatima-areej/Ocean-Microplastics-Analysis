@@ -1,7 +1,12 @@
 mapping,original_label,replacement_label,affected_record_count
+ocean,,Atlantic Ocean,2
+ocean,,Unkown,1387
+region,,Unkown,15766
 region,Barentsz Sea,Barents Sea,15
 region,Eastern China Sea,East China Sea,84
 region,The Coastal Waters of Southeast Alaska and British Columbia,Coastal Waters of Southeast Alaska and British Columbia,121
+subregion,,Unkown,27232
+country,,Unkown,17391
 country,Cayman Island,Cayman Islands,1
 country,Chagos Archipelago ,Chagos Archipelago,1
 country,Columbia,Colombia,14
@@ -9,6 +14,10 @@ country,Guatamala,Guatemala,1
 country,Saudia Arabia,Saudi Arabia,4
 country,USA,United States,29
 country,USA Virgin Islands,US Virgin Islands,1
+state,,Oregon,1
+state,,Texas,12
+state,,Unkown,18800
+beach_location,,Unkown,18111
 beach_location,	Nahulapa Beach,Nahulapa Beach,1
 beach_location,"13th Street Ocean City, MD ","13th Street Ocean City, MD",1
 beach_location,"71st Street Ocean City, MD ","71st Street Ocean City, MD",2
@@ -369,5 +378,12 @@ beach_location,tide pools ,tide pools,1
 beach_location,western Mississippi  shore,western Mississippi shore,1
 unit,pieces kg-1 d.w.,pieces/kg dry weight,580
 unit,pieces/10 mins,pieces/10 min,10615
+concentration_class,Very High,High,6
+concentration_class,Very High,Very Low,2
 organization,"Oceaneye Association,  Switzerland","Oceaneye Association, Switzerland",1145
 organization,"Universidad de Cuenca,  Ecuador","Universidad de Cuenca, Ecuador",47
+long_reference,"Alfaro?Núñez, A., D. Astorga, L. Cáceres?Farías, L. Bastidas, C. S. Villegas, K. C. Macay, J. H. Christensen. 2021. Microplastic pollution in seawater and marine organisms across the Tropical Eastern Pacific and Galápagos. Scientific Report 11, 6424. https://doi.org/10.1038/s41598-021-85939-3","Alfaro-Núñez, A., D. Astorga, L. Cáceres-Farías, L. Bastidas, C. S. Villegas, K. C. Macay, J. H. Christensen. 2021. Microplastic pollution in seawater and marine organisms across the Tropical Eastern Pacific and Galápagos. Scientific Report 11, 6424. https://doi.org/10.1038/s41598-021-85939-3",40
+long_reference,"Mistri, M., M. Scoponi, A. A. Sfriso, C. Munari, M. Curiotto, A. Sfriso, M. Orlando?Bonaca, L. Lipej. 2021. Microplastic Contamination in Protected Areas of the Gulf of Venice. Water, Air, and Soil Pollution 232, 379. https://doi.org/10.1007/s11270-021-05323-9","Mistri, M., M. Scoponi, A. A. Sfriso, C. Munari, M. Curiotto, A. Sfriso, M. Orlando-Bonaca, L. Lipej. 2021. Microplastic Contamination in Protected Areas of the Gulf of Venice. Water, Air, and Soil Pollution 232, 379. https://doi.org/10.1007/s11270-021-05323-9",19
+long_reference,"Reisser, J., J. Shaw, C. Wilcox, B.D. Hardesty, M. Proietti, M. Thums, et al. 2013. Marine Plastic Pollution in Waters around Australia: Characteristics, Concentrations, and Pathways. PLoS ONE 8(11): e80466. ","Reisser, J., J. Shaw, C. Wilcox, B.D. Hardesty, M. Proietti, M. Thums, et al. 2013. Marine Plastic Pollution in Waters around Australia: Characteristics, Concentrations, and Pathways. PLoS ONE 8(11): e80466.",171
+long_reference,"Suaria, G., V. Perold, J.R. Lee, F. Lebouard, S. Aliani, P.G. Ryan. 2020. Floating macro- and microplastics around the Southern Ocean: Results from the Antarctic Circumnavigation Expedition. Environment International, 136, 105494 ","Suaria, G., V. Perold, J.R. Lee, F. Lebouard, S. Aliani, P.G. Ryan. 2020. Floating macro- and microplastics around the Southern Ocean: Results from the Antarctic Circumnavigation Expedition. Environment International, 136, 105494",75
+long_reference,"Xu, S., L. Chen, K. Zhang, Y. Cao, Y. Ma, H. S. Chau, D. Tao, C. Wu, C. Li, P.K.S. Lam. 2022. Microplastic occurrence in the northern South China Sea, A case for Pre and Post cyclone analysis. Chemosphere 296, 133980. https://doi.org/10.1016/j.chemosphere.2022.133980. ","Xu, S., L. Chen, K. Zhang, Y. Cao, Y. Ma, H. S. Chau, D. Tao, C. Wu, C. Li, P.K.S. Lam. 2022. Microplastic occurrence in the northern South China Sea, A case for Pre and Post cyclone analysis. Chemosphere 296, 133980. https://doi.org/10.1016/j.chemosphere.2022.133980.",69

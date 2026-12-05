@@ -1,16 +1,16 @@
 marine_setting,unit,sampling_method,ncei_accession_number,short_reference,mesh_size_mm,water_sample_depth_m,sediment_sample_depth_m,records,numeric_eligible,class_eligible,named_beach_eligible,effort_eligible
-Beach,pieces/m3,Hand picking,280519,Seemungal et al. 2022,,,,18,18,18,18,0
+Beach,pieces/m3,Hand picking,280519,Seemungal et al. 2022,,,,18,0,0,18,0
 Beach,pieces/m3,Metal scoop,277996,Bancin et al. 2019,1.0,,,80,80,80,80,0
 Beach,pieces/m3,Metal scoop,277999,Kunz et al. 2016,0.038,,,8,8,8,8,0
-Beach,pieces/m3,Metal scoop,285699,Tanoiri et al. 2021,1.0,,0.2,1,1,1,0,0
-Beach,pieces/m3,Metal shovel,304891,Gonzalez-Curbelo et al. 2025,1.0,,0.05,14,14,14,14,0
-Beach,pieces/m3,Metal spoon,278059,"Bissen and Chawchai, 2020",0.0012,,,34,34,34,34,0
-Beach,pieces/m3,Metal spoon,278060,Thepwilai et al. 2021,0.0012,,,25,25,25,25,0
+Beach,pieces/m3,Metal scoop,285699,Tanoiri et al. 2021,1.0,,0.2,1,0,0,0,0
+Beach,pieces/m3,Metal shovel,304891,Gonzalez-Curbelo et al. 2025,1.0,,0.05,14,0,0,14,0
+Beach,pieces/m3,Metal spoon,278059,"Bissen and Chawchai, 2020",0.0012,,,34,0,0,34,0
+Beach,pieces/m3,Metal spoon,278060,Thepwilai et al. 2021,0.0012,,,25,0,0,25,0
 Beach,pieces/m3,Metal trowel,308031,Botterell et al. 2025,1.0,,0.02,208,208,208,208,0
-Beach,pieces/m3,PVC cylinder,278269,Cruz-Salas et al. 2022,1.13,,,39,39,39,39,0
-Beach,pieces/m3,PVC cylinder,278270,Alvarez-Zeferino et al. 2020,0.5,,,330,330,330,330,0
-Beach,pieces/m3,PVC cylinder,278270,Alvarez-Zeferino et al. 2020,1.13,,,1,1,1,1,0
-Beach,pieces/m3,Stainless steel spatula,290791,Lopez-Velazquez et al. 2024,0.1,,0.01,25,25,25,25,0
+Beach,pieces/m3,PVC cylinder,278269,Cruz-Salas et al. 2022,1.13,,,39,0,0,39,0
+Beach,pieces/m3,PVC cylinder,278270,Alvarez-Zeferino et al. 2020,0.5,,,330,0,0,330,0
+Beach,pieces/m3,PVC cylinder,278270,Alvarez-Zeferino et al. 2020,1.13,,,1,0,0,1,0
+Beach,pieces/m3,Stainless steel spatula,290791,Lopez-Velazquez et al. 2024,0.1,,0.01,25,0,0,25,0
 Beach,pieces/m3,Stainless steel spoon,277839,González-Hernández et al. 2020,1.0,,,50,50,50,50,0
 Beach,pieces/m3,Trowel,277997,Fatema et al. 2023,0.3,,,60,60,60,60,0
 Nurdle Patrol,pieces/10 min,Hand picking,259486,Tunnell et al. 2020,,,,4351,4351,4139,4075,4346

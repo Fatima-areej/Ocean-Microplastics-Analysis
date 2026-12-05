@@ -1,6 +1,6 @@
 # Ocean microplastics: Section 2 cleaning
 
-The main deliverable is `Ocean_Microplastics_Cleaning.ipynb`. It performs only data preparation and cleaning. The notebook is self-contained and saves executed tables, figures, audits, and one master cleaned CSV.
+The main deliverable is `Ocean_Microplastics_Cleaning.ipynb`. It performs only data preparation and cleaning. Both notebooks contain the same readable cleaning code, start from raw data and save current tables plus one master CSV. No new figures or reduction outputs are generated.
 
 ## Install and run
 
@@ -8,7 +8,7 @@ Tested with Python 3.14.6. From this project directory:
 
 ```powershell
 python -m pip install -r requirements.txt
-python -m notebook Ocean_Microplastics_Cleaning.ipynb
+python -m notebook Ocean_Microplastics_Cleaning_Simple.ipynb
 ```
 
 The first notebook cell executes `%pip install -q --disable-pip-version-check -r requirements.txt` in the active kernel's Python environment. Choose **Restart Kernel and Run All Cells**, then save. If installation upgrades an already imported package, restart and Run All again. Run from the project root. Output folders are created automatically. Versions are recorded in documentation/environment_versions.json.
@@ -37,11 +37,11 @@ Quality columns include `invalid_value_flag`, `depth_review_flag`, `outlier_revi
 
 Geographic filling uses exact unrounded decimal coordinate pairs, original-label donors, setting and known-parent compatibility, and a fixed-seed held-out evaluation gate. Conflicting or insufficiently validated candidates remain unresolved. Modern land boundaries are independently evaluated as review evidence only; offshore country and historical jurisdiction cannot be established from them. No nearest-location copying or EEZ inference is performed.
 
-Numeric imputation is actively evaluated for duration, mesh size, water/sediment/bottom depth and volunteer counts. The notebook compares study/protocol median and mean, exact-location median and a setting/method median baseline. Fixed-seed value and whole-location holdouts are excluded before computing statistics. MAE, median absolute error, coverage, donor counts and spread are exported in documentation/imputation_evaluation.csv and supporting tables. Application allows exact-location then same-study/protocol median estimates only with sufficient support, narrow spread and acceptable held-out error; no cross-study fallback is applied. Unkown never defines a physical location group.
+The prior, independently checked numeric-imputation evaluation is retained unchanged because all observed numeric/protocol inputs are unchanged. It compared study/protocol median and mean, exact-location median and a setting/method median baseline. Fixed-seed value and whole-location holdouts are excluded before computing statistics. MAE, median absolute error, coverage, donor counts and spread are exported in documentation/imputation_evaluation.csv and supporting tables. Those candidate application rules required sufficient support, narrow spread and acceptable held-out error; the current notebooks apply no imputation. Unkown never defines a physical location group.
 
 **No numeric estimate passes the application rules in this dataset.** Missing mesh/depth protocols have no within-study donors. Zero-duration records have no valid exact-location effort donors and study-level duration estimates have excessive spread/error. The recommended 10-minute Nurdle Patrol protocol does not prove actual elapsed time. audit/imputation_log.csv therefore has headers and zero applied-estimate rows. Candidate estimates remain review evidence, numeric_imputed_flag stays false and unsupported gaps stay missing. This is an evaluated rejection.
 
-The report follows headings 1-11, recording inspections, actual findings, methods/reasons, affected counts, examples, code references and unresolved issues. Remaining limits include incomplete geography, uncertain clock semantics, sparse effort, unverified nurdle calculations, uncertain source text and small/constant outlier groups. Scientific references and classification fields remain. No PCA, project predictive modeling, presentations or downstream explanatory visualization is performed.
+The detailed report retains the original 1-11 workflow narrative, with current results amended. The streamlined notebooks use descriptive headings and reuse verified decision/evaluation tables. Remaining limits include incomplete geography, uncertain clock semantics, sparse effort, unverified nurdle calculations, uncertain source text and small/constant outlier groups. Scientific references and classification fields remain. No PCA, project predictive modeling, presentations or downstream explanatory visualization is performed.
 
 ## Verified classification fixes and current analysis safeguards
 
@@ -71,7 +71,7 @@ The loader preserves string identifiers, parses the full timestamp without a tim
 
 ## Historical versus current evidence
 
-Folders named historical_pre_verification contain immutable pre-fix provenance, reports, notebook outputs and figures. Their older readiness failures/counts are historical. Root audit/documentation/evidence outputs and the single master CSV are regenerated for the current pipeline. audit/excluded_records.csv records any authorized exclusions; it is empty when authoritative evidence supports retention. The current independent readiness verdict is in documentation/cleaning_readiness_audit.md.
+Folders named historical_pre_verification contain immutable pre-fix provenance, reports, notebook outputs and figures. Their older readiness failures/counts are historical. Affected root CSV decisions, review tables and the master/visualization/support exports are regenerated. Existing PNGs are legacy evidence from the earlier workflow and are not current eligibility summaries. Unchanged geographic and rejected-imputation evaluations retain their valid original provenance. audit/excluded_records.csv records any authorized exclusions; it is empty when authoritative evidence supports retention. The current independent readiness verdict is in documentation/cleaning_readiness_audit.md.
 
 To reproduce both clean-kernel executions and then the independent audit, run these from the project root:
 
@@ -81,3 +81,16 @@ python -m scripts.audit_readiness
 ```
 
 The execution runner saves all notebook outputs and compares CSV hashes across two fresh kernels. The audit reads original/current/reference files, independently checks source matches, class membership, eligibility, cell changes, numeric preservation, donors, schema and outlier fences, and updates only the readiness report. It also verifies continuity of the unchanged imputation evidence against the historical independently audited artifacts. No reduction is run by either command.
+
+
+## Current source review
+
+The master has 29,075 rows and 75 columns; visualization_data.csv retains its agreed 34 columns and visualization_support.csv has 42 columns. The support file keeps sample_date, subregion, the original source class/range, and detailed review flags. Both exports join one-to-one on sample_id. Four date/time fields exactly reconstruct sample_date.
+
+Publisher-deposited Crossref author records verify damaged hyphens in 59 long references (audit/reviewed_text_corrections.csv). Original strings are retained in the cell audit. All 39 sampling methods remain distinct; no unverified alias was merged. Numeric-only beaches and 21 ambiguous country labels remain unchanged: 23 source-text cases in total.
+
+The 712 shared-endpoint assignments remain unresolved. Additionally, 487 Beach records across eight studies have area/dry-mass source units versus a portal volume label, without a verified conversion. Source values are retained; measurement_unit_review_flag is true and numeric_summary_eligible/class_summary_eligible are false. This is unresolved conversion evidence, not a finding that the numbers are incorrect. Use the 28,588 numeric-eligible or 27,876 class-eligible records only within coherent setting/study/protocol subsets. Never pool water and Beach because their unit strings match.
+
+NCEI metadata supplies periods for 95 of 96 accessions. There are 147 outside-period timestamps and seven records with unavailable period metadata: date_review_flag is true for 154 records. All timestamps remain unchanged; metadata may be stale. The input extraction date is undocumented, so no extraction cutoff was invented. Join support and review these cases before date-dependent analysis. possible_replicate_flag identifies 1,421 retained rows with repeated scientific attributes, not proven duplicate observations. numerical_source_review_flag identifies protocol/value candidates; a flag is not proof of invalidity.
+
+Use load_cleaned_csv(path, schema_path, allow_subset=True) for either visualization export; the full master uses the default strict schema. The loader validates nullable types and flags and blocks summary eligibility for unverified unit conversions. Normal reruns use cached source evidence offline. scripts/review_cleaning_sources.py optionally refreshes NCEI/Crossref evidence over the network; refreshes need review before adopting changed source periods. No numerical imputation, new record removal, winsorization or reduction was performed.

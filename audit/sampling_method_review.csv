@@ -1,0 +1,40 @@
+source_label,records,replacement_label,decision
+Neuston net,10719,Neuston net,retain distinct protocol; no verified alias
+Hand picking,10633,Hand picking,retain distinct protocol; no verified alias
+Manta net,3204,Manta net,retain distinct protocol; no verified alias
+Grab sample,1389,Grab sample,retain distinct protocol; no verified alias
+Pump,563,Pump,retain distinct protocol; no verified alias
+PVC cylinder,370,PVC cylinder,retain distinct protocol; no verified alias
+Intake seawater pump,284,Intake seawater pump,retain distinct protocol; no verified alias
+Plankton net,240,Plankton net,retain distinct protocol; no verified alias
+Metal trowel,208,Metal trowel,retain distinct protocol; no verified alias
+Van Dorn sampler,181,Van Dorn sampler,retain distinct protocol; no verified alias
+Metal spoon,145,Metal spoon,retain distinct protocol; no verified alias
+Megacorer,90,Megacorer,retain distinct protocol; no verified alias
+Metal scoop,89,Metal scoop,retain distinct protocol; no verified alias
+Niskin bottle,81,Niskin bottle,retain distinct protocol; no verified alias
+Stainless steel bucket,80,Stainless steel bucket,retain distinct protocol; no verified alias
+Shovel,72,Shovel,retain distinct protocol; no verified alias
+Van Veen grab,66,Van Veen grab,retain distinct protocol; no verified alias
+Trowel,60,Trowel,retain distinct protocol; no verified alias
+Stainless steel corer,58,Stainless steel corer,retain distinct protocol; no verified alias
+Aluminum bucket,57,Aluminum bucket,retain distinct protocol; no verified alias
+Stainless steel spoon,50,Stainless steel spoon,retain distinct protocol; no verified alias
+CTD rosette sampler,48,CTD rosette sampler,retain distinct protocol; no verified alias
+Ekman dredge,45,Ekman dredge,retain distinct protocol; no verified alias
+Steel bucket,43,Steel bucket,retain distinct protocol; no verified alias
+Remotely operated vehicle,40,Remotely operated vehicle,retain distinct protocol; no verified alias
+Petite Ponar benthic grab,36,Petite Ponar benthic grab,retain distinct protocol; no verified alias
+AVANI net,36,AVANI net,retain distinct protocol; no verified alias
+Bongo net,33,Bongo net,retain distinct protocol; no verified alias
+Stainless steel spatula,32,Stainless steel spatula,retain distinct protocol; no verified alias
+Sediment grab sampler,26,Sediment grab sampler,retain distinct protocol; no verified alias
+Stainless steel sampler,23,Stainless steel sampler,retain distinct protocol; no verified alias
+Day grab,17,Day grab,retain distinct protocol; no verified alias
+Metal shovel,14,Metal shovel,retain distinct protocol; no verified alias
+Ekman grab,10,Ekman grab,retain distinct protocol; no verified alias
+Shipek grab sampler,9,Shipek grab sampler,retain distinct protocol; no verified alias
+Kubiena box,7,Kubiena box,retain distinct protocol; no verified alias
+Box corer,7,Box corer,retain distinct protocol; no verified alias
+Surface water intake,5,Surface water intake,retain distinct protocol; no verified alias
+Glass jar,5,Glass jar,retain distinct protocol; no verified alias

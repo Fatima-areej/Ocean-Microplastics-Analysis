@@ -271,6 +271,38 @@
     {
       "name": "source_text_review_flag",
       "dtype": "boolean"
+    },
+    {
+      "name": "source_concentration_class",
+      "dtype": "string"
+    },
+    {
+      "name": "source_concentration_class_range",
+      "dtype": "string"
+    },
+    {
+      "name": "classification_boundary_ambiguous_flag",
+      "dtype": "boolean"
+    },
+    {
+      "name": "possible_replicate_flag",
+      "dtype": "boolean"
+    },
+    {
+      "name": "date_validation_status",
+      "dtype": "string"
+    },
+    {
+      "name": "date_review_flag",
+      "dtype": "boolean"
+    },
+    {
+      "name": "measurement_unit_review_flag",
+      "dtype": "boolean"
+    },
+    {
+      "name": "numerical_source_review_flag",
+      "dtype": "boolean"
     }
   ]
 }

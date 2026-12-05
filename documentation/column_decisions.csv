@@ -22,10 +22,10 @@ Collecting Time (min),retain as collecting_time_min,"retain source metadata, spa
 Standardized Nurdle  Amount,retain as standardized_nurdle_amount,"retain source metadata, sparse sampling information, or scientific measurement",375 source values; 18460 blanks,master cleaned CSV
 Microplastics Measurement,retain as microplastics_measurement,"retain source metadata, sparse sampling information, or scientific measurement",6584 source values; 10615 blanks,master cleaned CSV
 Unit,retain as unit,"retain source metadata, sparse sampling information, or scientific measurement",3 source values; 0 blanks,master cleaned CSV
-Concentration Class Range,retain as concentration_class_range,retain reported classification: >10 and >=10 coexist; threshold endpoints not fully derivable,20 source values; 0 blanks,master cleaned CSV
-Concentration Class,retain as concentration_class,retain reported classification: >10 and >=10 coexist; threshold endpoints not fully derivable,5 source values; 0 blanks,master cleaned CSV
+Concentration Class Range,retain as concentration_class_range,retain reported classification: >10 and >=10 coexist; threshold endpoints not fully derivable,20 source values; 0 blanks,raw labels in master source_concentration_class_range; reviewed corrected and masked analysis fields retained separately
+Concentration Class,retain as concentration_class,retain reported classification: >10 and >=10 coexist; threshold endpoints not fully derivable,5 source values; 0 blanks,raw labels in master source_concentration_class; reviewed corrected and masked analysis fields retained separately
 Short Reference,retain as short_reference,"retain source metadata, sparse sampling information, or scientific measurement",93 source values; 0 blanks,master cleaned CSV
-Long Reference,retain as long_reference,"retain source metadata, sparse sampling information, or scientific measurement",96 source values; 0 blanks,master cleaned CSV
+Long Reference,retain as long_reference,retain reference; repair only publisher-verified damaged author hyphens,59 corrected reference cells; see reviewed_text_corrections.csv,master long_reference; original values in cell_change_audit.csv and raw CSV
 DOI,retain as doi,"retain source metadata, sparse sampling information, or scientific measurement",96 source values; 0 blanks,master cleaned CSV
 Organization,retain as organization,"retain source metadata, sparse sampling information, or scientific measurement",68 source values; 0 blanks,master cleaned CSV
 Keywords,retain as keywords,"retain source metadata, sparse sampling information, or scientific measurement",65 source values; 1400 blanks,master cleaned CSV

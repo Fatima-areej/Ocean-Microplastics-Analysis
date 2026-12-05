@@ -8,7 +8,8 @@ import nbformat
 from scripts.cleaned_data import load_cleaned_csv, analysis_rows
 
 root=Path(__file__).resolve().parents[1]; output=root/'documentation/cleaning_readiness_audit.md'
-protected={p:hashlib.sha256(p.read_bytes()).hexdigest() for p in root.rglob('*') if p.is_file() and p!=output and not p.name.startswith('_')}
+validation_output=root/'documentation/validation_results.csv'
+protected={p:hashlib.sha256(p.read_bytes()).hexdigest() for p in root.rglob('*') if p.is_file() and p not in [output, validation_output] and not p.name.startswith('_')}
 read=lambda p:pd.read_csv(root/p,dtype='string',keep_default_na=False)
 raw=read('data/original_data.csv'); master=read('data/ocean_microplastics_cleaned.csv')
 rename={k:re.sub('[^a-z0-9]+','_',k.lower()).strip('_') for k in raw}
@@ -69,13 +70,17 @@ result('Eight evidence-supported class/range corrections',supported_edits,f'{len
 
 # separate implementation of literal NOAA membership, not the notebook decision table
 bounds={'Beach':[('Very Low',0,100,True),('Low',100,500,True),('Medium',500,30000,True),('High',30000,40000,True),('Very High',40000,None,False)],'Ocean sediment':[('Very Low',0,2,True),('Low',2,20,True),('Medium',20,150,True),('High',150,200,True),('Very High',200,None,False)],'Nurdle Patrol':[('Very Low',0,0,True),('Low',1,2,True),('Medium',2,40,True),('High',40,200,True),('Very High',200,None,False)],'Ocean water':[('Very Low',0,.0005,True),('Low',.0005,.005,True),('Medium',.005,1,True),('High',1,10,True),('Very High',10,None,True)]}
+unit_review_accessions={'278059','278060','278269','278270','280519','285699','290791','304891'}
+unit_review_ids=set(c.index[c.ncei_accession_number.isin(unit_review_accessions)])
 open_ids=[];class_errors=[];contradictions=[]
 for sid,row in c.iterrows():
     value=y['standardized_nurdle_amount' if row.marine_setting=='Nurdle Patrol' else 'microplastics_measurement'][sid]
     matches=[name for name,lo,hi,inclusive in bounds[row.marine_setting] if (value>=lo if inclusive else value>lo) and (hi is None or value<=hi)]
-    eligible=len(matches)==1 and matches[0]==row.concentration_class
+    unique_assignment=len(matches)==1 and matches[0]==row.concentration_class
+    eligible=unique_assignment and sid not in unit_review_ids
     if row.concentration_class not in matches:contradictions.append(sid)
-    if not eligible:open_ids.append(sid)
+    if len(matches)>1:open_ids.append(sid)
+    if row.classification_boundary_ambiguous_flag!=str(len(matches)>1):class_errors.append(sid)
     if row.class_summary_eligible!=str(eligible) or row.classification_review_flag!=str(not eligible) or (not eligible and (row.class_for_analysis!='' or row.class_range_for_analysis!='')) or (eligible and row.class_for_analysis!=row.concentration_class):class_errors.append(sid)
 result('No remaining substantive contradictions',not contradictions,f'Independently found {len(contradictions)} retained class/concentration contradictions.')
 review=read('audit/review_queue.csv');class_reviews=set(review.loc[review.field.eq('concentration_class'),'sample_id'])
@@ -96,6 +101,56 @@ result('Numeric values, physical rules and invalid durations',not physical and s
 dates=pd.to_datetime(c.sample_date,format='%Y-%m-%d %H:%M:%S');source_dates=pd.to_datetime(s.loc[c.index,'sample_date'],format='%m/%d/%Y %I:%M:%S %p')
 components=pd.to_datetime(c.sample_year+'-'+c.sample_month.str.zfill(2)+'-'+c.sample_day.str.zfill(2)+' '+c.sample_time,format='%Y-%m-%d %H:%M:%S')
 result('Dates reconstruct without timezone invention',dates.equals(source_dates) and dates.equals(components) and dates.dt.tz is None,'All full timestamps and components match source at second precision.')
+
+evidence=json.loads((folder/'cleaning_review_sources.json').read_text(encoding='utf-8'))
+periods={row['accession']:row for row in evidence['study_metadata']}
+date_status={}
+for sid in c.index:
+    period=periods[c.at[sid,'ncei_accession_number']]
+    day=dates[sid].strftime('%Y-%m-%d')
+    date_status[sid]=('source_period_unavailable' if not period.get('start') or not period.get('end') else
+                      'outside_metadata_period' if not period['start']<=day<=period['end'] else 'within_metadata_period')
+expected_date_status=pd.Series(date_status,dtype='string').reindex(c.index)
+date_ok=expected_date_status.equals(c.date_validation_status) and c.date_review_flag.eq('True').equals(expected_date_status.ne('within_metadata_period'))
+date_counts=expected_date_status.value_counts().to_dict()
+result('Source study periods and extraction cutoff',date_ok,f'{date_counts}; timestamps retained; metadata periods may be stale. Extraction date is undocumented, so an extraction-cutoff check cannot be established.',warning=True)
+
+text_rules=read('audit/reviewed_text_corrections.csv')
+author_names={row['doi']:{author['family'] for author in row['authors']} for row in evidence['publisher_deposited_authors']}
+hyphens={'Alfaro?N\u00fa\u00f1ez':'Alfaro-N\u00fa\u00f1ez','C\u00e1ceres?Far\u00edas':'C\u00e1ceres-Far\u00edas','Orlando?Bonaca':'Orlando-Bonaca'}
+text_ok=True; corrected_text_ids=set()
+for row in text_rules.itertuples():
+    doi=row.source_evidence.split('/works/')[-1]
+    replacement=row.original_value
+    for before,after in hyphens.items():
+        if before in replacement:
+            text_ok &= after in author_names[doi]
+            replacement=replacement.replace(before,after)
+    ids=s.index[s[row.field].eq(row.original_value)]
+    text_ok &= replacement==row.corrected_value and c.loc[ids,row.field].eq(replacement).all() and len(ids)==int(row.affected_records)
+    corrected_text_ids.update(ids)
+result('Publisher-verified damaged reference text',text_ok,f'{len(corrected_text_ids)} references corrected only at publisher-verified author hyphens; original text preserved in cell audit.')
+text_bad=c.country.isin(['Trinidad','Ascension','Svalbard and Jan Mayen Islands'])|c.beach_location.str.fullmatch(r'[+-]?(?:\d+(?:\.\d*)?|\.\d+)',na=False)
+for field in ['state','beach_location','organization','long_reference','keywords']:
+    text_bad |= c[field].str.contains(r'\ufffd|[A-Za-z\u00c0-\u00ff]\?[A-Za-z\u00c0-\u00ff]',regex=True,na=False)
+result('Unresolved source-text review flags',text_bad.equals(c.source_text_review_flag.eq('True')),f'{text_bad.sum()} unresolved source-text/country cases retained, including both numeric-only beach labels.',warning=bool(text_bad.any()))
+methods=s.sampling_method.str.strip().str.replace(r'\s+',' ',regex=True)
+hidden=[]
+for field in c.columns.intersection(s.columns):
+    for token in ['\u200b','\u200c','\u200d','\u2060','\ufeff','\ufffd']:
+        if c[field].str.contains(token,regex=False).any():hidden.append((field,repr(token)))
+result('Sampling method distinctions and hidden characters',c.sampling_method.equals(methods.loc[c.index]) and not hidden,f'{c.sampling_method.nunique()} distinct methods preserved; no unverified alias merge; hidden/problem characters remaining: {hidden}. Valid Unicode preserved.')
+repeated_fields=['sample_date','latitude','longitude','marine_setting','sampling_method','unit','microplastics_measurement','standardized_nurdle_amount']
+replicates=c.duplicated(repeated_fields,keep=False)
+repeated_log=read('audit/repeated_measurement_review.csv')
+result('Possible replicates retained with source IDs',replicates.eq(c.possible_replicate_flag.eq('True')).all() and set(c.index[replicates])==set(repeated_log.sample_id),f'{replicates.sum()} repeated-attribute records retained; different sample IDs alone do not prove independent observations or duplicates.',warning=bool(replicates.any()))
+
+unit_log=read('audit/measurement_unit_review.csv')
+unit_evidence_ok=set(unit_log.ncei_accession_number)==unit_review_accessions and all(any(token in periods[a]['description'] for token in ['pieces/m2','particles/m2','pieces/kg','MPs/kg']) for a in unit_review_accessions)
+unit_mask=c.index.isin(unit_review_ids)
+numeric_expected=pd.Series([pd.notna(y['standardized_nurdle_amount' if row.marine_setting=='Nurdle Patrol' else 'microplastics_measurement'][sid]) and sid not in unit_review_ids for sid,row in c.iterrows()],index=c.index)
+result('Unverified source-to-portal unit conversions withheld',unit_evidence_ok and c.measurement_unit_review_flag.eq('True').eq(pd.Series(unit_mask,index=c.index)).all() and c.numeric_summary_eligible.eq('True').eq(numeric_expected).all() and c.loc[list(unit_review_ids),'class_summary_eligible'].eq('False').all(),f'{len(unit_review_ids)} Beach records in {len(unit_review_accessions)} studies have source area/mass units versus portal volume units; conversion unresolved, numeric/class eligibility false, values retained.',warning=True)
+result('Original and analysis classifications remain distinct',c.source_concentration_class.equals(s.loc[c.index,'concentration_class']) and c.source_concentration_class_range.equals(s.loc[c.index,'concentration_class_range']),'Both source fields match the original strings; corrected source-derived labels remain separate from masked analysis labels.')
 
 aliases={'country':{'USA':'United States','Columbia':'Colombia','Guatamala':'Guatemala','Saudia Arabia':'Saudi Arabia','Cayman Island':'Cayman Islands','USA Virgin Islands':'US Virgin Islands'},'region':{'Eastern China Sea':'East China Sea','Barentsz Sea':'Barents Sea','The Coastal Waters of Southeast Alaska and British Columbia':'Coastal Waters of Southeast Alaska and British Columbia'}}
 geo_source={f:s[f].str.strip().str.replace(r'\s+',' ',regex=True).replace(aliases.get(f,{})) for f in geo}
@@ -138,6 +193,13 @@ for item in schema['columns']:
     elif kind=='boolean':schema_good &= typed[f].astype('string').equals(expected)
     elif f!='sample_date':schema_good &= typed[f].fillna('').equals(expected)
 result('Explicit schema roundtrip',schema_good and typed.sample_date.dt.tz is None and not any(f.startswith('Unnamed:') for f in typed),f'{len(c.columns)} columns; all values/types/booleans/IDs/missing markers match after explicit reload. Invalid boolean tokens are rejected, identifiers remain strings.')
+visual=load_cleaned_csv(root/'data/visualization_data.csv',root/'documentation/csv_schema.json',allow_subset=True)
+support=load_cleaned_csv(root/'data/visualization_support.csv',root/'documentation/csv_schema.json',allow_subset=True)
+joined=visual.merge(support,on='sample_id',validate='one_to_one')
+join_ok=visual.sample_id.equals(typed.sample_id) and support.sample_id.equals(typed.sample_id)
+try:pd.testing.assert_frame_equal(joined[typed.columns],typed)
+except AssertionError:join_ok=False
+result('Visualization/support schema and exact one-to-one join',join_ok and len(visual.columns)==34 and 'sample_date' not in visual and 'subregion' not in visual and {'sample_date','subregion'}.issubset(support),f'Master {typed.shape}, visualization {visual.shape}, support {support.shape}; all values and nullable types reconstruct exactly.')
 guarded=0
 for kwargs in [{'marine_setting':'Ocean water','unit':'pieces/10 min','sampling_method':'Manta net','accession_number':'x','short_reference':'x','purpose':'class','protocol':{f:None for f in ['mesh_size_mm','water_sample_depth_m','sediment_sample_depth_m']}}, {'marine_setting':'Ocean water','unit':'pieces/m3','sampling_method':'Manta net','accession_number':'x','short_reference':'x','purpose':'class','protocol':{}}]:
     try:analysis_rows(typed,**kwargs)
@@ -157,27 +219,24 @@ result('Execution and current reproducibility',all(v.execution_count is not None
 eligibility=pd.DataFrame([{'purpose':purpose,'eligible':int(c[field].eq('True').sum()),'not_eligible':int(c[field].eq('False').sum())} for purpose,field in [('numeric','numeric_summary_eligible'),('class','class_summary_eligible'),('named_beach','named_beach_summary_eligible'),('effort','effort_summary_eligible')]])
 open_by_setting=c.loc[open_ids].groupby('marine_setting').size().rename('unresolved_shared_endpoints').reset_index()
 decision='NEEDS CLEANING FIXES' if any(v['status']=='FAIL' for v in checks) else 'READY WITH CONDITIONS'
-text=['# Independent cleaning readiness audit — current verified pipeline',f'**Final decision: {decision}.** Audited 2026-12-05 after implementing source-backed classification corrections and analysis safeguards. Current outputs retain {len(c):,} records; excluded {len(excluded)}. Original CSV remains unchanged. No aggregation, sampling or PCA was run.',
-'## Current versus historical evidence','This report supersedes the pre-verification failures. Historical audits, provenance, notebook outputs and figures are explicitly archived under historical_pre_verification/. Their two unreviewed contradictions describe the former pipeline, not the current verified records. Current root outputs were regenerated by the notebook; no output CSV was manually patched.',
-'## Independent check results',table(pd.DataFrame(checks)),
-'## Authoritative investigation and supported corrections',table(pd.DataFrame(source_results)),'The original BODC dataset (version 1; UK Open Government Licence v3; DOI https://doi.org/10.5285/2d63df35-b445-7964-e063-55d1a68be8a3) independently verifies genuine zeros at both sites. Exact decimal coordinates, calendar date, country and normalized beach identity match ten subsamples per site. All counts are zero, all sand volumes positive, and reported beach totals/averages zero. Fifty year-only dates at other BODC sites were not converted into invented full dates or used as full-date matches. Cached metadata/data hashes and attribution are in reference_data/source_verification/.',
-'NOAA definitions (https://www.ncei.noaa.gov/products/microplastics/help) place Beach zero in Very Low, 0–100. The original zero measurements are retained; only the two erroneous class/range pairs are corrected. The same definitions use strict top thresholds for Beach, sediment and Nurdle Patrol, so the six equality records become High in the published High intervals. No > symbol is changed to >=. These are supported resolutions, not guessed concentrations or blanket endpoint rules.',
-table(read('audit/classification_corrections.csv')[['sample_id','field','original_value','corrected_value']]),
-'## Row disposition',f'{len(s):,} original = {len(c):,} retained + {len(excluded)} excluded. Evidence resolved both contradictions; **excluded IDs: none**. The user-authorized fallback exclusion was not needed. audit/excluded_records.csv is intentionally header-only; source_verification_results.csv records the supported retention decisions. Raw data and original erroneous labels remain preserved in the original CSV and correction audit.',
-'## Unresolved endpoints remain unresolved',f'{len(open_ids)} other records sit at interior boundaries shared by adjacent published ranges. Their source labels are preserved and review queued, classification_review_flag is true, class_summary_eligible is false, and class_for_analysis/class_range_for_analysis are missing. Flags do not resolve these cases. No remaining source class is substantively outside every compatible published range. Class summaries must disclose withheld counts and use safe analysis columns, not blindly group the source concentration_class.',table(open_by_setting),table(eligibility),
-'## Scientific values, geography and missingness','Only six source zero-minute durations are cleared to missing. No pollution concentration, standardized nurdle amount, plausible extreme or valid measured numeric is changed. No rejected imputation candidate is applied. The 15 geographic fills still use agreeing originally recorded donors and compatible context; all original recorded labels remain preserved after reviewed aliases. Unkown remains the user-selected Unknown marker and is counted as unresolved; Not Applicable stays distinct. Geographic conflicts and unresolved source text remain in current audit/review artifacts. The two numeric-only beach labels (0259486-0008357 and 0259486-0008525) are withheld from named-beach eligibility. Named-beach eligibility means a source-labelled site not known to be invalid; it is not independent gazetteer certification of every name.',table(pd.DataFrame(missing)),
-'## Explicit loading schema','Use scripts/cleaned_data.py load_cleaned_csv with documentation/csv_schema.json. Identifiers load as strings, full timestamps use an explicit format without timezone conversion, counts/date parts use nullable Int64, measurements nullable Float64, and boolean flags/eligibility fields use validated nullable boolean types. Every saved value was compared after schema reload. analysis_rows requires setting, matching unit, method, accession, reference and explicit mesh/depth criteria; it selects eligible rows only, without reduction. Unknown protocol metadata remain a comparability limitation, not evidence of identical sampling.',
-'## Readiness by intended use',
-'### Numerical summaries — READY WITH CONDITIONS','Valid amounts are available in their own setting/unit systems. Keep Ocean water, Beach, Ocean sediment and Nurdle Patrol separate even where units match. Within-setting source study/method/mesh/depth context remains necessary. Numeric values of unresolved-class records remain usable when otherwise valid. Effort-dependent summaries must use effort_summary_eligible and disclose the six missing invalid durations; standardized nurdle amounts are not recalculated.',
-'### Class-based summaries — READY WITH CONDITIONS for the safe eligible subset','Use class_summary_eligible plus class_for_analysis/class_range_for_analysis. The eight questioned records now have supported unique assignments. Other shared endpoints remain withheld; show their counts by setting, rather than inventing a cutoff or calling them resolved. Unfiltered source-class summaries remain NOT READY for unambiguous comparisons.',
-'### Aggregation — READY WITH CONDITIONS','Use coherent setting, unit, study and protocol partitions; count observed, zero, missing, withheld and inferred support. Do not merge different measurement systems, average Unkown as a location, equate it with Not Applicable or group ambiguous numeric-only beach labels as verified beaches. Diagnostic subset counts were generated, but no aggregation of scientific results was performed.',
-'### Sampling — READY WITH CONDITIONS','Keys and row provenance are ready. Design later sampling around setting/unit/study imbalance, time and repeated spatial clusters; retain rare strata and weights when inference needs them. A uniform archive-row sample is not a probability sample of global pollution. No sampling was performed.',
-'### PCA — NOT READY as a pooled global matrix; optional after a justified design','Later PCA requires a coherent subset, scientifically meaningful nonconstant features, a defensible missing-data population/plan, suitable skew transformations and scaling. Candidate scientific features may be concentration plus relevant mesh/depth within water/beach/sediment protocols, or standardized nurdle amount plus valid duration/volunteer effort within Nurdle Patrol. Protocol design values can be constant or confounded by study; PCA may offer little useful reduction. Exclude identifiers, transect/position codes, source/analysis class labels, status/eligibility/review flags and redundant date components by default. Do not insert raw global degree coordinates without a spatial design, or fill unmeasured pollution with zero. No numeric imputation exists in this master; future estimates require independent validation and retained flags. PCA generally centers but does not automatically standardize all units (https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html). No PCA was run.',
-'## Remaining conditions and limitations','The 712 shared-endpoint cases are not falsely marked resolved; use the actual current count above if the input changes. Source-label agreement is not geographic truth. Modern land boundaries do not resolve offshore/historical jurisdiction. Clock semantics and standardized nurdle calculations remain uncertain. Sparse missing protocols cannot be recovered by unsupported medians. Small/constant outlier groups remain unassessed; plausible extremes remain retained. These are explicit scope/analysis conditions, not invented completeness. No further unhandled substantive contradiction was found in current retained values.',
-f'**Final verdict: {decision}.** Supported corrections are implemented in the pipeline and saved data; all independent safety checks pass subject to explicitly unresolved/withheld classifications and method-specific analysis conditions.']
-text=[part.replace('The 712 shared-endpoint cases',f'The {len(open_ids)} shared-endpoint cases') for part in text]
+text = [
+    '# Independent cleaning readiness audit',
+    f'**Decision: {decision}.** {len(s):,} original = {len(c):,} retained + {len(excluded)} excluded. Audited 2026-12-05 from saved original, master, source caches and audit tables. No reduction performed.',
+    'Existing source-backed classification corrections remain verified against original BODC subsamples and archived NOAA definitions. Original classifications are now explicit source columns; analysis classes remain separately masked. No scientific measurement was changed except the six documented invalid zero-minute durations cleared to missing.',
+    table(pd.DataFrame(checks)),
+    f'{len(corrected_text_ids)} references have verified author-hyphen repairs, with original strings and publisher-deposited evidence. {len(open_ids)} shared endpoints remain unresolved. {len(unit_review_ids)} Beach rows have unverified source area/mass-to-portal volume conversions; retained values and source classes are not corrected by guessing. Both eligibility fields are false for these rows.',
+    f'Date status: {date_counts}. Metadata-period discrepancies may reflect stale accession metadata, not erroneous timestamps. All full timestamps remain unchanged. No documented extraction date was found; that cutoff cannot be verified. Date-dependent analyses must review date_review_flag.',
+    table(eligibility),
+    'Remaining missingness and Unknown counts are in current_missingness.csv; field-specific treatments are in missing_value_decisions.csv. No imputation was applied. Unkown remains unresolved, distinct from Not Applicable. Geographic conflicts, numeric-only beaches and source-label ambiguity remain review cases. All exact-coordinate fills still have original donors.',
+    '**Numerical summaries / later aggregation: READY WITH CONDITIONS.** Use numeric_summary_eligible, one setting/unit/study/method/protocol and original observed measurements. The unit-review rows are withheld pending conversion verification. Effort requires effort_summary_eligible. Outliers remain retained and require disclosure, not automatic capping.',
+    '**Class summaries: READY WITH CONDITIONS for eligible rows only.** Use class_for_analysis and class_summary_eligible. Shared endpoints and unverified conversions remain withheld. A source classification or a review flag does not establish an unambiguous assignment.',
+    '**Later sampling: READY WITH CONDITIONS.** Resolve the intended population and study/time/site clustering, retain possible replicates unless source evidence proves duplication, and review date flags before temporal stratification. An archive-row sample would not by itself represent global pollution.',
+    '**Pooled global PCA: NOT READY.** A later coherent subset needs scientifically meaningful nonconstant features, a missing-data plan, transformations and scaling. Do not include IDs, redundant date components, class/status/eligibility fields or unrelated measurement systems. No sampling, aggregation or PCA was executed.',
+    'The archived historical_pre_verification results and older PNGs are legacy evidence. Current tables and typed CSVs govern current eligibility; this audit does not create figures or a new report.',
+]
 output.write_text('\n\n'.join(text)+'\n',encoding='utf-8')
 changed=[str(p.relative_to(root)) for p,h in protected.items() if not p.exists() or hashlib.sha256(p.read_bytes()).hexdigest()!=h]
 assert not changed,changed
 with output.open('a',encoding='utf-8') as handle:handle.write(f'\nRead-only re-audit: {len(protected)} protected current/historical artifacts kept identical hashes. Only this report was updated by the audit.\n')
 print(json.dumps({'verdict':decision,'retained':len(c),'excluded':len(excluded),'correction_cells':len(correction_log),'unresolved_classifications':len(open_ids),'checks':checks},indent=2))
+assert not any(row['status']=='FAIL' for row in checks), [row for row in checks if row['status']=='FAIL']
