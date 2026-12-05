@@ -1,0 +1,44 @@
+marine_setting,sampling_method,unit,records
+Beach,Hand picking,pieces/m3,18
+Beach,Metal scoop,pieces/m3,89
+Beach,Metal shovel,pieces/m3,14
+Beach,Metal spoon,pieces/m3,59
+Beach,Metal trowel,pieces/m3,208
+Beach,PVC cylinder,pieces/m3,370
+Beach,Stainless steel spatula,pieces/m3,25
+Beach,Stainless steel spoon,pieces/m3,50
+Beach,Trowel,pieces/m3,60
+Nurdle Patrol,Hand picking,pieces/10 mins,10615
+Ocean sediment,Box corer,pieces kg-1 d.w.,7
+Ocean sediment,Day grab,pieces kg-1 d.w.,17
+Ocean sediment,Ekman dredge,pieces kg-1 d.w.,45
+Ocean sediment,Ekman grab,pieces kg-1 d.w.,10
+Ocean sediment,Glass jar,pieces kg-1 d.w.,4
+Ocean sediment,Kubiena box,pieces kg-1 d.w.,7
+Ocean sediment,Megacorer,pieces kg-1 d.w.,90
+Ocean sediment,Metal spoon,pieces kg-1 d.w.,86
+Ocean sediment,Petite Ponar benthic grab,pieces kg-1 d.w.,36
+Ocean sediment,Remotely operated vehicle,pieces kg-1 d.w.,40
+Ocean sediment,Sediment grab sampler,pieces kg-1 d.w.,26
+Ocean sediment,Shipek grab sampler,pieces kg-1 d.w.,9
+Ocean sediment,Shovel,pieces kg-1 d.w.,72
+Ocean sediment,Stainless steel corer,pieces kg-1 d.w.,58
+Ocean sediment,Stainless steel spatula,pieces kg-1 d.w.,7
+Ocean sediment,Van Veen grab,pieces kg-1 d.w.,66
+Ocean water,AVANI net,pieces/m3,36
+Ocean water,Aluminum bucket,pieces/m3,57
+Ocean water,Bongo net,pieces/m3,33
+Ocean water,CTD rosette sampler,pieces/m3,48
+Ocean water,Glass jar,pieces/m3,1
+Ocean water,Grab sample,pieces/m3,1389
+Ocean water,Intake seawater pump,pieces/m3,284
+Ocean water,Manta net,pieces/m3,3204
+Ocean water,Neuston net,pieces/m3,10719
+Ocean water,Niskin bottle,pieces/m3,81
+Ocean water,Plankton net,pieces/m3,240
+Ocean water,Pump,pieces/m3,563
+Ocean water,Stainless steel bucket,pieces/m3,80
+Ocean water,Stainless steel sampler,pieces/m3,23
+Ocean water,Steel bucket,pieces/m3,43
+Ocean water,Surface water intake,pieces/m3,5
+Ocean water,Van Dorn sampler,pieces/m3,181

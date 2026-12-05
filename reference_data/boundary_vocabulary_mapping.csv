@@ -1,0 +1,259 @@
+admin,name,iso_a3,geometry_valid,antimeridian_risk,dataset_label,mapping_status
+Indonesia,Indonesia,IDN,True,False,,unmapped
+Malaysia,Malaysia,MYS,True,False,Malaysia,reviewed name mapping
+Chile,Chile,CHL,True,False,Chile,reviewed name mapping
+Bolivia,Bolivia,BOL,True,False,,unmapped
+Peru,Peru,PER,True,False,,unmapped
+Argentina,Argentina,ARG,True,False,,unmapped
+Dhekelia Sovereign Base Area,Dhekelia,ESB,True,False,,unmapped
+Cyprus,Cyprus,CYP,True,False,Cyprus,reviewed name mapping
+India,India,IND,True,False,India,reviewed name mapping
+China,China,CHN,True,False,,unmapped
+Israel,Israel,ISR,True,False,Israel,reviewed name mapping
+Palestine,Palestine,PSX,True,False,,unmapped
+Lebanon,Lebanon,LBN,True,False,,unmapped
+Ethiopia,Ethiopia,ETH,True,False,Ethiopia,reviewed name mapping
+South Sudan,S. Sudan,SDS,True,False,,unmapped
+Somalia,Somalia,SOM,True,False,,unmapped
+Kenya,Kenya,KEN,True,False,Kenya,reviewed name mapping
+Malawi,Malawi,MWI,True,False,,unmapped
+United Republic of Tanzania,Tanzania,TZA,True,False,Tanzania,reviewed name mapping
+Syria,Syria,SYR,True,False,,unmapped
+Somaliland,Somaliland,SOL,True,False,,unmapped
+France,France,FRA,True,False,France,reviewed name mapping
+Suriname,Suriname,SUR,True,False,,unmapped
+Guyana,Guyana,GUY,True,False,,unmapped
+South Korea,South Korea,KOR,True,False,,unmapped
+North Korea,North Korea,PRK,True,False,,unmapped
+Morocco,Morocco,MAR,True,False,,unmapped
+Western Sahara,W. Sahara,SAH,True,False,,unmapped
+Costa Rica,Costa Rica,CRI,True,False,Costa Rica,reviewed name mapping
+Nicaragua,Nicaragua,NIC,True,False,Nicaragua,reviewed name mapping
+Republic of the Congo,Congo,COG,True,False,Congo,reviewed name mapping
+Democratic Republic of the Congo,Dem. Rep. Congo,COD,True,False,,unmapped
+Bhutan,Bhutan,BTN,True,False,,unmapped
+Ukraine,Ukraine,UKR,True,False,,unmapped
+Belarus,Belarus,BLR,True,False,,unmapped
+Namibia,Namibia,NAM,True,False,Namibia,reviewed name mapping
+South Africa,South Africa,ZAF,True,False,South Africa,reviewed name mapping
+Saint Martin,St-Martin,MAF,True,False,,unmapped
+Sint Maarten,Sint Maarten,SXM,True,False,,unmapped
+Oman,Oman,OMN,True,False,Oman,reviewed name mapping
+Uzbekistan,Uzbekistan,UZB,True,False,,unmapped
+Kazakhstan,Kazakhstan,KAZ,True,False,,unmapped
+Tajikistan,Tajikistan,TJK,True,False,,unmapped
+Lithuania,Lithuania,LTU,True,False,,unmapped
+Brazil,Brazil,BRA,True,False,Brazil,reviewed name mapping
+Uruguay,Uruguay,URY,True,False,,unmapped
+Mongolia,Mongolia,MNG,True,False,,unmapped
+Russia,Russia,RUS,True,False,,unmapped
+Czechia,Czechia,CZE,True,False,,unmapped
+Germany,Germany,DEU,True,False,Germany,reviewed name mapping
+Estonia,Estonia,EST,True,False,,unmapped
+Latvia,Latvia,LVA,True,False,,unmapped
+Norway,Norway,NOR,True,False,,unmapped
+Sweden,Sweden,SWE,True,False,,unmapped
+Finland,Finland,FIN,True,False,,unmapped
+Vietnam,Vietnam,VNM,True,False,,unmapped
+Cambodia,Cambodia,KHM,True,False,,unmapped
+Luxembourg,Luxembourg,LUX,True,False,,unmapped
+United Arab Emirates,United Arab Emirates,ARE,True,False,United Arab Emirates,reviewed name mapping
+Belgium,Belgium,BEL,True,False,,unmapped
+Georgia,Georgia,GEO,True,False,,unmapped
+North Macedonia,North Macedonia,MKD,True,False,,unmapped
+Albania,Albania,ALB,True,False,Albania,reviewed name mapping
+Azerbaijan,Azerbaijan,AZE,True,False,,unmapped
+Kosovo,Kosovo,KOS,True,False,,unmapped
+Turkey,Turkey,TUR,True,False,Turkey,reviewed name mapping
+Spain,Spain,ESP,True,False,Spain,reviewed name mapping
+Laos,Laos,LAO,True,False,,unmapped
+Kyrgyzstan,Kyrgyzstan,KGZ,True,False,,unmapped
+Armenia,Armenia,ARM,True,False,,unmapped
+Denmark,Denmark,DNK,True,False,,unmapped
+Libya,Libya,LBY,True,False,,unmapped
+Tunisia,Tunisia,TUN,True,False,,unmapped
+Romania,Romania,ROU,True,False,,unmapped
+Hungary,Hungary,HUN,True,False,,unmapped
+Slovakia,Slovakia,SVK,True,False,,unmapped
+Poland,Poland,POL,True,False,,unmapped
+Ireland,Ireland,IRL,True,False,Ireland,reviewed name mapping
+United Kingdom,United Kingdom,GBR,True,False,United Kingdom,reviewed name mapping
+Greece,Greece,GRC,True,False,Greece,reviewed name mapping
+Zambia,Zambia,ZMB,True,False,,unmapped
+Sierra Leone,Sierra Leone,SLE,True,False,,unmapped
+Guinea,Guinea,GIN,True,False,,unmapped
+Liberia,Liberia,LBR,True,False,,unmapped
+Central African Republic,Central African Rep.,CAF,True,False,,unmapped
+Sudan,Sudan,SDN,True,False,,unmapped
+Djibouti,Djibouti,DJI,True,False,,unmapped
+Eritrea,Eritrea,ERI,True,False,,unmapped
+Austria,Austria,AUT,True,False,,unmapped
+Iraq,Iraq,IRQ,True,False,,unmapped
+Italy,Italy,ITA,True,False,Italy,reviewed name mapping
+Switzerland,Switzerland,CHE,True,False,,unmapped
+Iran,Iran,IRN,True,False,,unmapped
+Netherlands,Netherlands,NLD,True,False,,unmapped
+Liechtenstein,Liechtenstein,LIE,True,False,,unmapped
+Ivory Coast,Côte d'Ivoire,CIV,True,False,,unmapped
+Republic of Serbia,Serbia,SRB,True,False,,unmapped
+Mali,Mali,MLI,True,False,,unmapped
+Senegal,Senegal,SEN,True,False,Senegal,reviewed name mapping
+Nigeria,Nigeria,NGA,True,False,Nigeria,reviewed name mapping
+Benin,Benin,BEN,True,False,,unmapped
+Angola,Angola,AGO,True,False,,unmapped
+Croatia,Croatia,HRV,True,False,,unmapped
+Slovenia,Slovenia,SVN,True,False,,unmapped
+Qatar,Qatar,QAT,True,False,,unmapped
+Saudi Arabia,Saudi Arabia,SAU,True,False,Saudi Arabia,reviewed name mapping
+Botswana,Botswana,BWA,True,False,,unmapped
+Zimbabwe,Zimbabwe,ZWE,True,False,,unmapped
+Pakistan,Pakistan,PAK,True,False,,unmapped
+Bulgaria,Bulgaria,BGR,True,False,,unmapped
+Thailand,Thailand,THA,True,False,Thailand,reviewed name mapping
+San Marino,San Marino,SMR,True,False,,unmapped
+Haiti,Haiti,HTI,True,False,,unmapped
+Dominican Republic,Dominican Rep.,DOM,True,False,Dominican Republic,reviewed name mapping
+Chad,Chad,TCD,True,False,,unmapped
+Kuwait,Kuwait,KWT,True,False,,unmapped
+El Salvador,El Salvador,SLV,True,False,,unmapped
+Guatemala,Guatemala,GTM,True,False,Guatemala,reviewed name mapping
+East Timor,Timor-Leste,TLS,True,False,,unmapped
+Brunei,Brunei,BRN,True,False,,unmapped
+Monaco,Monaco,MCO,True,False,,unmapped
+Algeria,Algeria,DZA,True,False,,unmapped
+Mozambique,Mozambique,MOZ,True,False,Mozambique,reviewed name mapping
+eSwatini,eSwatini,SWZ,True,False,,unmapped
+Burundi,Burundi,BDI,True,False,,unmapped
+Rwanda,Rwanda,RWA,True,False,,unmapped
+Myanmar,Myanmar,MMR,True,False,,unmapped
+Bangladesh,Bangladesh,BGD,True,False,Bangladesh,reviewed name mapping
+Andorra,Andorra,AND,True,False,,unmapped
+Afghanistan,Afghanistan,AFG,True,False,,unmapped
+Montenegro,Montenegro,MNE,True,False,,unmapped
+Bosnia and Herzegovina,Bosnia and Herz.,BIH,True,False,,unmapped
+Uganda,Uganda,UGA,True,False,,unmapped
+US Naval Base Guantanamo Bay,USNB Guantanamo Bay,USG,True,False,,unmapped
+Cuba,Cuba,CUB,True,False,Cuba,reviewed name mapping
+Honduras,Honduras,HND,True,False,,unmapped
+Ecuador,Ecuador,ECU,True,False,Ecuador,reviewed name mapping
+Colombia,Colombia,COL,True,False,Colombia,reviewed name mapping
+Paraguay,Paraguay,PRY,True,False,,unmapped
+Brazilian Island,Brazilian I.,BRI,True,False,,unmapped
+Portugal,Portugal,PRT,True,False,Portugal,reviewed name mapping
+Moldova,Moldova,MDA,True,False,,unmapped
+Turkmenistan,Turkmenistan,TKM,True,False,,unmapped
+Jordan,Jordan,JOR,True,False,,unmapped
+Nepal,Nepal,NPL,True,False,,unmapped
+Lesotho,Lesotho,LSO,True,False,,unmapped
+Cameroon,Cameroon,CMR,True,False,,unmapped
+Gabon,Gabon,GAB,True,False,Gabon,reviewed name mapping
+Niger,Niger,NER,True,False,,unmapped
+Burkina Faso,Burkina Faso,BFA,True,False,,unmapped
+Togo,Togo,TGO,True,False,,unmapped
+Ghana,Ghana,GHA,True,False,Ghana,reviewed name mapping
+Guinea-Bissau,Guinea-Bissau,GNB,True,False,Guinea-Bissau,reviewed name mapping
+Gibraltar,Gibraltar,GIB,True,False,,unmapped
+United States of America,United States of America,USA,True,False,United States,reviewed name mapping
+Canada,Canada,CAN,True,False,Canada,reviewed name mapping
+Mexico,Mexico,MEX,True,False,Mexico,reviewed name mapping
+Belize,Belize,BLZ,True,False,Belize,reviewed name mapping
+Panama,Panama,PAN,True,False,Panama,reviewed name mapping
+Venezuela,Venezuela,VEN,True,False,,unmapped
+Papua New Guinea,Papua New Guinea,PNG,True,False,,unmapped
+Egypt,Egypt,EGY,False,False,,unmapped
+Yemen,Yemen,YEM,True,False,,unmapped
+Mauritania,Mauritania,MRT,True,False,,unmapped
+Equatorial Guinea,Eq. Guinea,GNQ,True,False,Equatorial Guinea,reviewed name mapping
+Gambia,Gambia,GMB,True,False,,unmapped
+Hong Kong S.A.R.,Hong Kong,HKG,True,False,,unmapped
+Vatican,Vatican,VAT,True,False,,unmapped
+Northern Cyprus,N. Cyprus,CYN,True,False,,unmapped
+Cyprus No Mans Area,Cyprus U.N. Buffer Zone,CNM,True,False,,unmapped
+Siachen Glacier,Siachen Glacier,KAS,True,False,,unmapped
+Baykonur Cosmodrome,Baikonur,KAB,True,False,,unmapped
+Akrotiri Sovereign Base Area,Akrotiri,WSB,True,False,,unmapped
+Southern Patagonian Ice Field,Southern Patagonian Ice Field,SPI,True,False,,unmapped
+Bir Tawil,Bir Tawil,BRT,True,False,,unmapped
+Antarctica,Antarctica,ATA,True,True,,unmapped
+Australia,Australia,AUS,True,False,Australia,reviewed name mapping
+Greenland,Greenland,GRL,True,False,,unmapped
+Fiji,Fiji,FJI,True,False,Fiji,reviewed name mapping
+New Zealand,New Zealand,NZL,True,False,New Zealand,reviewed name mapping
+New Caledonia,New Caledonia,NCL,True,False,New Caledonia,reviewed name mapping
+Madagascar,Madagascar,MDG,True,False,,unmapped
+Philippines,Philippines,PHL,True,False,,unmapped
+Sri Lanka,Sri Lanka,LKA,True,False,Sri Lanka,reviewed name mapping
+Curaçao,Curaçao,CUW,True,False,,unmapped
+Aruba,Aruba,ABW,True,False,,unmapped
+The Bahamas,Bahamas,BHS,True,False,,unmapped
+Turks and Caicos Islands,Turks and Caicos Is.,TCA,True,False,,unmapped
+Taiwan,Taiwan,TWN,True,False,Taiwan,reviewed name mapping
+Japan,Japan,JPN,True,False,Japan,reviewed name mapping
+Saint Pierre and Miquelon,St. Pierre and Miquelon,SPM,True,False,,unmapped
+Iceland,Iceland,ISL,True,False,,unmapped
+Pitcairn Islands,Pitcairn Is.,PCN,True,False,,unmapped
+French Polynesia,Fr. Polynesia,PYF,True,False,,unmapped
+French Southern and Antarctic Lands,Fr. S. Antarctic Lands,ATF,True,False,,unmapped
+Seychelles,Seychelles,SYC,True,False,Seychelles,reviewed name mapping
+Kiribati,Kiribati,KIR,True,False,,unmapped
+Marshall Islands,Marshall Is.,MHL,True,False,,unmapped
+Trinidad and Tobago,Trinidad and Tobago,TTO,True,False,,unmapped
+Grenada,Grenada,GRD,True,False,,unmapped
+Saint Vincent and the Grenadines,St. Vin. and Gren.,VCT,True,False,,unmapped
+Barbados,Barbados,BRB,True,False,Barbados,reviewed name mapping
+Saint Lucia,Saint Lucia,LCA,True,False,,unmapped
+Dominica,Dominica,DMA,True,False,,unmapped
+United States Minor Outlying Islands,U.S. Minor Outlying Is.,UMI,True,False,,unmapped
+Montserrat,Montserrat,MSR,True,False,Montserrat,reviewed name mapping
+Antigua and Barbuda,Antigua and Barb.,ATG,True,False,Antigua and Barbuda,reviewed name mapping
+Saint Kitts and Nevis,St. Kitts and Nevis,KNA,True,False,,unmapped
+United States Virgin Islands,U.S. Virgin Is.,VIR,True,False,US Virgin Islands,reviewed name mapping
+Saint Barthelemy,St-Barthélemy,BLM,True,False,,unmapped
+Puerto Rico,Puerto Rico,PRI,True,False,Puerto Rico,reviewed name mapping
+Anguilla,Anguilla,AIA,True,False,,unmapped
+British Virgin Islands,British Virgin Is.,VGB,True,False,Virgin Islands (British),reviewed name mapping
+Jamaica,Jamaica,JAM,True,False,Jamaica,reviewed name mapping
+Cayman Islands,Cayman Is.,CYM,True,False,Cayman Islands,reviewed name mapping
+Bermuda,Bermuda,BMU,True,False,Bermuda,reviewed name mapping
+Heard Island and McDonald Islands,Heard I. and McDonald Is.,HMD,True,False,,unmapped
+Saint Helena,Saint Helena,SHN,True,False,,unmapped
+Mauritius,Mauritius,MUS,True,False,,unmapped
+Comoros,Comoros,COM,True,False,,unmapped
+São Tomé and Principe,São Tomé and Principe,STP,True,False,,unmapped
+Cabo Verde,Cabo Verde,CPV,True,False,,unmapped
+Malta,Malta,MLT,True,False,Malta,reviewed name mapping
+Jersey,Jersey,JEY,True,False,,unmapped
+Guernsey,Guernsey,GGY,True,False,,unmapped
+Isle of Man,Isle of Man,IMN,True,False,,unmapped
+Aland,Åland,ALD,True,False,,unmapped
+Faroe Islands,Faeroe Is.,FRO,True,False,,unmapped
+Indian Ocean Territories,Indian Ocean Ter.,IOA,True,False,,unmapped
+British Indian Ocean Territory,Br. Indian Ocean Ter.,IOT,True,False,,unmapped
+Singapore,Singapore,SGP,True,False,,unmapped
+Norfolk Island,Norfolk Island,NFK,True,False,,unmapped
+Cook Islands,Cook Is.,COK,True,False,,unmapped
+Tonga,Tonga,TON,True,False,,unmapped
+Wallis and Futuna,Wallis and Futuna Is.,WLF,True,False,,unmapped
+Samoa,Samoa,WSM,True,False,,unmapped
+Solomon Islands,Solomon Is.,SLB,True,False,,unmapped
+Tuvalu,Tuvalu,TUV,True,False,,unmapped
+Maldives,Maldives,MDV,True,False,Maldives,reviewed name mapping
+Nauru,Nauru,NRU,True,False,,unmapped
+Federated States of Micronesia,Micronesia,FSM,True,False,,unmapped
+South Georgia and the Islands,S. Geo. and the Is.,SGS,True,False,,unmapped
+Falkland Islands,Falkland Is.,FLK,True,False,,unmapped
+Vanuatu,Vanuatu,VUT,True,False,,unmapped
+Niue,Niue,NIU,True,False,,unmapped
+American Samoa,American Samoa,ASM,True,False,,unmapped
+Palau,Palau,PLW,True,False,,unmapped
+Guam,Guam,GUM,True,False,,unmapped
+Northern Mariana Islands,N. Mariana Is.,MNP,True,False,,unmapped
+Bahrain,Bahrain,BHR,True,False,,unmapped
+Coral Sea Islands,Coral Sea Is.,CSI,True,False,,unmapped
+Spratly Islands,Spratly Is.,PGA,True,False,,unmapped
+Clipperton Island,Clipperton I.,CLP,True,False,,unmapped
+Macao S.A.R,Macao,MAC,True,False,,unmapped
+Ashmore and Cartier Islands,Ashmore and Cartier Is.,ATC,True,False,,unmapped
+Bajo Nuevo Bank (Petrel Is.),Bajo Nuevo Bank,BJN,True,False,,unmapped
+Serranilla Bank,Serranilla Bank,SER,True,False,,unmapped
+Scarborough Reef,Scarborough Reef,SCR,True,False,,unmapped

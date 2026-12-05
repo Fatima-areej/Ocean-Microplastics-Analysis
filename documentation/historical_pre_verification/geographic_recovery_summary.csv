@@ -1,0 +1,7 @@
+field,originally_recorded,original_unresolved,exact_coordinate_fills,reference_based_fills,ambiguous_cases,candidate_only_cases,remaining_unknown_count,explicitly_inapplicable
+ocean,27686,1389,2,0,0,0,1387,0
+region,13309,15766,0,0,0,0,15766,0
+subregion,1843,27232,0,0,0,0,27232,0
+country,11684,17391,0,0,0,673,17391,0
+state,9158,18813,13,0,0,0,18800,1104
+beach_location,10964,18111,0,0,17,77,18111,0

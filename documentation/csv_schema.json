@@ -1,0 +1,276 @@
+{
+  "unknown_geography_marker": "Unkown",
+  "timestamp_format": "%Y-%m-%d %H:%M:%S",
+  "timezone": null,
+  "numeric_missing": "",
+  "columns": [
+    {
+      "name": "sample_id",
+      "dtype": "string"
+    },
+    {
+      "name": "sample_date",
+      "dtype": "datetime64[ns]"
+    },
+    {
+      "name": "latitude",
+      "dtype": "Float64"
+    },
+    {
+      "name": "longitude",
+      "dtype": "Float64"
+    },
+    {
+      "name": "ocean",
+      "dtype": "string"
+    },
+    {
+      "name": "region",
+      "dtype": "string"
+    },
+    {
+      "name": "subregion",
+      "dtype": "string"
+    },
+    {
+      "name": "country",
+      "dtype": "string"
+    },
+    {
+      "name": "state",
+      "dtype": "string"
+    },
+    {
+      "name": "beach_location",
+      "dtype": "string"
+    },
+    {
+      "name": "marine_setting",
+      "dtype": "string"
+    },
+    {
+      "name": "ocean_bottom_depth_m",
+      "dtype": "Float64"
+    },
+    {
+      "name": "water_sample_depth_m",
+      "dtype": "Float64"
+    },
+    {
+      "name": "sediment_sample_depth_m",
+      "dtype": "Float64"
+    },
+    {
+      "name": "sampling_method",
+      "dtype": "string"
+    },
+    {
+      "name": "mesh_size_mm",
+      "dtype": "Float64"
+    },
+    {
+      "name": "transect_number",
+      "dtype": "Int64"
+    },
+    {
+      "name": "sampling_point_on_beach",
+      "dtype": "Int64"
+    },
+    {
+      "name": "volunteers_number",
+      "dtype": "Int64"
+    },
+    {
+      "name": "collecting_time_min",
+      "dtype": "Float64"
+    },
+    {
+      "name": "standardized_nurdle_amount",
+      "dtype": "Float64"
+    },
+    {
+      "name": "microplastics_measurement",
+      "dtype": "Float64"
+    },
+    {
+      "name": "unit",
+      "dtype": "string"
+    },
+    {
+      "name": "concentration_class_range",
+      "dtype": "string"
+    },
+    {
+      "name": "concentration_class",
+      "dtype": "string"
+    },
+    {
+      "name": "short_reference",
+      "dtype": "string"
+    },
+    {
+      "name": "long_reference",
+      "dtype": "string"
+    },
+    {
+      "name": "doi",
+      "dtype": "string"
+    },
+    {
+      "name": "organization",
+      "dtype": "string"
+    },
+    {
+      "name": "keywords",
+      "dtype": "string"
+    },
+    {
+      "name": "ncei_accession_number",
+      "dtype": "string"
+    },
+    {
+      "name": "ncei_accession_link",
+      "dtype": "string"
+    },
+    {
+      "name": "sample_year",
+      "dtype": "Int64"
+    },
+    {
+      "name": "sample_month",
+      "dtype": "Int64"
+    },
+    {
+      "name": "sample_day",
+      "dtype": "Int64"
+    },
+    {
+      "name": "sample_time",
+      "dtype": "string"
+    },
+    {
+      "name": "classification_corrected_flag",
+      "dtype": "boolean"
+    },
+    {
+      "name": "classification_status",
+      "dtype": "string"
+    },
+    {
+      "name": "class_summary_eligible",
+      "dtype": "boolean"
+    },
+    {
+      "name": "classification_review_flag",
+      "dtype": "boolean"
+    },
+    {
+      "name": "class_for_analysis",
+      "dtype": "string"
+    },
+    {
+      "name": "class_range_for_analysis",
+      "dtype": "string"
+    },
+    {
+      "name": "ocean_status",
+      "dtype": "string"
+    },
+    {
+      "name": "region_status",
+      "dtype": "string"
+    },
+    {
+      "name": "subregion_status",
+      "dtype": "string"
+    },
+    {
+      "name": "country_status",
+      "dtype": "string"
+    },
+    {
+      "name": "state_status",
+      "dtype": "string"
+    },
+    {
+      "name": "beach_location_status",
+      "dtype": "string"
+    },
+    {
+      "name": "geography_inferred_flag",
+      "dtype": "boolean"
+    },
+    {
+      "name": "geography_unknown_flag",
+      "dtype": "boolean"
+    },
+    {
+      "name": "collecting_time_min_status",
+      "dtype": "string"
+    },
+    {
+      "name": "mesh_size_mm_status",
+      "dtype": "string"
+    },
+    {
+      "name": "water_sample_depth_m_status",
+      "dtype": "string"
+    },
+    {
+      "name": "sediment_sample_depth_m_status",
+      "dtype": "string"
+    },
+    {
+      "name": "ocean_bottom_depth_m_status",
+      "dtype": "string"
+    },
+    {
+      "name": "volunteers_number_status",
+      "dtype": "string"
+    },
+    {
+      "name": "microplastics_measurement_status",
+      "dtype": "string"
+    },
+    {
+      "name": "standardized_nurdle_amount_status",
+      "dtype": "string"
+    },
+    {
+      "name": "numeric_imputed_flag",
+      "dtype": "boolean"
+    },
+    {
+      "name": "invalid_value_flag",
+      "dtype": "boolean"
+    },
+    {
+      "name": "depth_review_flag",
+      "dtype": "boolean"
+    },
+    {
+      "name": "outlier_review_flag",
+      "dtype": "boolean"
+    },
+    {
+      "name": "outlier_assessment",
+      "dtype": "string"
+    },
+    {
+      "name": "numeric_summary_eligible",
+      "dtype": "boolean"
+    },
+    {
+      "name": "named_beach_summary_eligible",
+      "dtype": "boolean"
+    },
+    {
+      "name": "effort_summary_eligible",
+      "dtype": "boolean"
+    },
+    {
+      "name": "source_text_review_flag",
+      "dtype": "boolean"
+    }
+  ]
+}

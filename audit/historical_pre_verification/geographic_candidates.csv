@@ -1,0 +1,768 @@
+sample_id,field,candidate_value,method,reference_source,donor_support_count,status,reason_or_limitation
+0259486-0001910,beach_location,East Beach,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0001912,beach_location,Pocket Park #2,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0001913,beach_location,Pocket Park #2,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0001914,beach_location,8 mile road,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0001258,beach_location,Sylvan Beach,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0002122,beach_location,Mustang Island State Park day use area,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0001865,beach_location,Bermuda Beach,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0003089,beach_location,North Padre Island mile marker 234,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0002657,beach_location,Mustang Island mile marker 99,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0002658,beach_location,Mustang Island mile marker 99,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0003281,beach_location,North Padre Island mile marker 216,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0004424,beach_location,Bay St. Louis | SSC Beach | Saint Stanislaus Beach,exact_coordinate,original source labels,6,ambiguous,eligible donors disagree
+0259486-0005009,beach_location,Bolsa Chica State Beach,exact_coordinate,original source labels,24,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005014,beach_location,Bolsa Chica State Beach,exact_coordinate,original source labels,24,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005043,beach_location,SSC Beach | Saint Stanislaus Beach,exact_coordinate,original source labels,10,ambiguous,eligible donors disagree
+0259486-0004856,beach_location,Texas City dike,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0004756,beach_location,SSC Beach | Saint Stanislaus Beach,exact_coordinate,original source labels,10,ambiguous,eligible donors disagree
+0259486-0004869,beach_location,GBF Kemah property | Galveston Bay Foundation HQ,exact_coordinate,original source labels,2,ambiguous,eligible donors disagree
+0259486-0004385,beach_location,El Jardin Beach,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0004981,beach_location,"Has many shells on land, but Nurdles located with the drift wood",exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0004985,beach_location,"Has many shells on land, but Nurdles located with the drift wood",exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005190,beach_location,Jamaica Beach,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005001,beach_location,Bolsa Chica State Beach,exact_coordinate,original source labels,24,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005195,beach_location,Jamaica Beach,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005310,beach_location,Jamaica Beach,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005812,beach_location,Texas City dike,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005224,beach_location,Galveston,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005345,beach_location,Stewart Beach,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005664,beach_location,Galveston Beach,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005666,beach_location,5224 Seawall Blvd,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005473,beach_location,Stewart Beach,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005478,beach_location,Galveston | Jamaica Beach,exact_coordinate,original source labels,2,ambiguous,eligible donors disagree
+0259486-0005482,beach_location,Galveston,exact_coordinate,original source labels,2,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005574,beach_location,"Seawall Beach, Galveston",exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005575,beach_location,"Seawall Beach, Galveston",exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005277,beach_location,Stewart Beach,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005488,beach_location,Galveston Beach,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005489,beach_location,Galveston Beach,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005581,beach_location,Galveston | Seawall,exact_coordinate,original source labels,3,ambiguous,eligible donors disagree
+0259486-0005493,beach_location,"Seawall at 47th, Galveston Island",exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005582,beach_location,Galveston | Seawall,exact_coordinate,original source labels,3,ambiguous,eligible donors disagree
+0259486-0005583,beach_location,Stewart Beach,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005284,beach_location,East Beach,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005498,beach_location,Galveston,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006361,beach_location,PAIS MM 00,exact_coordinate,original source labels,7,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005879,beach_location,Sunset Beach,exact_coordinate,original source labels,2,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0005821,beach_location,Gratwick Riverside Park,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006650,beach_location,Waterfront Park in Mount Pleasant,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006651,beach_location,Sullivan's Island,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006652,beach_location,Sullivan's Island,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006653,beach_location,Sullivan's Island,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006654,beach_location,Sullivan's Island,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006655,beach_location,Sullivan's Island,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006656,beach_location,Johnson Street,exact_coordinate,original source labels,3,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006657,beach_location,"Waterfront Park Downtown | Waterfront Park, Downtown Charleston",exact_coordinate,original source labels,3,ambiguous,eligible donors disagree
+0259486-0006658,beach_location,Brittlebank Park,exact_coordinate,original source labels,3,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006659,beach_location,Riverfront Park,exact_coordinate,original source labels,3,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006660,beach_location,Hendrick's Park,exact_coordinate,original source labels,3,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006661,beach_location,"Waterfront Park, Mount Pleasant | Waterfront Park, Mt Pleasant | Waterfront Park, Mt. Pleasant",exact_coordinate,original source labels,4,ambiguous,eligible donors disagree
+0259486-0006664,beach_location,"Waterfront Park, Mount Pleasant | Waterfront Park, Mt Pleasant | Waterfront Park, Mt. Pleasant",exact_coordinate,original source labels,4,ambiguous,eligible donors disagree
+0259486-0006665,beach_location,Hendrick's Park,exact_coordinate,original source labels,3,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006666,beach_location,Riverfront Park,exact_coordinate,original source labels,3,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006667,beach_location,Brittlebank Park,exact_coordinate,original source labels,3,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006668,beach_location,"Waterfront Park Downtown | Waterfront Park, Downtown Charleston",exact_coordinate,original source labels,3,ambiguous,eligible donors disagree
+0259486-0006669,beach_location,Johnson Street,exact_coordinate,original source labels,3,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006671,beach_location,"Waterfront Park, Mount Pleasant | Waterfront Park, Mt Pleasant | Waterfront Park, Mt. Pleasant",exact_coordinate,original source labels,4,ambiguous,eligible donors disagree
+0259486-0006672,beach_location,Hendrick's Park,exact_coordinate,original source labels,3,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006673,beach_location,Riverfront Park,exact_coordinate,original source labels,3,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006674,beach_location,Brittlebank Park,exact_coordinate,original source labels,3,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0006675,beach_location,"Waterfront Park Downtown | Waterfront Park, Downtown Charleston",exact_coordinate,original source labels,3,ambiguous,eligible donors disagree
+0259486-0006676,beach_location,Johnson Street,exact_coordinate,original source labels,3,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0007187,beach_location,35MM | PAIS MM 35,exact_coordinate,original source labels,5,ambiguous,eligible donors disagree
+0259486-0007460,beach_location,Port Hope West Beach | West Beach | West Beach Port Hope,exact_coordinate,original source labels,5,ambiguous,eligible donors disagree
+0259486-0006831,beach_location,Ohio Riverfront Park,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0007744,beach_location,Las Olas,exact_coordinate,original source labels,3,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0008310,beach_location,Tulum,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0007861,beach_location,Tobacco Caye | Tobacoo Caye,exact_coordinate,original source labels,39,ambiguous,eligible donors disagree
+0259486-0007889,beach_location,Tobacco Caye | Tobacoo Caye,exact_coordinate,original source labels,22,ambiguous,eligible donors disagree
+0259486-0007560,beach_location,Michael J Doyle fishing pier,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0009109,beach_location,IPPC,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0009110,beach_location,IPPC,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0009114,beach_location,IPPC,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0009115,beach_location,IPPC,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0009116,beach_location,IPPC,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0009117,beach_location,IPPC,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0008787,beach_location,Charleston Waterfront Park,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0008795,beach_location,Charleston Waterfront Park,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0008805,beach_location,Wall near pier,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0009143,beach_location,IPPC,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0009211,beach_location,Monocacy River at Riverside Park,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0009248,beach_location,Depressions Point Beach,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0009285,beach_location,Peters Lake park,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0009290,beach_location,Lake,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0259486-0008658,beach_location,A la izaquierda de las letras de progredo,exact_coordinate,original source labels,1,candidate_only,insufficient holdout evidence for automatic filling
+0211008-0000244,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000036,country,Chile,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000038,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000236,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000138,country,Bermuda,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000046,country,Puerto Rico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000144,country,Bermuda,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000049,country,Panama,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000050,country,Panama,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000052,country,Nicaragua,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000147,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000053,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000055,country,US Virgin Islands,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000059,country,US Virgin Islands,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000060,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000061,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000259,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000063,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000070,country,Montserrat,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000072,country,France,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000167,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000169,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000078,country,Costa Rica,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000276,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000083,country,Costa Rica,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000084,country,New Zealand,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000085,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000086,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000088,country,Antigua and Barbuda,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000189,country,France,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000190,country,France,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000191,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000100,country,Antigua and Barbuda,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000102,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000001,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000005,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000007,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000010,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000011,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000014,country,Puerto Rico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000315,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000016,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000212,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000213,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000214,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000215,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000022,country,Chile,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000023,country,Chile,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000218,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000219,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000221,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000134,country,Bermuda,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000225,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000035,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000230,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000232,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000233,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000234,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000235,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001136,country,Panama,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000484,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000936,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000522,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001138,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000376,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000422,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000423,country,United Kingdom,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001139,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000938,country,Canada,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000939,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000941,country,Chile,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001146,country,US Virgin Islands,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001147,country,US Virgin Islands,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000942,country,Chile,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001043,country,Canada,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001150,country,US Virgin Islands,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000944,country,Chile,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001247,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001047,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000748,country,Cayman Islands,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001248,country,United Kingdom,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001249,country,United Kingdom,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001250,country,United Kingdom,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000751,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001251,country,United Kingdom,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001052,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001252,country,United Kingdom,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001053,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001253,country,United Kingdom,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000952,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001054,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001055,country,Canada,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001056,country,Canada,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001057,country,Canada,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001058,country,Canada,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001059,country,Canada,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000954,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001256,country,United Kingdom,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001163,country,Ecuador,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001060,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000961,country,Italy,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001166,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000964,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001066,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000965,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000765,country,Seychelles,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001172,country,Japan,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000667,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000567,country,United Kingdom,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001267,country,Japan,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000768,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001068,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001175,country,Japan,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000669,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001069,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001176,country,Japan,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000670,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000970,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001177,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000971,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001178,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000672,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001270,country,Japan,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001179,country,Sri Lanka,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000773,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000774,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000775,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001074,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000676,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000677,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000776,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001275,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000979,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001077,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001277,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000981,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001083,country,Chile,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001190,country,Dominican Republic,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000985,country,Nicaragua,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001084,country,Chile,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000685,country,United Kingdom,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000988,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001284,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000786,country,Virgin Islands (British),land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001285,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000787,country,Canada,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000789,country,Canada,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001290,country,Virgin Islands (British),land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000899,country,Nicaragua,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001200,country,Gabon,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000793,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001202,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001292,country,Virgin Islands (British),land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001000,country,Brazil,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000700,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001206,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001207,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000906,country,Costa Rica,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001209,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001004,country,Canada,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001101,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001102,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001210,country,Mexico,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001008,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001009,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001016,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001017,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001114,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000619,country,New Zealand,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000924,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000620,country,New Zealand,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000925,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001020,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001021,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000719,country,Virgin Islands (British),land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001117,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000927,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000720,country,Dominican Republic,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000928,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000721,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000722,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001228,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001024,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000723,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001025,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001230,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000933,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000934,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000935,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001234,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001235,country,Canada,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000727,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000728,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000729,country,Costa Rica,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001321,country,Costa Rica,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0000731,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001329,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001330,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001331,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001332,country,Japan,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000081,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000082,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000083,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000084,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000085,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000086,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000087,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000088,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000089,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000090,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000091,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000092,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000093,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000094,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000095,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000070,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000071,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000072,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000073,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000074,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000075,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000076,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000077,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000078,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000079,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000080,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0170967-0000047,country,New Zealand,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000001,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000017,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000033,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000049,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000065,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000079,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000089,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000099,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000003,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000020,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000036,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000052,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000068,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000081,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000091,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000101,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000012,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000028,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000044,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000061,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000075,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000085,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000095,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0260245-0000105,country,Israel,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0170967-0000088,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000096,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000097,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000098,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000099,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000100,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001353,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001354,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000101,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000102,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000103,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000104,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000105,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000001,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000002,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000003,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000004,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000005,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000006,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000007,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000008,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000009,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001355,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001357,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001358,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000106,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000107,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000108,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000109,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000110,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000111,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000112,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000010,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000011,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000012,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000013,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000014,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000015,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000016,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000017,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000018,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000113,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000114,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000115,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000116,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000117,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000118,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000119,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000120,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000121,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000122,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000123,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000124,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000019,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000020,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000021,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000022,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000023,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000024,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000025,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000026,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000027,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000028,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000029,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001380,country,Chile,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001381,country,Chile,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001382,country,Chile,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000030,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000031,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000032,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000033,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000034,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000035,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000036,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000037,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000038,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000039,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0211009-0001389,country,Chile,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0170967-0000009,country,Ireland,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000046,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000047,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000048,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000049,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000050,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000051,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000052,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000053,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000054,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000055,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000056,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000057,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000058,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000059,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000060,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000061,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000062,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000063,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000064,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000065,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000066,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000067,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000068,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0253923-0000069,country,Spain,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0170967-0000031,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0270528-0000038,country,France,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0270528-0000052,country,France,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0270528-0000039,country,France,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0270528-0000053,country,France,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0275967-0000064,country,Chile,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0259692-0000268,country,United Kingdom,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0259692-0000280,country,United Kingdom,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000013,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000014,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000015,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000028,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000029,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000030,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000043,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000044,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000045,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000058,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000059,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000060,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000073,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000074,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000075,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000088,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000089,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0277998-0000090,country,Bangladesh,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000001,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000007,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000013,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000001,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000019,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000025,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000031,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000007,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000013,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000019,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000025,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000031,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000004,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000010,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000016,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000022,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000028,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000034,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000004,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000010,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000016,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000022,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000028,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000034,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000005,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000011,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000017,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000023,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000029,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279324-0000035,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000005,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000011,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000017,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000023,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000029,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279326-0000035,country,Portugal,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279321-0000005,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279321-0000015,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0279321-0000016,country,Australia,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000106,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000107,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000025,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000026,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000027,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000028,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000029,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000030,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000031,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000032,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000033,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000034,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000035,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000036,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000108,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000097,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000098,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000099,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000100,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000101,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000102,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000103,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000104,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000105,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000038,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000039,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000037,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000040,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000109,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000041,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000110,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000042,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000111,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000043,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000044,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000045,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000046,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000047,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000048,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000112,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000113,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000114,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000115,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000116,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000117,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000118,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000119,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000120,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0276422-0000176,country,Chile,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000001,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000002,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000003,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000004,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000005,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000006,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000007,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000008,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000009,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000010,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000011,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000012,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000073,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000074,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000075,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000076,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000077,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000078,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000079,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000080,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000081,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000082,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000083,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000084,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000013,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000014,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000015,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000016,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000017,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000018,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000019,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000020,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000021,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000022,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000023,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000024,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000085,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000086,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000087,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000088,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000089,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000090,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000091,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000092,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000093,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000094,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000095,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000096,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0292623-0000005,country,Italy,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0292623-0000009,country,Italy,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000049,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000050,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000051,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000052,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000053,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000054,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000055,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000056,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000057,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000058,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000059,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000060,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000121,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000122,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000123,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000124,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000125,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000126,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000127,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000128,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000129,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000130,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000131,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000132,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000061,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000062,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000063,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000064,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000065,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000066,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000067,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000068,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000069,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000070,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000071,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000072,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000133,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000134,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000135,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000136,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000137,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000138,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000139,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000140,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000141,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000142,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000143,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0282701-0000144,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0284765-0000007,country,Jamaica,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0284765-0000008,country,Jamaica,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0284765-0000015,country,Jamaica,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0284765-0000016,country,Jamaica,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0284765-0000023,country,Jamaica,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0284765-0000024,country,Jamaica,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0284765-0000027,country,Jamaica,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0284765-0000028,country,Jamaica,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000172,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000173,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000174,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000175,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000176,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000177,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000178,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000179,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000180,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000181,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0296746-0000002,country,Tanzania,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0296746-0000003,country,Tanzania,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0296746-0000004,country,Tanzania,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000008,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000009,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000010,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000011,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000012,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000013,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000014,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0294676-0000023,country,Fiji,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0294676-0000027,country,Fiji,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0294676-0000031,country,Fiji,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0294676-0000025,country,Fiji,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0294676-0000029,country,Fiji,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0294676-0000033,country,Fiji,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0294676-0000026,country,Fiji,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0294676-0000030,country,Fiji,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0294676-0000034,country,Fiji,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000223,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000224,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0291179-0000001,country,Italy,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0291179-0000002,country,Italy,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0291179-0000003,country,Italy,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0291179-0000004,country,Italy,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0291179-0000005,country,Italy,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0291179-0000006,country,Italy,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0291180-0000002,country,Brazil,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0291180-0000005,country,Brazil,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000036,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000037,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000038,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000039,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000040,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000041,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000042,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000043,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0285700-0000044,country,United States,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0292621-0000001,country,Italy,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0292621-0000002,country,Italy,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0292621-0000003,country,Italy,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0292621-0000004,country,Italy,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0292621-0000005,country,Italy,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0305567-0000032,country,Ecuador,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0305567-0000043,country,Ecuador,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0305567-0000010,country,Ecuador,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0305567-0000021,country,Ecuador,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0305567-0000033,country,Ecuador,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0305567-0000044,country,Ecuador,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0305567-0000011,country,Ecuador,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0305567-0000022,country,Ecuador,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0276422-0000842,country,Italy,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0276422-0000844,country,Italy,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0276422-0000848,country,France,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0276422-0000364,country,France,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0276422-0000365,country,France,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0276422-0000366,country,France,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0276422-0000367,country,France,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0276422-0000368,country,France,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0276422-0000369,country,France,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0305567-0000045,country,Ecuador,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0305567-0000046,country,Ecuador,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0305567-0000047,country,Ecuador,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0276422-0000704,country,Italy,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313392-0000001,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313392-0000002,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313392-0000003,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313392-0000004,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313392-0000005,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313392-0000006,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313392-0000007,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313392-0000008,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313391-0000001,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313391-0000002,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313391-0000010,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313391-0000011,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313391-0000012,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313391-0000013,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313391-0000014,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313391-0000015,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313391-0000016,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313391-0000017,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313393-0000002,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313393-0000003,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0313393-0000006,country,India,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0314179-0000033,country,Canada,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0314179-0000034,country,Canada,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0314179-0000035,country,Canada,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established
+0314176-0000350,country,United Kingdom,land_boundary_review,Natural Earth 5.1.1,0,candidate_only,land containment only; generalized coastline and historical/offshore context not established

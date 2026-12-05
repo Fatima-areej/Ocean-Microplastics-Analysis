@@ -1,0 +1,37 @@
+original_column,column,input_dtype,missing_before,missing_pct_before,distinct_including_blank,empty,constant
+Unique ID,sample_id,string,0,0.0,29075,False,False
+Sample Date,sample_date,string,0,0.0,7596,False,False
+Latitude (degree),latitude,string,0,0.0,17403,False,False
+Longitude (degree),longitude,string,0,0.0,17689,False,False
+Ocean,ocean,string,1389,4.777300085984523,6,False,False
+Region,region,string,15766,54.22527944969905,83,False,False
+Subregion,subregion,string,27232,93.66122098022356,19,False,False
+Country,country,string,17391,59.814273430782464,83,False,False
+State,state,string,18813,64.70507308684437,69,False,False
+Beach Location,beach_location,string,18111,62.29062768701634,4155,False,False
+Marine Setting,marine_setting,string,0,0.0,4,False,False
+Ocean Bottom Depth (m),ocean_bottom_depth_m,string,28743,98.85812553740327,142,False,False
+Water Sample Depth (m),water_sample_depth_m,string,12141,41.75752364574377,49,False,False
+Sediment Sample Depth (m),sediment_sample_depth_m,string,28395,97.66122098022356,7,False,False
+Sampling Method,sampling_method,string,0,0.0,39,False,False
+Mesh Size (mm),mesh_size_mm,string,10662,36.67067927773001,33,False,False
+Transect Number,transect_number,string,28777,98.97506448839209,7,False,False
+Sampling Point on Beach,sampling_point_on_beach,string,28515,98.07394668959587,25,False,False
+Volunteers Number,volunteers_number,string,18460,63.490971625107484,70,False,False
+Collecting Time (min),collecting_time_min,string,18460,63.490971625107484,86,False,False
+Standardized Nurdle  Amount,standardized_nurdle_amount,string,18460,63.490971625107484,375,False,False
+Microplastics Measurement,microplastics_measurement,string,10615,36.50902837489252,6584,False,False
+Unit,unit,string,0,0.0,3,False,False
+Concentration Class Range,concentration_class_range,string,0,0.0,20,False,False
+Concentration Class,concentration_class,string,0,0.0,5,False,False
+Short Reference,short_reference,string,0,0.0,93,False,False
+Long Reference,long_reference,string,0,0.0,96,False,False
+DOI,doi,string,0,0.0,96,False,False
+Organization,organization,string,0,0.0,68,False,False
+Keywords,keywords,string,1400,4.815133276010318,65,False,False
+NCEI Accession Number,ncei_accession_number,string,0,0.0,96,False,False
+NCEI Accession Link,ncei_accession_link,string,0,0.0,96,False,False
+ObjectId,object_id,string,0,0.0,29075,False,False
+GlobalID,global_id,string,0,0.0,29075,False,False
+x,x,string,7,0.02407566638005159,17688,False,False
+y,y,string,7,0.02407566638005159,17402,False,False

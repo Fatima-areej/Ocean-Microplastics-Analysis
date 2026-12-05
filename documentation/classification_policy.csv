@@ -1,0 +1,21 @@
+setting,class,lower,upper,lower_inclusive,upper_inclusive,reference_source
+Beach,Very Low,0.0,100.0,True,True,https://www.ncei.noaa.gov/products/microplastics/help
+Beach,Low,100.0,500.0,True,True,https://www.ncei.noaa.gov/products/microplastics/help
+Beach,Medium,500.0,30000.0,True,True,https://www.ncei.noaa.gov/products/microplastics/help
+Beach,High,30000.0,40000.0,True,True,https://www.ncei.noaa.gov/products/microplastics/help
+Beach,Very High,40000.0,,False,False,https://www.ncei.noaa.gov/products/microplastics/help
+Ocean sediment,Very Low,0.0,2.0,True,True,https://www.ncei.noaa.gov/products/microplastics/help
+Ocean sediment,Low,2.0,20.0,True,True,https://www.ncei.noaa.gov/products/microplastics/help
+Ocean sediment,Medium,20.0,150.0,True,True,https://www.ncei.noaa.gov/products/microplastics/help
+Ocean sediment,High,150.0,200.0,True,True,https://www.ncei.noaa.gov/products/microplastics/help
+Ocean sediment,Very High,200.0,,False,False,https://www.ncei.noaa.gov/products/microplastics/help
+Nurdle Patrol,Very Low,0.0,0.0,True,True,https://www.ncei.noaa.gov/products/microplastics/help
+Nurdle Patrol,Low,1.0,2.0,True,True,https://www.ncei.noaa.gov/products/microplastics/help
+Nurdle Patrol,Medium,2.0,40.0,True,True,https://www.ncei.noaa.gov/products/microplastics/help
+Nurdle Patrol,High,40.0,200.0,True,True,https://www.ncei.noaa.gov/products/microplastics/help
+Nurdle Patrol,Very High,200.0,,False,False,https://www.ncei.noaa.gov/products/microplastics/help
+Ocean water,Very Low,0.0,0.0005,True,True,https://www.ncei.noaa.gov/products/microplastics/help
+Ocean water,Low,0.0005,0.005,True,True,https://www.ncei.noaa.gov/products/microplastics/help
+Ocean water,Medium,0.005,1.0,True,True,https://www.ncei.noaa.gov/products/microplastics/help
+Ocean water,High,1.0,10.0,True,True,https://www.ncei.noaa.gov/products/microplastics/help
+Ocean water,Very High,10.0,,True,False,https://www.ncei.noaa.gov/products/microplastics/help

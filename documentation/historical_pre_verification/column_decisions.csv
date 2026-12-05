@@ -1,0 +1,37 @@
+original_column,action,reason,evidence,where_preserved_or_reconstruction_rule
+Unique ID,retain as sample_id,"retain source metadata, sparse sampling information, or scientific measurement",29075 source values; 0 blanks,master cleaned CSV
+Sample Date,retain as sample_date,"retain source metadata, sparse sampling information, or scientific measurement",7596 source values; 0 blanks,master cleaned CSV
+Latitude (degree),retain as latitude,"retain source metadata, sparse sampling information, or scientific measurement",17403 source values; 0 blanks,master cleaned CSV
+Longitude (degree),retain as longitude,"retain source metadata, sparse sampling information, or scientific measurement",17689 source values; 0 blanks,master cleaned CSV
+Ocean,retain as ocean,"retain source metadata, sparse sampling information, or scientific measurement",6 source values; 1389 blanks,master cleaned CSV
+Region,retain as region,"retain source metadata, sparse sampling information, or scientific measurement",83 source values; 15766 blanks,master cleaned CSV
+Subregion,retain as subregion,"retain source metadata, sparse sampling information, or scientific measurement",19 source values; 27232 blanks,master cleaned CSV
+Country,retain as country,"retain source metadata, sparse sampling information, or scientific measurement",83 source values; 17391 blanks,master cleaned CSV
+State,retain as state,"retain source metadata, sparse sampling information, or scientific measurement",69 source values; 18813 blanks,master cleaned CSV
+Beach Location,retain as beach_location,"retain source metadata, sparse sampling information, or scientific measurement",4155 source values; 18111 blanks,master cleaned CSV
+Marine Setting,retain as marine_setting,"retain source metadata, sparse sampling information, or scientific measurement",4 source values; 0 blanks,master cleaned CSV
+Ocean Bottom Depth (m),retain as ocean_bottom_depth_m,"retain source metadata, sparse sampling information, or scientific measurement",142 source values; 28743 blanks,master cleaned CSV
+Water Sample Depth (m),retain as water_sample_depth_m,"retain source metadata, sparse sampling information, or scientific measurement",49 source values; 12141 blanks,master cleaned CSV
+Sediment Sample Depth (m),retain as sediment_sample_depth_m,"retain source metadata, sparse sampling information, or scientific measurement",7 source values; 28395 blanks,master cleaned CSV
+Sampling Method,retain as sampling_method,"retain source metadata, sparse sampling information, or scientific measurement",39 source values; 0 blanks,master cleaned CSV
+Mesh Size (mm),retain as mesh_size_mm,"retain source metadata, sparse sampling information, or scientific measurement",33 source values; 10662 blanks,master cleaned CSV
+Transect Number,retain as transect_number,"retain source metadata, sparse sampling information, or scientific measurement",7 source values; 28777 blanks,master cleaned CSV
+Sampling Point on Beach,retain as sampling_point_on_beach,"retain source metadata, sparse sampling information, or scientific measurement",25 source values; 28515 blanks,master cleaned CSV
+Volunteers Number,retain as volunteers_number,"retain source metadata, sparse sampling information, or scientific measurement",70 source values; 18460 blanks,master cleaned CSV
+Collecting Time (min),retain as collecting_time_min,"retain source metadata, sparse sampling information, or scientific measurement",86 source values; 18460 blanks,master cleaned CSV
+Standardized Nurdle  Amount,retain as standardized_nurdle_amount,"retain source metadata, sparse sampling information, or scientific measurement",375 source values; 18460 blanks,master cleaned CSV
+Microplastics Measurement,retain as microplastics_measurement,"retain source metadata, sparse sampling information, or scientific measurement",6584 source values; 10615 blanks,master cleaned CSV
+Unit,retain as unit,"retain source metadata, sparse sampling information, or scientific measurement",3 source values; 0 blanks,master cleaned CSV
+Concentration Class Range,retain as concentration_class_range,retain reported classification: >10 and >=10 coexist; threshold endpoints not fully derivable,20 source values; 0 blanks,master cleaned CSV
+Concentration Class,retain as concentration_class,retain reported classification: >10 and >=10 coexist; threshold endpoints not fully derivable,5 source values; 0 blanks,master cleaned CSV
+Short Reference,retain as short_reference,"retain source metadata, sparse sampling information, or scientific measurement",93 source values; 0 blanks,master cleaned CSV
+Long Reference,retain as long_reference,"retain source metadata, sparse sampling information, or scientific measurement",96 source values; 0 blanks,master cleaned CSV
+DOI,retain as doi,"retain source metadata, sparse sampling information, or scientific measurement",96 source values; 0 blanks,master cleaned CSV
+Organization,retain as organization,"retain source metadata, sparse sampling information, or scientific measurement",68 source values; 0 blanks,master cleaned CSV
+Keywords,retain as keywords,"retain source metadata, sparse sampling information, or scientific measurement",65 source values; 1400 blanks,master cleaned CSV
+NCEI Accession Number,retain as ncei_accession_number,"retain source metadata, sparse sampling information, or scientific measurement",96 source values; 0 blanks,master cleaned CSV
+NCEI Accession Link,retain as ncei_accession_link,"retain source metadata, sparse sampling information, or scientific measurement",96 source values; 0 blanks,master cleaned CSV
+ObjectId,archive and remove,additional GIS identifier; sample_id is the verified key,29075 source values; 0 blanks,audit/removed_columns_provenance.csv; input preserved
+GlobalID,archive and remove,additional GIS identifier; sample_id is the verified key,29075 source values; 0 blanks,audit/removed_columns_provenance.csv; input preserved
+x,archive and remove,EPSG:3857 spherical Mercator relationship verified for all available pairs,max projection error=7.45e-08 m; tolerance=0.001 m,audit/removed_columns_provenance.csv; input preserved
+y,archive and remove,EPSG:3857 spherical Mercator relationship verified for all available pairs,max projection error=7.45e-08 m; tolerance=0.001 m,audit/removed_columns_provenance.csv; input preserved

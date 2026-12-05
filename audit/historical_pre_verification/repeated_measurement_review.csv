@@ -1,0 +1,1422 @@
+sample_id,sample_date,latitude,longitude,marine_setting,sampling_method,unit,microplastics_measurement,standardized_nurdle_amount,decision
+0211007-0000218,1991-10-23 05:00:00,24.07,-58.13,Ocean water,Neuston net,pieces/m3,0.0108,,retain independent source ID
+0211007-0000219,1991-10-23 05:00:00,24.07,-58.13,Ocean water,Neuston net,pieces/m3,0.0108,,retain independent source ID
+0211007-0000222,1991-10-25 05:00:00,22.05,-58.63,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000223,1991-10-25 05:00:00,22.05,-58.63,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000251,1991-11-15 06:00:00,16.92,-62.7,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000252,1991-11-15 06:00:00,16.92,-62.7,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000253,1991-11-27 06:00:00,18.17,-64.72,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000254,1991-11-27 06:00:00,18.17,-64.72,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000255,1991-11-28 06:00:00,18.23,-64.58,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000256,1991-11-28 06:00:00,18.23,-64.58,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000259,1991-11-30 06:00:00,15.87,-63.85,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000260,1991-11-30 06:00:00,15.87,-63.85,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000261,1991-11-30 06:00:00,15.2,-63.7,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0000262,1991-11-30 06:00:00,15.2,-63.7,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0000263,1991-12-01 06:00:00,14.53,-63.27,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000264,1991-12-01 06:00:00,14.53,-63.27,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000267,1991-12-02 06:00:00,13.18,-62.07,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000268,1991-12-02 06:00:00,13.18,-62.07,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000277,1991-12-14 06:00:00,13.63,-70.97,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000278,1991-12-14 06:00:00,13.63,-70.97,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000279,1991-12-15 06:00:00,15.1,-73.75,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000280,1991-12-15 06:00:00,15.1,-73.75,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000285,1991-12-17 06:00:00,16.38,-76.63,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000286,1991-12-17 06:00:00,16.38,-76.63,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000289,1991-12-18 06:00:00,17.32,-78.5,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000290,1991-12-18 06:00:00,17.32,-78.5,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000295,1991-12-27 06:00:00,16.87,-86.72,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000296,1991-12-27 06:00:00,16.87,-86.72,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000410,1992-05-13 05:00:00,35.85,-65.93,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0000411,1992-05-13 05:00:00,35.85,-65.93,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0000420,1992-05-17 05:00:00,41.58,-66.63,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000421,1992-05-17 05:00:00,41.58,-66.63,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000427,1992-05-23 05:00:00,42.78,-66.57,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000428,1992-05-23 05:00:00,42.78,-66.57,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000429,1992-05-24 05:00:00,43.18,-67.98,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000430,1992-05-24 05:00:00,43.18,-67.98,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000431,1992-05-24 05:00:00,43.3,-68.65,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000432,1992-05-24 05:00:00,43.3,-68.65,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000437,1992-08-15 05:00:00,43.27,-63.87,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000438,1992-08-15 05:00:00,43.27,-63.87,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000441,1992-08-16 05:00:00,42.45,-64.54,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000442,1992-08-16 05:00:00,42.45,-64.54,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000445,1992-08-19 05:00:00,42.17,-67.39,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0000446,1992-08-19 05:00:00,42.17,-67.39,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0000455,1992-10-16 05:00:00,40.33,-69.9,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000456,1992-10-16 05:00:00,40.33,-69.9,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000457,1992-10-16 05:00:00,39.82,-69.08,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000458,1992-10-16 05:00:00,39.82,-69.08,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000478,1992-10-26 06:00:00,29.3,-59.37,Ocean water,Neuston net,pieces/m3,0.032396,,retain independent source ID
+0211007-0000479,1992-10-26 06:00:00,29.3,-59.37,Ocean water,Neuston net,pieces/m3,0.032396,,retain independent source ID
+0211007-0000604,1993-05-08 05:00:00,25.95,-77.65,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000605,1993-05-08 05:00:00,25.95,-77.65,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000666,1993-11-02 06:00:00,17.32,-59.93,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000667,1993-11-02 06:00:00,17.32,-59.93,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000670,1993-11-04 06:00:00,14.1,-60.78,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000671,1993-11-04 06:00:00,14.1,-60.78,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000674,1993-11-09 06:00:00,13.85,-61.07,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000675,1993-11-09 06:00:00,13.85,-61.07,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000677,1993-11-09 06:00:00,13.85,-61.07,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000685,1993-12-09 06:00:00,11.8,-61.38,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000686,1993-12-09 06:00:00,11.8,-61.38,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000690,1993-12-18 06:00:00,13.45,-61.73,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000691,1993-12-18 06:00:00,13.45,-61.73,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000698,1993-12-16 06:00:00,16.38,-62.83,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000699,1993-12-16 06:00:00,16.38,-62.83,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000700,1993-12-18 06:00:00,17.42,-65.3,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000104,1990-04-29 05:00:00,29.14,-71.19,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000105,1990-04-29 05:00:00,29.14,-71.19,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000109,1990-08-16 05:00:00,44.55,-62.69,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000110,1990-08-16 05:00:00,44.55,-62.69,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000113,1990-08-17 05:00:00,42.71,-65.39,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000114,1990-08-17 05:00:00,42.71,-65.39,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000115,1990-08-22 05:00:00,42.74,-70.31,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000116,1990-08-22 05:00:00,42.74,-70.31,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000123,1991-04-20 05:00:00,25.87,-79.97,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000124,1991-04-20 05:00:00,25.87,-79.97,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000125,1991-04-20 05:00:00,25.65,-76.72,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000126,1991-04-20 05:00:00,25.65,-76.72,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000177,1991-07-02 05:00:00,41.91,-69.5,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0000178,1991-07-02 05:00:00,41.91,-69.5,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0000181,1991-07-04 05:00:00,41.03,-70.81,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000182,1991-07-04 05:00:00,41.03,-70.81,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000183,1991-10-11 05:00:00,40.98,-70.62,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000184,1991-10-11 05:00:00,40.98,-70.62,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000018,1989-11-29 06:00:00,17.8,-64.32,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000019,1989-11-29 06:00:00,17.8,-64.32,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000034,1989-12-06 06:00:00,15.1,-61.98,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000035,1989-12-06 06:00:00,15.1,-61.98,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000036,1989-12-06 06:00:00,13.98,-61.7,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000037,1989-12-06 06:00:00,13.98,-61.7,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000043,1989-12-13 06:00:00,13.05,-63.12,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000044,1989-12-13 06:00:00,13.05,-63.12,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000047,1989-12-14 06:00:00,14.68,-64.43,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000048,1989-12-14 06:00:00,14.68,-64.43,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000049,1989-12-15 06:00:00,15.8,-65.3,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000050,1989-12-15 06:00:00,15.8,-65.3,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000051,1989-12-15 06:00:00,16.48,-65.9,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0000052,1989-12-15 06:00:00,16.48,-65.9,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0000057,1989-12-17 06:00:00,17.9,-67.62,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000058,1989-12-17 06:00:00,17.9,-67.62,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000059,1989-12-17 06:00:00,17.9,-67.82,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000060,1989-12-17 06:00:00,17.9,-67.82,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000061,1989-12-18 06:00:00,18.03,-68.42,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000062,1989-12-18 06:00:00,18.03,-68.42,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000063,1989-12-18 06:00:00,17.4,-68.78,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000064,1989-12-18 06:00:00,17.4,-68.78,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000067,1989-12-22 06:00:00,16.68,-71.35,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000068,1989-12-22 06:00:00,16.68,-71.35,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000069,1989-12-23 06:00:00,17.35,-72.5,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000070,1989-12-23 06:00:00,17.35,-72.5,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000071,1989-12-24 06:00:00,16.22,-74.47,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000072,1989-12-24 06:00:00,16.22,-74.47,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000075,1989-12-25 06:00:00,16.48,-76.0,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000076,1989-12-25 06:00:00,16.48,-76.0,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000077,1989-12-27 06:00:00,16.88,-77.5,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000078,1989-12-27 06:00:00,16.88,-77.5,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000082,1990-04-13 05:00:00,22.27,-73.75,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000083,1990-04-13 05:00:00,22.27,-73.75,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000301,1992-01-03 06:00:00,24.6,-80.62,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000302,1992-01-03 06:00:00,24.6,-80.62,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000303,1992-01-03 06:00:00,24.9,-79.67,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000304,1992-01-03 06:00:00,24.9,-79.67,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000305,1992-01-04 06:00:00,25.25,-79.83,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000306,1992-01-04 06:00:00,25.25,-79.83,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000309,1992-02-15 06:00:00,26.35,-78.33,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000310,1992-02-15 06:00:00,26.35,-78.33,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000315,1992-02-18 06:00:00,26.73,-75.15,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000316,1992-02-18 06:00:00,26.73,-75.15,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000333,1992-03-04 06:00:00,15.63,-76.2,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000334,1992-03-04 06:00:00,15.63,-76.2,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000335,1992-03-05 06:00:00,16.37,-76.65,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000336,1992-03-05 06:00:00,16.37,-76.65,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000337,1992-03-05 06:00:00,17.23,-77.18,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000338,1992-03-05 06:00:00,17.23,-77.18,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000357,1992-03-20 06:00:00,24.73,-83.47,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000358,1992-03-20 06:00:00,24.73,-83.47,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000359,1992-04-21 05:00:00,26.12,-78.53,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000360,1992-04-21 05:00:00,26.12,-78.53,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000361,1992-04-21 05:00:00,26.32,-78.17,Ocean water,Neuston net,pieces/m3,0.00864,,retain independent source ID
+0211007-0000362,1992-04-21 05:00:00,26.32,-78.17,Ocean water,Neuston net,pieces/m3,0.00864,,retain independent source ID
+0211007-0000369,1992-04-24 05:00:00,24.82,-75.98,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000370,1992-04-24 05:00:00,24.82,-75.98,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000375,1992-04-27 05:00:00,24.22,-74.98,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000376,1992-04-27 05:00:00,24.22,-74.98,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000505,1992-11-02 06:00:00,17.03,-59.57,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000506,1992-11-02 06:00:00,17.03,-59.57,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000507,1992-11-02 06:00:00,16.08,-59.95,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000508,1992-11-02 06:00:00,16.08,-59.95,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000509,1992-11-03 06:00:00,14.77,-60.55,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000510,1992-11-03 06:00:00,14.77,-60.55,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000513,1992-11-07 06:00:00,14.23,-61.18,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000514,1992-11-07 06:00:00,14.23,-61.18,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000515,1992-11-08 06:00:00,13.35,-61.38,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0000516,1992-11-08 06:00:00,13.35,-61.38,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0000549,1993-02-10 06:00:00,26.17,-79.13,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000550,1993-02-10 06:00:00,26.17,-79.13,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000552,1993-02-10 06:00:00,25.85,-78.18,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000553,1993-02-10 06:00:00,25.85,-78.18,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000560,1993-02-15 06:00:00,22.9,-72.07,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0000561,1993-02-15 06:00:00,22.9,-72.07,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0000562,1993-02-16 06:00:00,21.1,-72.87,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000563,1993-02-16 06:00:00,21.1,-72.87,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000566,1993-02-20 06:00:00,15.9,-74.97,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000567,1993-02-20 06:00:00,15.9,-74.97,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000568,1993-02-28 06:00:00,10.53,-75.92,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000569,1993-02-28 06:00:00,10.53,-75.92,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000572,1993-03-02 06:00:00,12.48,-78.37,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000573,1993-03-02 06:00:00,12.48,-78.37,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000574,1993-03-03 06:00:00,13.92,-78.9,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000575,1993-03-03 06:00:00,13.92,-78.9,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000576,1993-03-04 06:00:00,15.57,-78.98,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000577,1993-03-04 06:00:00,15.57,-78.98,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000585,1993-03-30 06:00:00,25.98,-77.85,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000586,1993-03-30 06:00:00,25.98,-77.85,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000587,1993-03-31 06:00:00,25.6,-77.58,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000588,1993-03-31 06:00:00,25.6,-77.58,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000701,1993-12-18 06:00:00,17.42,-65.3,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000706,1993-12-20 06:00:00,18.47,-67.82,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000707,1993-12-20 06:00:00,18.47,-67.82,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000710,1993-12-29 06:00:00,21.28,-72.72,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000711,1993-12-29 06:00:00,21.28,-72.72,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000715,1994-02-09 06:00:00,27.5,-78.88,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000716,1994-02-09 06:00:00,27.5,-78.88,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000727,1994-03-25 06:00:00,26.0,-79.78,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000728,1994-03-25 06:00:00,26.0,-79.78,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000754,1994-04-17 05:00:00,16.57,-84.95,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000755,1994-04-17 05:00:00,16.57,-84.95,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000758,1994-05-10 05:00:00,25.62,-76.98,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000759,1994-05-10 05:00:00,25.62,-76.98,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000799,1994-08-07 05:00:00,40.67,-70.52,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000800,1994-08-07 05:00:00,40.67,-70.52,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000901,1995-03-30 06:00:00,25.75,-79.36,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000904,1995-04-01 06:00:00,25.79,-76.42,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0000905,1995-04-01 06:00:00,25.79,-76.42,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0000912,1995-05-09 05:00:00,25.42,-77.47,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000913,1995-05-09 05:00:00,25.42,-77.47,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000959,1995-06-26 05:00:00,39.66,-69.98,Ocean water,Neuston net,pieces/m3,0.01728,,retain independent source ID
+0211007-0000960,1995-06-26 05:00:00,39.66,-69.98,Ocean water,Neuston net,pieces/m3,0.01728,,retain independent source ID
+0211007-0000979,1995-10-20 05:00:00,40.43,-70.05,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000980,1995-10-20 05:00:00,40.43,-70.05,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000801,1994-08-07 05:00:00,40.1,-70.08,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000802,1994-08-07 05:00:00,40.1,-70.08,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000803,1994-08-08 05:00:00,39.35,-69.48,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000804,1994-08-08 05:00:00,39.35,-69.48,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000805,1994-08-09 05:00:00,39.22,-69.37,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000806,1994-08-09 05:00:00,39.22,-69.37,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000807,1994-08-11 05:00:00,41.03,-68.58,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0000808,1994-08-11 05:00:00,41.03,-68.58,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0000852,1994-12-02 06:00:00,15.9,-64.55,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000853,1994-12-02 06:00:00,15.9,-64.55,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000859,1994-12-05 06:00:00,13.47,-63.22,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000860,1994-12-05 06:00:00,13.47,-63.22,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000865,1994-12-07 06:00:00,12.57,-61.85,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000866,1994-12-07 06:00:00,12.57,-61.85,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000869,1994-12-08 06:00:00,13.2,-61.32,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000870,1994-12-08 06:00:00,13.2,-61.32,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000871,1994-12-11 06:00:00,12.42,-61.93,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000872,1994-12-11 06:00:00,12.42,-61.93,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000873,1994-12-16 06:00:00,12.07,-61.98,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000874,1994-12-16 06:00:00,12.07,-61.98,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000875,1994-12-16 06:00:00,12.58,-62.77,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000876,1994-12-16 06:00:00,12.58,-62.77,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000877,1994-12-18 06:00:00,13.9,-65.93,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000878,1994-12-18 06:00:00,13.9,-65.93,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000886,1994-12-23 06:00:00,17.15,-76.53,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000887,1994-12-23 06:00:00,17.15,-76.53,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000893,1995-01-28 06:00:00,26.22,-78.2,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000894,1995-01-28 06:00:00,26.22,-78.2,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0000900,1995-03-30 06:00:00,25.75,-79.36,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001657,1999-10-20 05:00:00,38.38,-69.57,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001658,1999-10-20 05:00:00,38.38,-69.57,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001660,1999-10-21 05:00:00,39.17,-66.08,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001661,1999-10-21 05:00:00,39.17,-66.08,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001680,1999-11-01 06:00:00,24.1,-58.43,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0001681,1999-11-01 06:00:00,24.1,-58.43,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0001689,1999-11-09 06:00:00,15.11,-60.49,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001690,1999-11-09 06:00:00,15.11,-60.49,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001693,1999-11-10 06:00:00,13.47,-60.41,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001694,1999-11-10 06:00:00,13.47,-60.41,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001021,1995-11-06 06:00:00,18.07,-60.15,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001022,1995-11-06 06:00:00,18.07,-60.15,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001029,1995-11-09 06:00:00,14.95,-60.43,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001030,1995-11-09 06:00:00,14.95,-60.43,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001031,1995-11-14 06:00:00,12.95,-60.15,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001032,1995-11-14 06:00:00,12.95,-60.15,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001033,1995-11-14 06:00:00,12.15,-60.27,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001034,1995-11-14 06:00:00,12.15,-60.27,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001035,1995-11-14 06:00:00,11.78,-60.42,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001036,1995-11-14 06:00:00,11.78,-60.42,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001098,1996-02-19 06:00:00,23.27,-74.92,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001099,1996-02-19 06:00:00,23.27,-74.92,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001802,2000-05-15 05:00:00,17.37,-65.25,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001803,2000-05-15 05:00:00,17.37,-65.25,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001805,2000-05-16 05:00:00,17.32,-66.41,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001806,2000-05-16 05:00:00,17.32,-66.41,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001383,1998-01-07 06:00:00,24.1,-82.25,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001384,1998-01-07 06:00:00,24.1,-82.25,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001385,1998-01-08 06:00:00,24.18,-81.0,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001386,1998-01-08 06:00:00,24.18,-81.0,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001730,2000-01-06 06:00:00,24.24,-81.86,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0001731,2000-01-06 06:00:00,24.24,-81.86,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0001732,2000-01-06 06:00:00,24.24,-81.83,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001733,2000-01-06 06:00:00,24.24,-81.83,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001129,1996-03-23 06:00:00,27.12,-83.27,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001130,1996-03-23 06:00:00,27.12,-83.27,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001131,1996-03-26 06:00:00,24.18,-83.73,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001132,1996-03-26 06:00:00,24.18,-83.73,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001263,1997-03-28 06:00:00,24.77,-79.73,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001264,1997-03-28 06:00:00,24.77,-79.73,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001265,1997-03-29 06:00:00,26.31,-79.6,Ocean water,Neuston net,pieces/m3,0.00864,,retain independent source ID
+0211007-0001266,1997-03-29 06:00:00,26.31,-79.6,Ocean water,Neuston net,pieces/m3,0.00864,,retain independent source ID
+0211007-0001267,1997-03-29 06:00:00,27.57,-79.73,Ocean water,Neuston net,pieces/m3,0.01512,,retain independent source ID
+0211007-0001268,1997-03-29 06:00:00,27.57,-79.73,Ocean water,Neuston net,pieces/m3,0.01512,,retain independent source ID
+0211007-0001269,1997-03-30 06:00:00,29.56,-79.7,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001270,1997-03-30 06:00:00,29.56,-79.7,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001283,1997-04-06 06:00:00,31.07,-69.71,Ocean water,Neuston net,pieces/m3,0.01728,,retain independent source ID
+0211007-0001284,1997-04-06 06:00:00,31.07,-69.71,Ocean water,Neuston net,pieces/m3,0.01728,,retain independent source ID
+0211007-0001953,2000-12-19 06:00:00,15.28,-72.43,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001954,2000-12-19 06:00:00,15.28,-72.43,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001972,2001-02-13 06:00:00,24.19,-80.66,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001973,2001-02-13 06:00:00,24.19,-80.66,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001987,2001-02-21 06:00:00,19.82,-75.51,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0001988,2001-02-21 06:00:00,19.82,-75.51,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002805,1992-04-24 05:00:00,26.36,-78.57,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002806,1992-04-24 05:00:00,26.36,-78.57,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002815,1992-04-30 05:00:00,25.38,-74.65,Ocean water,Neuston net,pieces/m3,0.0108,,retain independent source ID
+0211007-0002816,1992-04-30 05:00:00,25.38,-74.65,Ocean water,Neuston net,pieces/m3,0.0108,,retain independent source ID
+0211007-0002819,1992-05-01 05:00:00,25.87,-73.68,Ocean water,Neuston net,pieces/m3,0.0108,,retain independent source ID
+0211007-0002820,1992-05-01 05:00:00,25.87,-73.68,Ocean water,Neuston net,pieces/m3,0.0108,,retain independent source ID
+0211007-0002115,2001-07-23 05:00:00,42.22,-70.26,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002116,2001-07-23 05:00:00,42.22,-70.26,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002428,1987-12-08 06:00:00,13.27,-61.47,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002429,1987-12-08 06:00:00,13.27,-61.47,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002430,1987-12-12 06:00:00,12.5,-62.03,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002431,1987-12-12 06:00:00,12.5,-62.03,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002440,1987-12-14 06:00:00,12.27,-67.5,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002441,1987-12-14 06:00:00,12.27,-67.5,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002442,1987-12-15 06:00:00,11.94,-68.26,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002443,1987-12-15 06:00:00,11.94,-68.26,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002849,1992-05-14 05:00:00,34.6,-63.75,Ocean water,Neuston net,pieces/m3,0.0108,,retain independent source ID
+0211007-0002850,1992-05-14 05:00:00,34.6,-63.75,Ocean water,Neuston net,pieces/m3,0.0108,,retain independent source ID
+0211007-0002720,1991-11-12 06:00:00,13.12,-61.53,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002865,1992-05-18 05:00:00,42.0,-66.48,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002721,1991-11-12 06:00:00,13.12,-61.53,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002462,1987-12-28 06:00:00,16.36,-84.47,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0002866,1992-05-18 05:00:00,42.0,-66.48,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002722,1991-11-28 06:00:00,17.84,-65.0,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002463,1987-12-28 06:00:00,16.36,-84.47,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0002723,1991-11-28 06:00:00,17.84,-65.0,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002869,1992-05-19 05:00:00,42.58,-65.77,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002725,1991-11-30 06:00:00,15.22,-64.37,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002870,1992-05-19 05:00:00,42.58,-65.77,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002466,1987-12-28 06:00:00,16.23,-86.26,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002467,1987-12-28 06:00:00,16.23,-86.26,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002726,1991-11-30 06:00:00,15.22,-64.37,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002871,1992-05-20 05:00:00,42.66,-64.39,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0002872,1992-05-20 05:00:00,42.66,-64.39,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0002729,1991-12-01 06:00:00,12.35,-64.25,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002730,1991-12-01 06:00:00,12.35,-64.25,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002060,2001-05-13 05:00:00,19.83,-65.17,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002877,1992-05-24 05:00:00,43.93,-64.54,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002061,2001-05-13 05:00:00,19.83,-65.17,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002878,1992-05-24 05:00:00,43.93,-64.54,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002476,1989-05-26 05:00:00,38.87,-68.88,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002477,1989-05-26 05:00:00,38.87,-68.88,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002069,2001-05-16 05:00:00,22.12,-65.82,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002070,2001-05-16 05:00:00,22.12,-65.82,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002745,1991-12-19 06:00:00,20.98,-68.28,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002746,1991-12-19 06:00:00,20.98,-68.28,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002749,1991-12-28 06:00:00,20.43,-71.17,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002750,1991-12-28 06:00:00,20.43,-71.17,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002751,1991-12-28 06:00:00,20.68,-71.58,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002752,1991-12-28 06:00:00,20.68,-71.58,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002753,1991-12-29 06:00:00,21.32,-72.38,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002754,1991-12-29 06:00:00,21.32,-72.38,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002897,1992-06-22 05:00:00,40.2,-70.5,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002898,1992-06-22 05:00:00,40.2,-70.5,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002756,1992-01-14 06:00:00,26.28,-79.05,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002757,1992-01-14 06:00:00,26.28,-79.05,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002759,1992-01-16 06:00:00,26.02,-77.74,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002760,1992-01-16 06:00:00,26.02,-77.74,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002771,1992-02-28 06:00:00,14.25,-75.4,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0002772,1992-02-28 06:00:00,14.25,-75.4,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0002791,1992-04-05 06:00:00,25.75,-77.1,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002792,1992-04-05 06:00:00,25.75,-77.1,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002793,1992-04-06 05:00:00,25.77,-77.15,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002794,1992-04-06 05:00:00,25.77,-77.15,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002795,1992-04-06 05:00:00,25.4,-75.18,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002796,1992-04-06 05:00:00,25.4,-75.18,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002905,1992-06-26 05:00:00,40.37,-68.75,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002906,1992-06-26 05:00:00,40.37,-68.75,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002607,1990-04-27 05:00:00,22.2,-70.72,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002608,1990-04-27 05:00:00,22.2,-70.72,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002937,1992-09-01 05:00:00,41.1,-68.92,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002938,1992-09-01 05:00:00,41.1,-68.92,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002939,1992-09-02 05:00:00,40.63,-69.88,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0002940,1992-09-02 05:00:00,40.63,-69.88,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0002950,1992-10-18 05:00:00,40.78,-60.25,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002951,1992-10-18 05:00:00,40.78,-60.25,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002952,1992-10-20 05:00:00,38.2,-60.9,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002953,1992-10-20 05:00:00,38.2,-60.9,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002642,1991-02-17 06:00:00,16.63,-63.63,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0002643,1991-02-17 06:00:00,16.63,-63.63,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0002644,1991-02-18 06:00:00,15.68,-62.83,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0002645,1991-02-18 06:00:00,15.68,-62.83,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0002651,1991-03-13 06:00:00,17.35,-77.3,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0002652,1991-03-13 06:00:00,17.35,-77.3,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0002657,1991-03-15 06:00:00,19.03,-79.65,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002658,1991-03-15 06:00:00,19.03,-79.65,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002663,1991-03-23 06:00:00,23.47,-83.2,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002664,1991-03-23 06:00:00,23.47,-83.2,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002985,1992-11-01 06:00:00,19.57,-59.48,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002986,1992-11-01 06:00:00,19.57,-59.48,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002994,1992-11-07 06:00:00,13.72,-60.68,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002995,1992-11-07 06:00:00,13.72,-60.68,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002998,1992-11-09 06:00:00,12.32,-61.88,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002999,1992-11-09 06:00:00,12.32,-61.88,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003000,1992-11-09 06:00:00,11.72,-61.9,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002505,1989-06-16 05:00:00,43.44,-65.19,Ocean water,Neuston net,pieces/m3,0.001964,,retain independent source ID
+0211007-0002506,1989-06-16 05:00:00,43.44,-65.19,Ocean water,Neuston net,pieces/m3,0.001964,,retain independent source ID
+0211007-0002518,1989-07-21 05:00:00,41.6,-66.48,Ocean water,Neuston net,pieces/m3,0.01728,,retain independent source ID
+0211007-0002519,1989-07-21 05:00:00,41.6,-66.48,Ocean water,Neuston net,pieces/m3,0.01728,,retain independent source ID
+0211007-0002524,1989-07-22 05:00:00,43.8,-63.19,Ocean water,Neuston net,pieces/m3,0.004112,,retain independent source ID
+0211007-0002525,1989-07-22 05:00:00,43.8,-63.19,Ocean water,Neuston net,pieces/m3,0.004112,,retain independent source ID
+0211007-0002530,1989-07-24 05:00:00,44.49,-61.11,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0002531,1989-07-24 05:00:00,44.49,-61.11,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0002534,1989-07-25 05:00:00,45.41,-58.64,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002535,1989-07-25 05:00:00,45.41,-58.64,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002536,1989-07-25 05:00:00,46.29,-57.62,Ocean water,Neuston net,pieces/m3,0.002088,,retain independent source ID
+0211007-0002537,1989-07-25 05:00:00,46.29,-57.62,Ocean water,Neuston net,pieces/m3,0.002088,,retain independent source ID
+0211007-0002538,1989-07-27 05:00:00,47.41,-56.17,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002539,1989-07-27 05:00:00,47.41,-56.17,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002564,1989-08-17 05:00:00,43.09,-67.49,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002565,1989-08-17 05:00:00,43.09,-67.49,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002579,1990-04-12 05:00:00,24.62,-72.03,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002580,1990-04-12 05:00:00,24.62,-72.03,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002589,1990-04-15 05:00:00,24.08,-70.12,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0002590,1990-04-15 05:00:00,24.08,-70.12,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0002595,1990-04-16 05:00:00,22.93,-69.77,Ocean water,Neuston net,pieces/m3,0.035992,,retain independent source ID
+0211007-0002596,1990-04-16 05:00:00,22.93,-69.77,Ocean water,Neuston net,pieces/m3,0.035992,,retain independent source ID
+0211007-0002599,1990-04-17 05:00:00,21.75,-69.57,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0002600,1990-04-17 05:00:00,21.75,-69.57,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003401,1995-05-10 05:00:00,26.25,-79.3,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003642,1996-08-09 05:00:00,39.7,-69.75,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003643,1996-08-09 05:00:00,39.7,-69.75,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003644,1996-08-10 05:00:00,39.62,-68.58,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003645,1996-08-10 05:00:00,39.62,-68.58,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003646,1996-08-11 05:00:00,40.82,-68.98,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003647,1996-08-11 05:00:00,40.82,-68.98,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003649,1996-10-18 05:00:00,40.1,-70.16,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003650,1996-10-18 05:00:00,40.1,-70.16,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003651,1996-10-20 05:00:00,38.32,-69.29,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003652,1996-10-20 05:00:00,38.32,-69.29,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003695,1996-11-03 06:00:00,20.03,-60.15,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003696,1996-11-03 06:00:00,20.03,-60.15,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003697,1996-11-03 06:00:00,19.04,-60.33,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0003698,1996-11-03 06:00:00,19.04,-60.33,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0003699,1996-11-04 06:00:00,18.52,-60.49,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003700,1996-11-04 06:00:00,18.52,-60.49,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003802,1997-03-27 06:00:00,24.1,-80.57,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003402,1995-05-10 05:00:00,27.2,-79.5,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003403,1995-05-10 05:00:00,27.2,-79.5,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003803,1997-03-27 06:00:00,24.1,-80.57,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003207,1993-12-07 06:00:00,12.49,-61.68,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003208,1993-12-07 06:00:00,12.49,-61.68,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003703,1996-11-05 06:00:00,17.32,-61.0,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003704,1996-11-05 06:00:00,17.32,-61.0,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003705,1996-11-10 06:00:00,16.78,-60.19,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003706,1996-11-10 06:00:00,16.78,-60.19,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003711,1996-11-11 06:00:00,14.8,-60.14,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003712,1996-11-11 06:00:00,14.8,-60.14,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003713,1996-11-12 06:00:00,13.9,-60.15,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003714,1996-11-12 06:00:00,13.9,-60.15,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003721,1996-11-21 06:00:00,14.85,-61.69,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003722,1996-11-21 06:00:00,14.85,-61.69,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003725,1996-11-23 06:00:00,16.68,-62.0,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003726,1996-11-23 06:00:00,16.68,-62.0,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003745,1996-12-17 06:00:00,11.23,-62.23,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003746,1996-12-17 06:00:00,11.23,-62.23,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003747,1996-12-17 06:00:00,11.22,-62.23,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003748,1996-12-17 06:00:00,11.22,-62.23,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003758,1996-12-25 06:00:00,18.1,-78.53,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003759,1996-12-25 06:00:00,18.1,-78.53,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003760,1996-12-25 06:00:00,18.1,-78.53,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003761,1996-12-25 06:00:00,18.1,-78.53,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003762,1996-12-25 06:00:00,18.1,-78.53,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003790,1997-02-28 06:00:00,19.97,-69.03,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003791,1997-02-28 06:00:00,19.97,-69.03,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003217,1993-12-23 06:00:00,18.38,-75.45,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003218,1993-12-23 06:00:00,18.38,-75.45,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003221,1994-01-15 06:00:00,24.1,-81.03,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003222,1994-01-15 06:00:00,24.05,-80.15,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003223,1994-01-15 06:00:00,24.1,-81.03,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003224,1994-01-15 06:00:00,24.05,-80.15,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003325,1994-11-06 06:00:00,12.0,-61.48,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003130,1993-07-07 05:00:00,40.93,-70.42,Ocean water,Neuston net,pieces/m3,0.00864,,retain independent source ID
+0211007-0003326,1994-11-06 06:00:00,12.0,-61.48,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003131,1993-07-07 05:00:00,40.93,-70.42,Ocean water,Neuston net,pieces/m3,0.00864,,retain independent source ID
+0211007-0003132,1993-07-08 05:00:00,41.28,-68.82,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003133,1993-07-08 05:00:00,41.28,-68.82,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003441,1995-07-11 05:00:00,40.13,-69.95,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003137,1993-08-07 05:00:00,41.47,-70.52,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003442,1995-07-11 05:00:00,40.13,-69.95,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003138,1993-08-07 05:00:00,41.47,-70.52,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003139,1993-08-08 05:00:00,41.18,-70.87,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003337,1994-12-10 06:00:00,11.78,-62.95,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003140,1993-08-08 05:00:00,41.18,-70.87,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003338,1994-12-10 06:00:00,11.78,-62.95,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003143,1993-08-10 05:00:00,41.57,-69.4,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003339,1994-12-10 06:00:00,11.33,-63.63,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003340,1994-12-10 06:00:00,11.33,-63.63,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003144,1993-08-10 05:00:00,41.57,-69.4,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003145,1993-08-17 05:00:00,41.54,-70.73,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003146,1993-08-17 05:00:00,41.54,-70.73,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003345,1994-12-13 06:00:00,11.0,-66.07,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003346,1994-12-13 06:00:00,11.0,-66.07,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003349,1994-12-14 06:00:00,11.72,-67.75,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003153,1993-10-15 05:00:00,41.03,-71.07,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003350,1994-12-14 06:00:00,11.72,-67.75,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003154,1993-10-15 05:00:00,41.03,-71.07,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003155,1993-10-15 05:00:00,40.62,-71.52,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003254,1994-03-07 06:00:00,16.2,-84.6,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003846,1997-05-15 05:00:00,25.27,-77.23,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003355,1994-12-20 06:00:00,15.15,-70.6,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003156,1993-10-15 05:00:00,40.62,-71.52,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003356,1994-12-20 06:00:00,15.15,-70.6,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003848,1997-05-15 05:00:00,25.27,-77.23,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003255,1994-03-07 06:00:00,16.2,-84.6,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003357,1994-12-20 06:00:00,16.03,-71.08,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003256,1994-05-08 05:00:00,26.03,-79.58,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003358,1994-12-20 06:00:00,16.03,-71.08,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003257,1994-05-08 05:00:00,26.03,-79.58,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003258,1994-05-09 05:00:00,27.37,-79.79,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003359,1994-12-21 06:00:00,17.1,-71.45,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003259,1994-05-09 05:00:00,27.37,-79.79,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003360,1994-12-21 06:00:00,17.1,-71.45,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003159,1993-10-16 05:00:00,40.02,-71.3,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003160,1993-10-16 05:00:00,40.02,-71.3,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003260,1994-06-22 05:00:00,40.97,-70.53,Ocean water,Neuston net,pieces/m3,0.00648,,retain independent source ID
+0211007-0003161,1993-10-19 05:00:00,38.38,-69.28,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003261,1994-06-22 05:00:00,40.97,-70.53,Ocean water,Neuston net,pieces/m3,0.00648,,retain independent source ID
+0211007-0003162,1993-10-19 05:00:00,38.38,-69.28,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003164,1993-10-21 05:00:00,36.87,-64.17,Ocean water,Neuston net,pieces/m3,0.01728,,retain independent source ID
+0211007-0003264,1994-06-24 05:00:00,40.25,-70.23,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003165,1993-10-21 05:00:00,36.87,-64.17,Ocean water,Neuston net,pieces/m3,0.01728,,retain independent source ID
+0211007-0003265,1994-06-24 05:00:00,40.25,-70.23,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003566,1996-05-06 05:00:00,23.83,-81.97,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003567,1996-05-06 05:00:00,23.83,-81.97,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003863,1997-05-27 05:00:00,28.65,-71.97,Ocean water,Neuston net,pieces/m3,0.030828,,retain independent source ID
+0211007-0003864,1997-05-27 05:00:00,28.65,-71.97,Ocean water,Neuston net,pieces/m3,0.030828,,retain independent source ID
+0211007-0003956,1997-11-11 06:00:00,16.07,-61.95,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003579,1996-05-11 05:00:00,30.8,-79.85,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003957,1997-11-11 06:00:00,16.07,-61.95,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003580,1996-05-11 05:00:00,30.8,-79.85,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003581,1996-05-11 05:00:00,31.82,-79.12,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003958,1997-11-11 06:00:00,16.07,-61.95,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003582,1996-05-11 05:00:00,31.82,-79.12,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003959,1997-11-11 06:00:00,16.07,-61.95,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003960,1997-11-11 06:00:00,16.07,-61.95,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003962,1997-12-04 06:00:00,17.9,-64.62,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003963,1997-12-04 06:00:00,17.9,-64.62,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003286,1994-08-08 05:00:00,41.5,-70.63,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003287,1994-08-08 05:00:00,41.5,-70.63,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003966,1997-12-05 06:00:00,18.42,-64.32,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003192,1993-11-08 06:00:00,11.38,-59.92,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003193,1993-11-08 06:00:00,11.38,-59.92,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003967,1997-12-05 06:00:00,18.42,-64.32,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003194,1993-11-11 06:00:00,12.33,-61.82,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003968,1997-12-06 06:00:00,18.0,-63.85,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003195,1993-11-11 06:00:00,12.33,-61.82,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003969,1997-12-06 06:00:00,18.0,-63.85,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003292,1994-08-10 05:00:00,39.65,-69.13,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003970,1997-12-07 06:00:00,16.1,-62.23,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003293,1994-08-10 05:00:00,39.65,-69.13,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003196,1993-11-19 06:00:00,15.75,-62.5,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003971,1997-12-07 06:00:00,16.1,-62.23,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003197,1993-11-19 06:00:00,15.75,-62.5,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003972,1997-12-08 06:00:00,15.48,-62.53,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003973,1997-12-08 06:00:00,15.48,-62.53,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003198,1993-12-02 06:00:00,18.48,-64.25,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003199,1993-12-02 06:00:00,18.48,-64.25,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003974,1997-12-08 06:00:00,14.88,-62.52,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003975,1997-12-08 06:00:00,14.88,-62.52,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003400,1995-05-10 05:00:00,26.25,-79.3,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003978,1997-12-10 06:00:00,12.47,-62.47,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003979,1997-12-10 06:00:00,12.47,-62.47,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003984,1997-12-12 06:00:00,10.52,-64.7,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003985,1997-12-12 06:00:00,10.52,-64.7,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003986,1997-12-14 06:00:00,11.98,-68.1,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003987,1997-12-14 06:00:00,11.98,-68.1,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003988,1997-12-17 06:00:00,12.6,-69.35,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003989,1997-12-17 06:00:00,12.6,-69.35,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003990,1997-12-18 06:00:00,13.32,-69.8,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003991,1997-12-18 06:00:00,13.32,-69.8,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003994,1997-12-19 06:00:00,14.9,-70.38,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003995,1997-12-19 06:00:00,14.9,-70.38,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003998,1997-12-20 06:00:00,16.02,-71.78,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003999,1997-12-20 06:00:00,16.02,-71.78,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004000,1997-12-20 06:00:00,16.78,-72.77,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0003001,1992-11-09 06:00:00,11.72,-61.9,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003006,1992-11-19 06:00:00,16.73,-63.68,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003007,1992-11-19 06:00:00,16.73,-63.68,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003038,1993-01-17 06:00:00,24.53,-83.35,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003039,1993-01-17 06:00:00,24.53,-83.35,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003052,1993-01-28 06:00:00,23.74,-80.69,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003053,1993-01-28 06:00:00,23.74,-80.69,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003074,1993-02-21 06:00:00,18.8,-74.97,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003075,1993-02-21 06:00:00,18.8,-74.97,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003087,1993-03-02 06:00:00,15.38,-76.0,Ocean water,Neuston net,pieces/m3,0.00648,,retain independent source ID
+0211007-0003088,1993-03-02 06:00:00,15.38,-76.0,Ocean water,Neuston net,pieces/m3,0.00648,,retain independent source ID
+0211007-0003095,1993-03-08 06:00:00,16.5,-82.18,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003096,1993-03-08 06:00:00,16.5,-82.18,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003099,1993-03-10 06:00:00,16.22,-85.88,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0003100,1993-03-10 06:00:00,16.22,-85.88,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004001,1997-12-20 06:00:00,16.78,-72.77,Ocean water,Neuston net,pieces/m3,0.00216,,retain independent source ID
+0211007-0004002,1997-12-21 06:00:00,16.88,-73.62,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004003,1997-12-21 06:00:00,16.88,-73.62,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004004,1997-12-21 06:00:00,16.72,-74.38,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004005,1997-12-21 06:00:00,16.72,-74.38,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004006,1997-12-22 06:00:00,16.62,-75.3,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004007,1997-12-22 06:00:00,16.62,-75.3,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004013,1997-12-25 06:00:00,16.75,-81.12,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004014,1997-12-25 06:00:00,16.75,-81.12,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004022,1998-02-12 06:00:00,28.0,-80.02,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004023,1998-02-12 06:00:00,28.0,-80.02,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004601,2000-12-04 06:00:00,15.73,-65.21,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004602,2000-12-04 06:00:00,15.73,-65.21,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004609,2000-12-08 06:00:00,11.32,-67.08,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004610,2000-12-08 06:00:00,11.32,-67.08,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004729,2001-05-01 05:00:00,31.01,-78.76,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004730,2001-05-01 05:00:00,31.01,-78.76,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004631,2000-12-22 06:00:00,17.15,-80.35,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004632,2000-12-22 06:00:00,17.15,-80.35,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004201,1998-11-09 06:00:00,15.73,-60.3,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004202,1998-11-09 06:00:00,15.73,-60.3,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004595,2000-12-02 06:00:00,15.65,-65.51,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004596,2000-12-02 06:00:00,15.65,-65.51,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004200,1998-11-09 06:00:00,15.73,-60.3,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004268,1999-02-20 06:00:00,25.34,-68.47,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0004269,1999-02-20 06:00:00,25.34,-68.47,Ocean water,Neuston net,pieces/m3,0.00432,,retain independent source ID
+0211007-0004273,1999-02-20 06:00:00,25.27,-68.2,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0004274,1999-02-20 06:00:00,25.27,-68.2,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005605,2006-04-13 05:00:00,16.67,-79.33,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005606,2006-04-13 05:00:00,16.67,-79.33,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005119,2004-01-28 06:00:00,23.85,-81.88,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005120,2004-01-28 06:00:00,23.85,-81.88,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005124,2004-01-30 06:00:00,24.78,-83.3,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005125,2004-01-30 06:00:00,24.78,-83.3,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005242,2004-10-18 05:00:00,39.71,-67.97,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005243,2004-10-18 05:00:00,39.71,-67.97,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005244,2004-10-18 05:00:00,39.71,-67.97,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005245,2004-10-18 05:00:00,39.71,-67.97,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005247,2004-10-18 05:00:00,39.62,-66.49,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005248,2004-10-18 05:00:00,39.62,-66.49,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005254,2004-10-24 05:00:00,29.18,-58.51,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005255,2004-10-24 05:00:00,29.18,-58.51,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005256,2004-10-24 05:00:00,29.18,-58.51,Ocean water,Neuston net,pieces/m3,0.00864,,retain independent source ID
+0211007-0005257,2004-10-24 05:00:00,29.18,-58.51,Ocean water,Neuston net,pieces/m3,0.00864,,retain independent source ID
+0211007-0005258,2004-10-24 05:00:00,29.18,-58.51,Ocean water,Neuston net,pieces/m3,0.00864,,retain independent source ID
+0211007-0005259,2004-10-24 05:00:00,28.63,-58.22,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005260,2004-10-24 05:00:00,28.63,-58.22,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005261,2004-10-24 05:00:00,28.63,-58.22,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005262,2004-10-24 05:00:00,28.63,-58.22,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005273,2004-11-04 06:00:00,14.54,-60.61,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005274,2004-11-04 06:00:00,14.54,-60.61,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005275,2004-11-04 06:00:00,14.54,-60.61,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005276,2004-11-04 06:00:00,14.54,-60.61,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005277,2004-11-04 06:00:00,14.54,-60.61,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005280,2004-11-09 06:00:00,13.88,-61.71,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005281,2004-11-09 06:00:00,13.88,-61.71,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005282,2004-11-09 06:00:00,13.88,-61.71,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005283,2004-11-09 06:00:00,13.88,-61.71,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211007-0005284,2004-11-09 06:00:00,13.88,-61.71,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211008-0000113,2002-02-18 06:00:00,-14.7,-147.8,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211008-0000114,2002-02-18 06:00:00,-14.7,-147.8,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211008-0000115,2002-02-18 06:00:00,-14.74,-147.8,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211008-0000116,2002-02-18 06:00:00,-14.74,-147.8,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0211009-0001146,2016-05-06 05:00:00,18.3642,-64.7255,Ocean water,Grab sample,pieces/m3,0.0,,retain independent source ID
+0211009-0001147,2016-05-06 05:00:00,18.3642,-64.7255,Ocean water,Grab sample,pieces/m3,0.0,,retain independent source ID
+0270539-0000065,2016-08-10 05:00:00,80.56208,8.00078,Ocean water,CTD rosette sampler,pieces/m3,95.0,,retain independent source ID
+0270539-0000066,2016-08-10 05:00:00,80.56208,8.00078,Ocean water,CTD rosette sampler,pieces/m3,95.0,,retain independent source ID
+0270539-0000071,2016-08-22 05:00:00,89.66148,52.0587,Ocean water,CTD rosette sampler,pieces/m3,83.0,,retain independent source ID
+0270539-0000075,2016-08-22 05:00:00,89.66148,52.0587,Ocean water,CTD rosette sampler,pieces/m3,83.0,,retain independent source ID
+0270539-0000078,2016-08-23 05:00:00,88.6113,-121.77868,Ocean water,CTD rosette sampler,pieces/m3,21.0,,retain independent source ID
+0270539-0000079,2016-08-23 05:00:00,88.6113,-121.77868,Ocean water,CTD rosette sampler,pieces/m3,21.0,,retain independent source ID
+0270539-0000080,2016-08-23 05:00:00,88.6113,-121.77868,Ocean water,CTD rosette sampler,pieces/m3,21.0,,retain independent source ID
+0270539-0000081,2016-08-23 05:00:00,88.6113,-121.77868,Ocean water,CTD rosette sampler,pieces/m3,0.0,,retain independent source ID
+0270539-0000082,2016-08-23 05:00:00,88.6113,-121.77868,Ocean water,CTD rosette sampler,pieces/m3,0.0,,retain independent source ID
+0270539-0000083,2016-08-26 05:00:00,86.75014,-140.88221,Ocean water,CTD rosette sampler,pieces/m3,0.0,,retain independent source ID
+0270539-0000085,2016-08-26 05:00:00,86.75014,-140.88221,Ocean water,CTD rosette sampler,pieces/m3,0.0,,retain independent source ID
+0270539-0000086,2016-08-26 05:00:00,86.75014,-140.88221,Ocean water,CTD rosette sampler,pieces/m3,0.0,,retain independent source ID
+0270539-0000087,2016-08-26 05:00:00,86.75014,-140.88221,Ocean water,CTD rosette sampler,pieces/m3,21.0,,retain independent source ID
+0270539-0000088,2016-08-26 05:00:00,86.75014,-140.88221,Ocean water,CTD rosette sampler,pieces/m3,21.0,,retain independent source ID
+0270539-0000089,2016-09-10 05:00:00,88.06206,80.27812,Ocean water,CTD rosette sampler,pieces/m3,21.0,,retain independent source ID
+0270539-0000091,2016-09-10 05:00:00,88.06206,80.27812,Ocean water,CTD rosette sampler,pieces/m3,21.0,,retain independent source ID
+0270539-0000093,2016-09-10 05:00:00,88.06206,80.27812,Ocean water,CTD rosette sampler,pieces/m3,21.0,,retain independent source ID
+0270539-0000095,2016-09-11 05:00:00,88.04016,10.04138,Ocean water,CTD rosette sampler,pieces/m3,21.0,,retain independent source ID
+0270539-0000097,2016-09-11 05:00:00,88.04016,10.04138,Ocean water,CTD rosette sampler,pieces/m3,21.0,,retain independent source ID
+0270539-0000098,2016-09-11 05:00:00,88.04016,10.04138,Ocean water,CTD rosette sampler,pieces/m3,21.0,,retain independent source ID
+0270539-0000099,2016-09-11 05:00:00,88.04016,10.04138,Ocean water,CTD rosette sampler,pieces/m3,0.0,,retain independent source ID
+0270539-0000100,2016-09-11 05:00:00,88.04016,10.04138,Ocean water,CTD rosette sampler,pieces/m3,0.0,,retain independent source ID
+0270539-0000101,2016-09-14 05:00:00,84.40488,17.45691,Ocean water,CTD rosette sampler,pieces/m3,21.0,,retain independent source ID
+0270539-0000102,2016-09-14 05:00:00,84.40488,17.45691,Ocean water,CTD rosette sampler,pieces/m3,21.0,,retain independent source ID
+0270539-0000103,2016-09-14 05:00:00,84.40488,17.45691,Ocean water,CTD rosette sampler,pieces/m3,21.0,,retain independent source ID
+0270539-0000105,2016-09-14 05:00:00,84.40488,17.45691,Ocean water,CTD rosette sampler,pieces/m3,21.0,,retain independent source ID
+0270539-0000106,2016-09-14 05:00:00,84.40488,17.45691,Ocean water,CTD rosette sampler,pieces/m3,21.0,,retain independent source ID
+0259692-0000399,2020-11-21 06:00:00,56.031167,-3.560333,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0259692-0000514,2020-11-21 06:00:00,56.031167,-3.560333,Ocean water,Neuston net,pieces/m3,0.0,,retain independent source ID
+0278002-0000023,2017-05-18 05:00:00,57.3045,-10.3825,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000025,2017-05-18 05:00:00,57.3045,-10.3825,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000027,2017-05-18 05:00:00,57.3045,-10.3825,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000028,2017-05-18 05:00:00,57.3045,-10.3825,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000030,2017-05-18 05:00:00,57.3045,-10.3825,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000033,2017-05-18 05:00:00,57.298,-10.374833,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000036,2017-05-18 05:00:00,57.298,-10.374833,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000044,2017-05-18 05:00:00,57.298,-10.374833,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000046,2017-05-18 05:00:00,57.298,-10.374833,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000047,2017-05-18 05:00:00,57.298,-10.374833,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000051,2017-05-18 05:00:00,57.298,-10.374833,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000052,2017-05-18 05:00:00,57.298,-10.374833,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000056,2017-05-18 05:00:00,57.298,-10.374833,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000057,2017-05-18 05:00:00,57.298,-10.374833,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000058,2017-05-18 05:00:00,57.298,-10.374833,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000060,2017-05-18 05:00:00,57.298,-10.374833,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000065,2017-05-18 05:00:00,57.298,-10.39,Ocean sediment,Megacorer,pieces/kg dry weight,131.578947,,retain independent source ID
+0278002-0000071,2017-05-18 05:00:00,57.298,-10.39,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000075,2017-05-18 05:00:00,57.298,-10.39,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000079,2017-05-18 05:00:00,57.298,-10.39,Ocean sediment,Megacorer,pieces/kg dry weight,131.578947,,retain independent source ID
+0278002-0000080,2017-05-18 05:00:00,57.298,-10.39,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0277839-0000005,2019-06-17 05:00:00,28.152519,-16.43179,Beach,Stainless steel spoon,pieces/m3,2960.0,,retain independent source ID
+0277839-0000009,2019-06-17 05:00:00,28.152519,-16.43179,Beach,Stainless steel spoon,pieces/m3,2960.0,,retain independent source ID
+0277996-0000022,2017-07-13 05:00:00,25.22152,121.64982,Beach,Metal scoop,pieces/m3,71200.0,,retain independent source ID
+0278270-0000075,2018-05-04 05:00:00,19.541887,-90.70652,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000076,2018-05-04 05:00:00,19.541887,-90.70652,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000177,2018-06-09 05:00:00,20.751055,-105.37303,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000181,2018-06-11 05:00:00,22.375112,-105.68474,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000182,2018-06-11 05:00:00,22.375112,-105.68474,Beach,PVC cylinder,pieces/m3,2820.874471,,retain independent source ID
+0278270-0000183,2018-06-11 05:00:00,22.375112,-105.68474,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000184,2018-06-11 05:00:00,22.375112,-105.68474,Beach,PVC cylinder,pieces/m3,2820.874471,,retain independent source ID
+0278270-0000185,2018-06-11 05:00:00,22.375112,-105.68474,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000186,2018-06-11 05:00:00,22.375112,-105.68474,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000188,2018-06-11 05:00:00,22.375112,-105.68474,Beach,PVC cylinder,pieces/m3,2820.874471,,retain independent source ID
+0278270-0000189,2018-06-11 05:00:00,22.375112,-105.68474,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000190,2018-06-11 05:00:00,22.375112,-105.68474,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000191,2018-06-13 05:00:00,21.525186,-105.278947,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000192,2018-06-13 05:00:00,21.525186,-105.278947,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000194,2018-06-13 05:00:00,21.525186,-105.278947,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000195,2018-06-13 05:00:00,21.525186,-105.278947,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000196,2018-06-13 05:00:00,21.525186,-105.278947,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000197,2018-06-13 05:00:00,21.525186,-105.278947,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000198,2018-06-13 05:00:00,21.525186,-105.278947,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000202,2018-06-15 05:00:00,25.297939,-108.533008,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000203,2018-06-15 05:00:00,25.297939,-108.533008,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000204,2018-06-15 05:00:00,25.297939,-108.533008,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000205,2018-06-15 05:00:00,25.297939,-108.533008,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000206,2018-06-15 05:00:00,25.297939,-108.533008,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000207,2018-06-15 05:00:00,25.297939,-108.533008,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000208,2018-06-15 05:00:00,25.297939,-108.533008,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000209,2018-06-15 05:00:00,25.297939,-108.533008,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000210,2018-06-15 05:00:00,25.297939,-108.533008,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000211,2018-06-16 05:00:00,23.301153,-106.488458,Beach,PVC cylinder,pieces/m3,8462.623413,,retain independent source ID
+0278270-0000214,2018-06-16 05:00:00,23.301153,-106.488458,Beach,PVC cylinder,pieces/m3,8462.623413,,retain independent source ID
+0278270-0000217,2018-06-16 05:00:00,23.301153,-106.488458,Beach,PVC cylinder,pieces/m3,10578.279267,,retain independent source ID
+0278270-0000220,2018-06-16 05:00:00,23.301153,-106.488458,Beach,PVC cylinder,pieces/m3,10578.279267,,retain independent source ID
+0278270-0000221,2018-06-19 05:00:00,27.916643,-110.775325,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000222,2018-06-19 05:00:00,27.916643,-110.775325,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000223,2018-06-19 05:00:00,27.916643,-110.775325,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000226,2018-06-19 05:00:00,27.916643,-110.775325,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000227,2018-06-19 05:00:00,27.916643,-110.775325,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000228,2018-06-19 05:00:00,27.916643,-110.775325,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000229,2018-06-19 05:00:00,27.916643,-110.775325,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000230,2018-06-19 05:00:00,27.916643,-110.775325,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000232,2018-06-21 05:00:00,28.859672,-112.030125,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000233,2018-06-21 05:00:00,28.859672,-112.030125,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000235,2018-06-21 05:00:00,28.859672,-112.030125,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000238,2018-06-21 05:00:00,28.859672,-112.030125,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000239,2018-06-21 05:00:00,28.859672,-112.030125,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000240,2018-06-21 05:00:00,28.859672,-112.030125,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000241,2018-06-23 05:00:00,31.29732,-113.541203,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000242,2018-06-23 05:00:00,31.29732,-113.541203,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000243,2018-06-23 05:00:00,31.29732,-113.541203,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000244,2018-06-23 05:00:00,31.29732,-113.541203,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000245,2018-06-23 05:00:00,31.29732,-113.541203,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000246,2018-06-23 05:00:00,31.29732,-113.541203,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000247,2018-06-23 05:00:00,31.29732,-113.541203,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000248,2018-06-23 05:00:00,31.29732,-113.541203,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000249,2018-06-23 05:00:00,31.29732,-113.541203,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000250,2018-06-23 05:00:00,31.29732,-113.541203,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000251,2018-06-25 05:00:00,31.680124,-114.495158,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000252,2018-06-25 05:00:00,31.680124,-114.495158,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000254,2018-06-25 05:00:00,31.680124,-114.495158,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000256,2018-06-25 05:00:00,31.680124,-114.495158,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000257,2018-06-25 05:00:00,31.680124,-114.495158,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000258,2018-06-25 05:00:00,31.680124,-114.495158,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000259,2018-06-25 05:00:00,31.680124,-114.495158,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000261,2018-06-29 05:00:00,32.232574,-116.926193,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000262,2018-06-29 05:00:00,32.232574,-116.926193,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000264,2018-06-29 05:00:00,32.232574,-116.926193,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000267,2018-06-29 05:00:00,32.232574,-116.926193,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000268,2018-06-29 05:00:00,32.232574,-116.926193,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000269,2018-06-29 05:00:00,32.232574,-116.926193,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000270,2018-06-29 05:00:00,32.232574,-116.926193,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000271,2018-07-04 05:00:00,31.022322,-114.832718,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000273,2018-07-04 05:00:00,31.022322,-114.832718,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000274,2018-07-04 05:00:00,31.022322,-114.832718,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000077,2018-05-04 05:00:00,19.541887,-90.70652,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000078,2018-05-04 05:00:00,19.541887,-90.70652,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000277,2018-07-04 05:00:00,31.022322,-114.832718,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000079,2018-05-04 05:00:00,19.541887,-90.70652,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0277998-0000052,2019-09-07 05:00:00,22.36101,91.874887,Ocean sediment,Ekman dredge,pieces/kg dry weight,205.0,,retain independent source ID
+0277998-0000053,2019-09-07 05:00:00,22.36101,91.874887,Ocean sediment,Ekman dredge,pieces/kg dry weight,205.0,,retain independent source ID
+0277998-0000085,2020-03-14 05:00:00,22.34364,91.869161,Ocean sediment,Ekman dredge,pieces/kg dry weight,130.0,,retain independent source ID
+0277998-0000086,2020-03-14 05:00:00,22.34364,91.869161,Ocean sediment,Ekman dredge,pieces/kg dry weight,130.0,,retain independent source ID
+0277998-0000089,2020-03-14 05:00:00,22.326398,91.854782,Ocean sediment,Ekman dredge,pieces/kg dry weight,165.0,,retain independent source ID
+0277998-0000090,2020-03-14 05:00:00,22.326398,91.854782,Ocean sediment,Ekman dredge,pieces/kg dry weight,165.0,,retain independent source ID
+0278002-0000006,2017-05-18 05:00:00,57.3045,-10.3825,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000008,2017-05-18 05:00:00,57.3045,-10.3825,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000010,2017-05-18 05:00:00,57.3045,-10.3825,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000011,2017-05-18 05:00:00,57.3045,-10.3825,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000014,2017-05-18 05:00:00,57.3045,-10.3825,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000017,2017-05-18 05:00:00,57.3045,-10.3825,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000019,2017-05-18 05:00:00,57.3045,-10.3825,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0278002-0000020,2017-05-18 05:00:00,57.3045,-10.3825,Ocean sediment,Megacorer,pieces/kg dry weight,0.0,,retain independent source ID
+0277996-0000026,2017-07-06 05:00:00,25.21756,121.6519,Beach,Metal scoop,pieces/m3,2800.0,,retain independent source ID
+0278270-0000080,2018-05-04 05:00:00,19.541887,-90.70652,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000278,2018-07-04 05:00:00,31.022322,-114.832718,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000081,2018-05-05 05:00:00,21.29148,-89.634561,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000280,2018-07-04 05:00:00,31.022322,-114.832718,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000082,2018-05-05 05:00:00,21.29148,-89.634561,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0277996-0000028,2017-07-06 05:00:00,25.21756,121.6519,Beach,Metal scoop,pieces/m3,2800.0,,retain independent source ID
+0278270-0000281,2018-07-11 05:00:00,26.729392,-111.906818,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000283,2018-07-11 05:00:00,26.729392,-111.906818,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000284,2018-07-11 05:00:00,26.729392,-111.906818,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000084,2018-05-05 05:00:00,21.29148,-89.634561,Beach,PVC cylinder,pieces/m3,2820.874471,,retain independent source ID
+0278270-0000285,2018-07-11 05:00:00,26.729392,-111.906818,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000286,2018-07-11 05:00:00,26.729392,-111.906818,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000086,2018-05-05 05:00:00,21.29148,-89.634561,Beach,PVC cylinder,pieces/m3,2820.874471,,retain independent source ID
+0278270-0000287,2018-07-11 05:00:00,26.729392,-111.906818,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000288,2018-07-11 05:00:00,26.729392,-111.906818,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0277996-0000031,2017-07-06 05:00:00,25.21756,121.6519,Beach,Metal scoop,pieces/m3,5600.0,,retain independent source ID
+0277996-0000032,2017-07-06 05:00:00,25.21756,121.6519,Beach,Metal scoop,pieces/m3,1600.0,,retain independent source ID
+0277996-0000033,2017-07-06 05:00:00,25.21756,121.6519,Beach,Metal scoop,pieces/m3,1600.0,,retain independent source ID
+0278270-0000088,2018-05-05 05:00:00,21.29148,-89.634561,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000289,2018-07-11 05:00:00,26.729392,-111.906818,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0277996-0000034,2017-07-06 05:00:00,25.21756,121.6519,Beach,Metal scoop,pieces/m3,5600.0,,retain independent source ID
+0278270-0000089,2018-05-05 05:00:00,21.29148,-89.634561,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0277996-0000035,2017-07-06 05:00:00,25.21756,121.6519,Beach,Metal scoop,pieces/m3,2800.0,,retain independent source ID
+0278270-0000090,2018-05-05 05:00:00,21.29148,-89.634561,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000290,2018-07-11 05:00:00,26.729392,-111.906818,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000091,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000092,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000291,2018-07-13 05:00:00,24.14189,-110.349147,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0277996-0000036,2017-07-06 05:00:00,25.21756,121.6519,Beach,Metal scoop,pieces/m3,3600.0,,retain independent source ID
+0278270-0000292,2018-07-13 05:00:00,24.14189,-110.349147,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000093,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000293,2018-07-13 05:00:00,24.14189,-110.349147,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0277996-0000037,2017-07-06 05:00:00,25.21756,121.6519,Beach,Metal scoop,pieces/m3,800.0,,retain independent source ID
+0278270-0000294,2018-07-13 05:00:00,24.14189,-110.349147,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000295,2018-07-13 05:00:00,24.14189,-110.349147,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000095,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000096,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000296,2018-07-13 05:00:00,24.14189,-110.349147,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000297,2018-07-13 05:00:00,24.14189,-110.349147,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000097,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000098,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000099,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000298,2018-07-13 05:00:00,24.14189,-110.349147,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000001,2018-04-08 05:00:00,22.282206,-97.798196,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0277996-0000043,2017-07-06 05:00:00,25.21756,121.6519,Beach,Metal scoop,pieces/m3,800.0,,retain independent source ID
+0277997-0000019,2019-03-22 05:00:00,21.434722,91.964167,Beach,Trowel,pieces/m3,960.0,,retain independent source ID
+0278270-0000100,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000299,2018-07-13 05:00:00,24.14189,-110.349147,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0277996-0000044,2017-07-06 05:00:00,25.21756,121.6519,Beach,Metal scoop,pieces/m3,3600.0,,retain independent source ID
+0278270-0000002,2018-04-08 05:00:00,22.282206,-97.798196,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0277997-0000020,2019-03-22 05:00:00,21.434722,91.964167,Beach,Trowel,pieces/m3,800.0,,retain independent source ID
+0278270-0000102,2018-05-10 05:00:00,20.63028,-87.065838,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0277996-0000045,2017-07-06 05:00:00,25.21756,121.6519,Beach,Metal scoop,pieces/m3,1600.0,,retain independent source ID
+0278270-0000300,2018-07-13 05:00:00,24.14189,-110.349147,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000003,2018-04-08 05:00:00,22.282206,-97.798196,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0277997-0000021,2019-03-22 05:00:00,21.434722,91.964167,Beach,Trowel,pieces/m3,960.0,,retain independent source ID
+0278270-0000103,2018-05-10 05:00:00,20.63028,-87.065838,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000004,2018-04-08 05:00:00,22.282206,-97.798196,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000005,2018-04-08 05:00:00,22.282206,-97.798196,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000301,2018-07-07 05:00:00,31.828258,-116.609493,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0277996-0000046,2017-07-06 05:00:00,25.21756,121.6519,Beach,Metal scoop,pieces/m3,0.0,,retain independent source ID
+0277997-0000022,2019-03-22 05:00:00,21.434722,91.964167,Beach,Trowel,pieces/m3,1200.0,,retain independent source ID
+0278270-0000104,2018-05-10 05:00:00,20.63028,-87.065838,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000006,2018-04-08 05:00:00,22.282206,-97.798196,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0277996-0000047,2017-07-06 05:00:00,25.21756,121.6519,Beach,Metal scoop,pieces/m3,0.0,,retain independent source ID
+0278270-0000302,2018-07-07 05:00:00,31.828258,-116.609493,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000105,2018-05-10 05:00:00,20.63028,-87.065838,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000007,2018-04-08 05:00:00,22.282206,-97.798196,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0277997-0000024,2019-03-22 05:00:00,21.434722,91.964167,Beach,Trowel,pieces/m3,800.0,,retain independent source ID
+0278270-0000303,2018-07-07 05:00:00,31.828258,-116.609493,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000304,2018-07-07 05:00:00,31.828258,-116.609493,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000008,2018-04-08 05:00:00,22.282206,-97.798196,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000305,2018-07-07 05:00:00,31.828258,-116.609493,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0277997-0000026,2019-03-22 05:00:00,21.434722,91.964167,Beach,Trowel,pieces/m3,1200.0,,retain independent source ID
+0278270-0000306,2018-07-07 05:00:00,31.828258,-116.609493,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000108,2018-05-10 05:00:00,20.63028,-87.065838,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000307,2018-07-07 05:00:00,31.828258,-116.609493,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0277996-0000051,2017-07-25 05:00:00,25.21555,121.65343,Beach,Metal scoop,pieces/m3,4800.0,,retain independent source ID
+0278270-0000308,2018-07-07 05:00:00,31.828258,-116.609493,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000310,2018-07-07 05:00:00,31.828258,-116.609493,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000012,2018-04-10 05:00:00,21.289833,-97.420017,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000311,2018-07-14 05:00:00,23.327094,-110.174193,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0277997-0000029,2019-03-23 05:00:00,21.329722,92.029167,Beach,Trowel,pieces/m3,1600.0,,retain independent source ID
+0277996-0000053,2017-07-25 05:00:00,25.21555,121.65343,Beach,Metal scoop,pieces/m3,0.0,,retain independent source ID
+0278270-0000111,2018-05-26 05:00:00,15.663106,-96.518496,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000013,2018-04-10 05:00:00,21.289833,-97.420017,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000312,2018-07-14 05:00:00,23.327094,-110.174193,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000014,2018-04-10 05:00:00,21.289833,-97.420017,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0277997-0000030,2019-03-23 05:00:00,21.329722,92.029167,Beach,Trowel,pieces/m3,1840.0,,retain independent source ID
+0277996-0000054,2017-07-25 05:00:00,25.21555,121.65343,Beach,Metal scoop,pieces/m3,4800.0,,retain independent source ID
+0278270-0000015,2018-04-10 05:00:00,21.289833,-97.420017,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000313,2018-07-14 05:00:00,23.327094,-110.174193,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000016,2018-04-10 05:00:00,21.289833,-97.420017,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000113,2018-05-26 05:00:00,15.663106,-96.518496,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000314,2018-07-14 05:00:00,23.327094,-110.174193,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0277997-0000031,2019-03-23 05:00:00,21.329722,92.029167,Beach,Trowel,pieces/m3,1440.0,,retain independent source ID
+0277997-0000032,2019-03-23 05:00:00,21.329722,92.029167,Beach,Trowel,pieces/m3,1840.0,,retain independent source ID
+0278270-0000017,2018-04-10 05:00:00,21.289833,-97.420017,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000114,2018-05-26 05:00:00,15.663106,-96.518496,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000315,2018-07-14 05:00:00,23.327094,-110.174193,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000018,2018-04-10 05:00:00,21.289833,-97.420017,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000115,2018-05-26 05:00:00,15.663106,-96.518496,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0277997-0000033,2019-03-23 05:00:00,21.329722,92.029167,Beach,Trowel,pieces/m3,1440.0,,retain independent source ID
+0278270-0000116,2018-05-26 05:00:00,15.663106,-96.518496,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000019,2018-04-10 05:00:00,21.289833,-97.420017,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000316,2018-07-14 05:00:00,23.327094,-110.174193,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0277997-0000034,2019-03-23 05:00:00,21.329722,92.029167,Beach,Trowel,pieces/m3,1600.0,,retain independent source ID
+0278270-0000117,2018-05-26 05:00:00,15.663106,-96.518496,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000020,2018-04-10 05:00:00,21.289833,-97.420017,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000317,2018-07-14 05:00:00,23.327094,-110.174193,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000118,2018-05-26 05:00:00,15.663106,-96.518496,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000318,2018-07-14 05:00:00,23.327094,-110.174193,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0277997-0000036,2019-03-23 05:00:00,21.329722,92.029167,Beach,Trowel,pieces/m3,1600.0,,retain independent source ID
+0278270-0000119,2018-05-26 05:00:00,15.663106,-96.518496,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000021,2018-04-12 05:00:00,20.974583,-97.3069,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000319,2018-07-14 05:00:00,23.327094,-110.174193,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000120,2018-05-26 05:00:00,15.663106,-96.518496,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000320,2018-07-14 05:00:00,23.327094,-110.174193,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000122,2018-05-30 05:00:00,15.664929,-96.544661,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000023,2018-04-12 05:00:00,20.974583,-97.3069,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0277996-0000062,2017-07-25 05:00:00,25.21555,121.65343,Beach,Metal scoop,pieces/m3,4800.0,,retain independent source ID
+0278270-0000123,2018-05-30 05:00:00,15.664929,-96.544661,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000024,2018-04-12 05:00:00,20.974583,-97.3069,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0277996-0000063,2017-07-25 05:00:00,25.21555,121.65343,Beach,Metal scoop,pieces/m3,0.0,,retain independent source ID
+0278270-0000124,2018-05-30 05:00:00,15.664929,-96.544661,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000025,2018-04-12 05:00:00,20.974583,-97.3069,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000322,2018-07-17 05:00:00,22.894645,-109.89479,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000125,2018-05-30 05:00:00,15.664929,-96.544661,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000323,2018-07-17 05:00:00,22.894645,-109.89479,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000026,2018-04-12 05:00:00,20.974583,-97.3069,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0277996-0000066,2017-07-25 05:00:00,25.20997,121.65875,Beach,Metal scoop,pieces/m3,1600.0,,retain independent source ID
+0278270-0000126,2018-05-30 05:00:00,15.664929,-96.544661,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000027,2018-04-12 05:00:00,20.974583,-97.3069,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0277996-0000067,2017-07-25 05:00:00,25.20997,121.65875,Beach,Metal scoop,pieces/m3,3600.0,,retain independent source ID
+0278270-0000325,2018-07-17 05:00:00,22.894645,-109.89479,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000127,2018-05-30 05:00:00,15.664929,-96.544661,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000028,2018-04-12 05:00:00,20.974583,-97.3069,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000326,2018-07-17 05:00:00,22.894645,-109.89479,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0277996-0000068,2017-07-25 05:00:00,25.20997,121.65875,Beach,Metal scoop,pieces/m3,3600.0,,retain independent source ID
+0278270-0000029,2018-04-12 05:00:00,20.974583,-97.3069,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000327,2018-07-17 05:00:00,22.894645,-109.89479,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000129,2018-05-30 05:00:00,15.664929,-96.544661,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000030,2018-04-12 05:00:00,20.974583,-97.3069,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000130,2018-05-30 05:00:00,15.664929,-96.544661,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000329,2018-07-17 05:00:00,22.894645,-109.89479,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000330,2018-07-17 05:00:00,22.894645,-109.89479,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000131,2018-06-01 05:00:00,16.538785,-98.915883,Beach,PVC cylinder,pieces/m3,2820.874471,,retain independent source ID
+0278270-0000331,2018-05-18 05:00:00,21.5317,-87.3683,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000132,2018-06-01 05:00:00,16.538785,-98.915883,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000034,2018-04-14 05:00:00,20.480567,-97.006983,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000035,2018-04-14 05:00:00,20.480567,-97.006983,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000134,2018-06-01 05:00:00,16.538785,-98.915883,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278269-0000002,2018-05-18 05:00:00,21.5317,-87.3683,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278269-0000003,2018-05-18 05:00:00,21.5317,-87.3683,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000136,2018-06-01 05:00:00,16.538785,-98.915883,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278269-0000004,2018-05-18 05:00:00,21.5317,-87.3683,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000036,2018-04-14 05:00:00,20.480567,-97.006983,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000137,2018-06-01 05:00:00,16.538785,-98.915883,Beach,PVC cylinder,pieces/m3,2820.874471,,retain independent source ID
+0278270-0000037,2018-04-14 05:00:00,20.480567,-97.006983,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278269-0000005,2018-05-18 05:00:00,21.5317,-87.3683,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000138,2018-06-01 05:00:00,16.538785,-98.915883,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000038,2018-04-14 05:00:00,20.480567,-97.006983,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000039,2018-04-14 05:00:00,20.480567,-97.006983,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278269-0000006,2018-05-18 05:00:00,21.5317,-87.3683,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0277996-0000079,2017-07-25 05:00:00,25.20997,121.65875,Beach,Metal scoop,pieces/m3,1600.0,,retain independent source ID
+0278270-0000139,2018-06-01 05:00:00,16.538785,-98.915883,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278269-0000007,2018-05-18 05:00:00,21.5317,-87.3683,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278269-0000008,2018-05-18 05:00:00,21.5317,-87.3683,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000040,2018-04-14 05:00:00,20.480567,-97.006983,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000141,2018-06-02 05:00:00,17.810561,-101.748865,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278269-0000010,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,1412.778269,,retain independent source ID
+0278270-0000041,2018-04-17 05:00:00,19.430959,-96.321492,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000142,2018-06-02 05:00:00,17.810561,-101.748865,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000042,2018-04-17 05:00:00,19.430959,-96.321492,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278269-0000011,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,706.389134,,retain independent source ID
+0278270-0000143,2018-06-02 05:00:00,17.810561,-101.748865,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000043,2018-04-17 05:00:00,19.430959,-96.321492,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000144,2018-06-02 05:00:00,17.810561,-101.748865,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000044,2018-04-17 05:00:00,19.430959,-96.321492,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000145,2018-06-02 05:00:00,17.810561,-101.748865,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278269-0000012,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,2119.167403,,retain independent source ID
+0277997-0000059,2020-01-02 06:00:00,21.434722,91.964167,Beach,Trowel,pieces/m3,800.0,,retain independent source ID
+0278270-0000045,2018-04-17 05:00:00,19.430959,-96.321492,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000146,2018-06-02 05:00:00,17.810561,-101.748865,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000046,2018-04-17 05:00:00,19.430959,-96.321492,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000147,2018-06-02 05:00:00,17.810561,-101.748865,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000047,2018-04-17 05:00:00,19.430959,-96.321492,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278269-0000014,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278269-0000015,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,706.389134,,retain independent source ID
+0278270-0000148,2018-06-02 05:00:00,17.810561,-101.748865,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0277997-0000061,2020-01-02 06:00:00,21.434722,91.964167,Beach,Trowel,pieces/m3,560.0,,retain independent source ID
+0278269-0000016,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,706.389134,,retain independent source ID
+0278269-0000017,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,1412.778269,,retain independent source ID
+0278270-0000049,2018-04-17 05:00:00,19.430959,-96.321492,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278269-0000018,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,2119.167403,,retain independent source ID
+0278270-0000050,2018-04-17 05:00:00,19.430959,-96.321492,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0277997-0000064,2020-01-02 06:00:00,21.434722,91.964167,Beach,Trowel,pieces/m3,560.0,,retain independent source ID
+0278270-0000150,2018-06-02 05:00:00,17.810561,-101.748865,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278269-0000019,2018-05-18 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000052,2018-04-28 05:00:00,18.558117,-94.99345,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0277997-0000065,2020-01-02 06:00:00,21.434722,91.964167,Beach,Trowel,pieces/m3,800.0,,retain independent source ID
+0278269-0000020,2018-05-19 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,706.389134,,retain independent source ID
+0278270-0000152,2018-06-04 05:00:00,18.270009,-103.346377,Beach,PVC cylinder,pieces/m3,2820.874471,,retain independent source ID
+0278269-0000021,2018-05-19 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000153,2018-06-04 05:00:00,18.270009,-103.346377,Beach,PVC cylinder,pieces/m3,2820.874471,,retain independent source ID
+0278269-0000022,2018-05-19 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000154,2018-06-04 05:00:00,18.270009,-103.346377,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278269-0000023,2018-05-19 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278269-0000024,2018-05-19 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0277997-0000069,2020-01-03 06:00:00,21.329722,92.029167,Beach,Trowel,pieces/m3,800.0,,retain independent source ID
+0278270-0000156,2018-06-04 05:00:00,18.270009,-103.346377,Beach,PVC cylinder,pieces/m3,2820.874471,,retain independent source ID
+0278270-0000056,2018-04-28 05:00:00,18.558117,-94.99345,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0277997-0000070,2020-01-03 06:00:00,21.329722,92.029167,Beach,Trowel,pieces/m3,880.0,,retain independent source ID
+0278269-0000025,2018-05-19 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0277997-0000071,2020-01-03 06:00:00,21.329722,92.029167,Beach,Trowel,pieces/m3,720.0,,retain independent source ID
+0278270-0000158,2018-06-04 05:00:00,18.270009,-103.346377,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000057,2018-04-28 05:00:00,18.558117,-94.99345,Beach,PVC cylinder,pieces/m3,2820.874471,,retain independent source ID
+0277997-0000072,2020-01-03 06:00:00,21.329722,92.029167,Beach,Trowel,pieces/m3,800.0,,retain independent source ID
+0278269-0000027,2018-05-19 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278269-0000028,2018-05-19 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,706.389134,,retain independent source ID
+0278270-0000060,2018-04-28 05:00:00,18.558117,-94.99345,Beach,PVC cylinder,pieces/m3,2820.874471,,retain independent source ID
+0278270-0000162,2018-06-07 05:00:00,19.117731,-104.38699,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0277997-0000075,2020-01-03 06:00:00,21.329722,92.029167,Beach,Trowel,pieces/m3,880.0,,retain independent source ID
+0278269-0000029,2018-05-19 05:00:00,21.526733,-87.37755,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000061,2018-04-30 05:00:00,18.437298,-93.221816,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000164,2018-06-07 05:00:00,19.117731,-104.38699,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278270-0000062,2018-04-30 05:00:00,18.437298,-93.221816,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278269-0000031,2018-05-18 05:00:00,21.516267,-87.391983,Beach,PVC cylinder,pieces/m3,706.389134,,retain independent source ID
+0277997-0000077,2020-01-03 06:00:00,21.329722,92.029167,Beach,Trowel,pieces/m3,720.0,,retain independent source ID
+0278270-0000165,2018-06-07 05:00:00,19.117731,-104.38699,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000063,2018-04-30 05:00:00,18.437298,-93.221816,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000166,2018-06-07 05:00:00,19.117731,-104.38699,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278269-0000032,2018-05-18 05:00:00,21.516267,-87.391983,Beach,PVC cylinder,pieces/m3,706.389134,,retain independent source ID
+0278270-0000064,2018-04-30 05:00:00,18.437298,-93.221816,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000167,2018-06-07 05:00:00,19.117731,-104.38699,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278269-0000033,2018-05-18 05:00:00,21.516267,-87.391983,Beach,PVC cylinder,pieces/m3,2825.556538,,retain independent source ID
+0278270-0000168,2018-06-07 05:00:00,19.117731,-104.38699,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0278269-0000034,2018-05-18 05:00:00,21.516267,-87.391983,Beach,PVC cylinder,pieces/m3,2119.167403,,retain independent source ID
+0278270-0000066,2018-04-30 05:00:00,18.437298,-93.221816,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000169,2018-06-07 05:00:00,19.117731,-104.38699,Beach,PVC cylinder,pieces/m3,2115.655853,,retain independent source ID
+0277996-0000003,2017-07-13 05:00:00,25.22152,121.64982,Beach,Metal scoop,pieces/m3,71200.0,,retain independent source ID
+0278270-0000067,2018-04-30 05:00:00,18.437298,-93.221816,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000170,2018-06-07 05:00:00,19.117731,-104.38699,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278269-0000035,2018-05-18 05:00:00,21.516267,-87.391983,Beach,PVC cylinder,pieces/m3,2119.167403,,retain independent source ID
+0278270-0000068,2018-04-30 05:00:00,18.437298,-93.221816,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278270-0000069,2018-04-30 05:00:00,18.437298,-93.221816,Beach,PVC cylinder,pieces/m3,0.0,,retain independent source ID
+0278269-0000037,2018-05-18 05:00:00,21.516267,-87.391983,Beach,PVC cylinder,pieces/m3,2825.556538,,retain independent source ID
+0278270-0000070,2018-04-30 05:00:00,18.437298,-93.221816,Beach,PVC cylinder,pieces/m3,705.218618,,retain independent source ID
+0278270-0000172,2018-06-09 05:00:00,20.751055,-105.37303,Beach,PVC cylinder,pieces/m3,4231.311707,,retain independent source ID
+0278270-0000071,2018-05-04 05:00:00,19.541887,-90.70652,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0278270-0000173,2018-06-09 05:00:00,20.751055,-105.37303,Beach,PVC cylinder,pieces/m3,3526.093089,,retain independent source ID
+0278270-0000174,2018-06-09 05:00:00,20.751055,-105.37303,Beach,PVC cylinder,pieces/m3,4231.311707,,retain independent source ID
+0277996-0000009,2017-07-13 05:00:00,25.22152,121.64982,Beach,Metal scoop,pieces/m3,8800.0,,retain independent source ID
+0278270-0000074,2018-05-04 05:00:00,19.541887,-90.70652,Beach,PVC cylinder,pieces/m3,1410.437236,,retain independent source ID
+0277996-0000011,2017-07-13 05:00:00,25.22152,121.64982,Beach,Metal scoop,pieces/m3,9600.0,,retain independent source ID
+0277996-0000016,2017-07-13 05:00:00,25.22152,121.64982,Beach,Metal scoop,pieces/m3,9600.0,,retain independent source ID
+0277996-0000020,2017-07-13 05:00:00,25.22152,121.64982,Beach,Metal scoop,pieces/m3,8800.0,,retain independent source ID
+0259486-0001606,2019-12-01 06:00:00,29.2762,-94.8074,Nurdle Patrol,Hand picking,pieces/10 min,,10.0,retain independent source ID
+0259486-0001607,2019-12-01 06:00:00,29.2762,-94.8074,Nurdle Patrol,Hand picking,pieces/10 min,,10.0,retain independent source ID
+0259486-0001237,2019-10-02 05:00:00,29.1121,-95.0817,Nurdle Patrol,Hand picking,pieces/10 min,,51.0,retain independent source ID
+0259486-0001238,2019-10-02 05:00:00,29.1121,-95.0817,Nurdle Patrol,Hand picking,pieces/10 min,,51.0,retain independent source ID
+0259486-0001239,2019-10-02 05:00:00,29.1121,-95.0817,Nurdle Patrol,Hand picking,pieces/10 min,,51.0,retain independent source ID
+0259486-0001241,2019-10-03 05:00:00,27.818,-97.063,Nurdle Patrol,Hand picking,pieces/10 min,,35.0,retain independent source ID
+0259486-0001242,2019-10-03 05:00:00,27.818,-97.063,Nurdle Patrol,Hand picking,pieces/10 min,,35.0,retain independent source ID
+0259486-0001243,2019-10-03 05:00:00,27.818,-97.063,Nurdle Patrol,Hand picking,pieces/10 min,,35.0,retain independent source ID
+0259486-0001282,2019-10-13 05:00:00,26.0973,-97.162,Nurdle Patrol,Hand picking,pieces/10 min,,48.0,retain independent source ID
+0259486-0001283,2019-10-13 05:00:00,26.0973,-97.162,Nurdle Patrol,Hand picking,pieces/10 min,,48.0,retain independent source ID
+0259486-0001608,2019-12-01 06:00:00,29.2319,-94.8872,Nurdle Patrol,Hand picking,pieces/10 min,,10.0,retain independent source ID
+0259486-0001603,2019-11-19 06:00:00,29.2711,-94.818,Nurdle Patrol,Hand picking,pieces/10 min,,27.0,retain independent source ID
+0259486-0001604,2019-11-19 06:00:00,29.2711,-94.818,Nurdle Patrol,Hand picking,pieces/10 min,,27.0,retain independent source ID
+0259486-0001609,2019-12-01 06:00:00,29.2319,-94.8872,Nurdle Patrol,Hand picking,pieces/10 min,,10.0,retain independent source ID
+0259486-0002125,2020-01-20 06:00:00,27.6729,-97.1691,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0001723,2019-12-05 06:00:00,29.1813,-94.9722,Nurdle Patrol,Hand picking,pieces/10 min,,49.0,retain independent source ID
+0259486-0001725,2019-12-05 06:00:00,29.1813,-94.9722,Nurdle Patrol,Hand picking,pieces/10 min,,49.0,retain independent source ID
+0259486-0001338,2019-10-28 05:00:00,29.2213,-94.9049,Nurdle Patrol,Hand picking,pieces/10 min,,43.0,retain independent source ID
+0259486-0001339,2019-10-28 05:00:00,29.2213,-94.9049,Nurdle Patrol,Hand picking,pieces/10 min,,43.0,retain independent source ID
+0259486-0001637,2019-12-03 06:00:00,29.2828,-94.7969,Nurdle Patrol,Hand picking,pieces/10 min,,10.0,retain independent source ID
+0259486-0001638,2019-12-03 06:00:00,29.2828,-94.7969,Nurdle Patrol,Hand picking,pieces/10 min,,10.0,retain independent source ID
+0259486-0001442,2019-11-19 06:00:00,29.2362,-94.8794,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0001443,2019-11-19 06:00:00,29.2362,-94.8794,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0001445,2019-11-19 06:00:00,29.2362,-94.8794,Nurdle Patrol,Hand picking,pieces/10 min,,4.0,retain independent source ID
+0259486-0001446,2019-11-19 06:00:00,29.2362,-94.8794,Nurdle Patrol,Hand picking,pieces/10 min,,4.0,retain independent source ID
+0259486-0001447,2019-11-19 06:00:00,29.2362,-94.8794,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0001365,2019-10-28 05:00:00,29.2213,-94.9049,Nurdle Patrol,Hand picking,pieces/10 min,,43.0,retain independent source ID
+0259486-0001869,2019-11-19 06:00:00,29.182,-94.9715,Nurdle Patrol,Hand picking,pieces/10 min,,4.0,retain independent source ID
+0259486-0001477,2019-11-19 06:00:00,29.2547,-94.8465,Nurdle Patrol,Hand picking,pieces/10 min,,16.0,retain independent source ID
+0259486-0001870,2019-11-19 06:00:00,29.182,-94.9715,Nurdle Patrol,Hand picking,pieces/10 min,,4.0,retain independent source ID
+0259486-0001478,2019-11-19 06:00:00,29.2547,-94.8465,Nurdle Patrol,Hand picking,pieces/10 min,,16.0,retain independent source ID
+0259486-0001871,2019-11-19 06:00:00,29.182,-94.9715,Nurdle Patrol,Hand picking,pieces/10 min,,4.0,retain independent source ID
+0259486-0001672,2019-12-04 06:00:00,30.3314,-87.1365,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0001673,2019-12-04 06:00:00,30.3314,-87.1365,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0001876,2019-12-03 06:00:00,29.2681,-94.8222,Nurdle Patrol,Hand picking,pieces/10 min,,16.0,retain independent source ID
+0259486-0001878,2019-12-03 06:00:00,29.2681,-94.8222,Nurdle Patrol,Hand picking,pieces/10 min,,15.0,retain independent source ID
+0259486-0001879,2019-12-03 06:00:00,29.2681,-94.8222,Nurdle Patrol,Hand picking,pieces/10 min,,16.0,retain independent source ID
+0259486-0001789,2019-10-31 05:00:00,32.7517,-79.8998,Nurdle Patrol,Hand picking,pieces/10 min,,18.0,retain independent source ID
+0259486-0001882,2019-12-03 06:00:00,29.2681,-94.8222,Nurdle Patrol,Hand picking,pieces/10 min,,15.0,retain independent source ID
+0259486-0002102,2020-01-20 06:00:00,27.6729,-97.1691,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0001803,2019-12-03 06:00:00,29.3176,-94.7483,Nurdle Patrol,Hand picking,pieces/10 min,,45.0,retain independent source ID
+0259486-0001804,2019-12-03 06:00:00,29.3176,-94.7483,Nurdle Patrol,Hand picking,pieces/10 min,,45.0,retain independent source ID
+0259486-0002275,2020-02-25 06:00:00,27.7041,-97.1499,Nurdle Patrol,Hand picking,pieces/10 min,,5.0,retain independent source ID
+0259486-0002528,2020-04-11 05:00:00,32.783,-79.8737,Nurdle Patrol,Hand picking,pieces/10 min,,6.0,retain independent source ID
+0259486-0002529,2020-04-11 05:00:00,32.783,-79.8737,Nurdle Patrol,Hand picking,pieces/10 min,,6.0,retain independent source ID
+0259486-0002435,2019-10-31 05:00:00,32.7517,-79.8998,Nurdle Patrol,Hand picking,pieces/10 min,,18.0,retain independent source ID
+0259486-0002343,2020-02-25 06:00:00,27.7041,-97.1499,Nurdle Patrol,Hand picking,pieces/10 min,,5.0,retain independent source ID
+0259486-0003141,2020-11-06 06:00:00,43.345,-124.3484,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0003142,2020-11-07 06:00:00,41.4259,-82.3643,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0003143,2020-11-07 06:00:00,41.4259,-82.3643,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0002851,2020-08-26 05:00:00,30.306,-89.3278,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0002852,2020-08-26 05:00:00,30.306,-89.3278,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0002654,2020-06-11 05:00:00,27.618,-97.2007,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0002655,2020-06-11 05:00:00,27.618,-97.2007,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0002657,2020-06-11 05:00:00,27.7039,-97.15,Nurdle Patrol,Hand picking,pieces/10 min,,34.0,retain independent source ID
+0259486-0002658,2020-06-11 05:00:00,27.7039,-97.15,Nurdle Patrol,Hand picking,pieces/10 min,,34.0,retain independent source ID
+0259486-0003175,2020-11-20 06:00:00,41.6409,-70.2115,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0003176,2020-11-20 06:00:00,41.6409,-70.2115,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0002777,2020-06-11 05:00:00,32.7549,-79.8546,Nurdle Patrol,Hand picking,pieces/10 min,,81.0,retain independent source ID
+0259486-0002778,2020-06-11 05:00:00,32.7549,-79.8546,Nurdle Patrol,Hand picking,pieces/10 min,,81.0,retain independent source ID
+0259486-0002880,2020-08-31 05:00:00,30.3063,-89.3278,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0002882,2020-08-31 05:00:00,30.3063,-89.3278,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0002680,2020-06-18 05:00:00,37.8617,-122.3158,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0002684,2020-06-18 05:00:00,37.8617,-122.3158,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0003978,2021-05-26 05:00:00,32.8612,-117.2558,Nurdle Patrol,Hand picking,pieces/10 min,,4.0,retain independent source ID
+0259486-0003979,2021-05-26 05:00:00,32.8612,-117.2558,Nurdle Patrol,Hand picking,pieces/10 min,,4.0,retain independent source ID
+0259486-0003605,2021-03-05 06:00:00,29.3175,-94.7775,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0003606,2021-03-05 06:00:00,29.3175,-94.7775,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0003607,2021-03-05 06:00:00,29.3175,-94.7775,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0003321,2021-01-07 06:00:00,42.8331,-124.5574,Nurdle Patrol,Hand picking,pieces/10 min,,22.0,retain independent source ID
+0259486-0003323,2021-01-07 06:00:00,42.8331,-124.5574,Nurdle Patrol,Hand picking,pieces/10 min,,22.0,retain independent source ID
+0259486-0003231,2020-12-04 06:00:00,27.8516,-82.5545,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0003232,2020-12-04 06:00:00,27.8516,-82.5545,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0004034,2020-11-06 06:00:00,43.345,-124.3484,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0003345,2021-01-15 06:00:00,38.7851,-76.7135,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0003346,2021-01-15 06:00:00,38.7851,-76.7135,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0003350,2021-01-15 06:00:00,29.215,-94.9154,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0003351,2021-01-15 06:00:00,29.215,-94.9154,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0004053,2021-06-15 05:00:00,27.9437,-97.3304,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0004055,2021-06-15 05:00:00,27.9643,-97.3165,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0003256,2020-12-10 06:00:00,27.6319,-97.1944,Nurdle Patrol,Hand picking,pieces/10 min,,13.0,retain independent source ID
+0259486-0004056,2021-06-15 05:00:00,28.0155,-97.2882,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0003257,2020-12-10 06:00:00,27.6319,-97.1944,Nurdle Patrol,Hand picking,pieces/10 min,,13.0,retain independent source ID
+0259486-0004062,2021-06-15 05:00:00,28.0155,-97.2882,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0004063,2021-06-15 05:00:00,27.9643,-97.3165,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0004065,2021-06-15 05:00:00,27.9437,-97.3304,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0004173,2021-07-19 05:00:00,30.39,-86.5546,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0004174,2021-07-19 05:00:00,30.39,-86.5546,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0004175,2021-07-19 05:00:00,30.39,-86.5546,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0003776,2021-04-09 05:00:00,29.4818,-94.6047,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0003794,2021-04-09 05:00:00,29.4818,-94.6047,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0003802,2021-04-09 05:00:00,29.4818,-94.6047,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0004469,2021-10-04 05:00:00,26.988,-97.3781,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0004470,2021-10-04 05:00:00,26.988,-97.3781,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0004497,2021-10-10 05:00:00,38.4171,-90.3473,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0005006,2022-02-08 06:00:00,33.7109,-118.0648,Nurdle Patrol,Hand picking,pieces/10 min,,6.0,retain independent source ID
+0259486-0005008,2022-02-08 06:00:00,33.7109,-118.0648,Nurdle Patrol,Hand picking,pieces/10 min,,12.0,retain independent source ID
+0259486-0005012,2022-02-05 06:00:00,33.7109,-118.0648,Nurdle Patrol,Hand picking,pieces/10 min,,10.0,retain independent source ID
+0259486-0005015,2022-02-05 06:00:00,33.7109,-118.0648,Nurdle Patrol,Hand picking,pieces/10 min,,26.0,retain independent source ID
+0259486-0005016,2022-02-05 06:00:00,33.7109,-118.0648,Nurdle Patrol,Hand picking,pieces/10 min,,16.0,retain independent source ID
+0259486-0005017,2022-02-05 06:00:00,33.7109,-118.0648,Nurdle Patrol,Hand picking,pieces/10 min,,16.0,retain independent source ID
+0259486-0004522,2021-10-11 05:00:00,41.4251,-82.3658,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0004523,2021-10-11 05:00:00,41.4251,-82.3658,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0005032,2022-02-01 06:00:00,27.205,-97.3643,Nurdle Patrol,Hand picking,pieces/10 min,,23.0,retain independent source ID
+0259486-0004828,2021-12-04 06:00:00,29.6523,-95.0095,Nurdle Patrol,Hand picking,pieces/10 min,,120.0,retain independent source ID
+0259486-0004829,2021-12-04 06:00:00,29.6523,-95.0095,Nurdle Patrol,Hand picking,pieces/10 min,,120.0,retain independent source ID
+0259486-0004641,2021-11-04 05:00:00,29.2804,-94.8018,Nurdle Patrol,Hand picking,pieces/10 min,,69.0,retain independent source ID
+0259486-0004642,2021-11-04 05:00:00,29.2804,-94.8018,Nurdle Patrol,Hand picking,pieces/10 min,,69.0,retain independent source ID
+0259486-0004646,2021-11-05 05:00:00,29.2784,-94.8051,Nurdle Patrol,Hand picking,pieces/10 min,,5.0,retain independent source ID
+0259486-0005142,2022-04-02 05:00:00,29.3299,-94.7294,Nurdle Patrol,Hand picking,pieces/10 min,,6.0,retain independent source ID
+0259486-0005143,2022-04-02 05:00:00,29.3299,-94.7294,Nurdle Patrol,Hand picking,pieces/10 min,,6.0,retain independent source ID
+0259486-0004658,2021-11-05 05:00:00,29.2784,-94.8051,Nurdle Patrol,Hand picking,pieces/10 min,,5.0,retain independent source ID
+0259486-0005070,2022-03-08 06:00:00,27.3467,-97.3269,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0004388,2021-09-25 05:00:00,29.6519,-95.0097,Nurdle Patrol,Hand picking,pieces/10 min,,61.0,retain independent source ID
+0259486-0004389,2021-09-25 05:00:00,29.6519,-95.0097,Nurdle Patrol,Hand picking,pieces/10 min,,61.0,retain independent source ID
+0259486-0004390,2021-09-25 05:00:00,29.5527,-95.0216,Nurdle Patrol,Hand picking,pieces/10 min,,25.0,retain independent source ID
+0259486-0004391,2021-09-25 05:00:00,29.5527,-95.0216,Nurdle Patrol,Hand picking,pieces/10 min,,25.0,retain independent source ID
+0259486-0004783,2021-11-22 06:00:00,29.2676,-94.823,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0004784,2021-11-22 06:00:00,29.2676,-94.823,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0004987,2022-01-28 06:00:00,32.7759,-79.9254,Nurdle Patrol,Hand picking,pieces/10 min,,29.0,retain independent source ID
+0259486-0004988,2022-01-28 06:00:00,32.7759,-79.9254,Nurdle Patrol,Hand picking,pieces/10 min,,29.0,retain independent source ID
+0259486-0004989,2022-02-05 06:00:00,33.7109,-118.0648,Nurdle Patrol,Hand picking,pieces/10 min,,10.0,retain independent source ID
+0259486-0004993,2022-02-05 06:00:00,33.7109,-118.0648,Nurdle Patrol,Hand picking,pieces/10 min,,26.0,retain independent source ID
+0259486-0004597,2021-10-10 05:00:00,38.4171,-90.3473,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0004995,2022-02-08 06:00:00,33.7109,-118.0648,Nurdle Patrol,Hand picking,pieces/10 min,,6.0,retain independent source ID
+0259486-0005003,2022-02-08 06:00:00,33.7109,-118.0648,Nurdle Patrol,Hand picking,pieces/10 min,,12.0,retain independent source ID
+0259486-0005507,2022-05-02 05:00:00,29.2156,-94.9145,Nurdle Patrol,Hand picking,pieces/10 min,,7.0,retain independent source ID
+0259486-0005511,2022-05-02 05:00:00,29.2156,-94.9145,Nurdle Patrol,Hand picking,pieces/10 min,,7.0,retain independent source ID
+0259486-0005515,2022-05-02 05:00:00,29.1824,-94.9705,Nurdle Patrol,Hand picking,pieces/10 min,,5.0,retain independent source ID
+0259486-0005518,2022-05-02 05:00:00,29.1824,-94.9705,Nurdle Patrol,Hand picking,pieces/10 min,,5.0,retain independent source ID
+0259486-0005323,2022-04-08 05:00:00,29.2664,-94.8255,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0005425,2022-04-27 05:00:00,29.2868,-94.7925,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0005426,2022-04-27 05:00:00,29.2868,-94.7925,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0005427,2022-04-27 05:00:00,29.2868,-94.7925,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0005627,2022-05-04 05:00:00,29.3205,-94.7445,Nurdle Patrol,Hand picking,pieces/10 min,,5.0,retain independent source ID
+0259486-0005628,2022-05-04 05:00:00,29.3205,-94.7445,Nurdle Patrol,Hand picking,pieces/10 min,,5.0,retain independent source ID
+0259486-0005429,2022-04-27 05:00:00,29.2868,-94.7925,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0005630,2022-05-04 05:00:00,29.3207,-94.7442,Nurdle Patrol,Hand picking,pieces/10 min,,4.0,retain independent source ID
+0259486-0005631,2022-05-04 05:00:00,29.3207,-94.7442,Nurdle Patrol,Hand picking,pieces/10 min,,4.0,retain independent source ID
+0259486-0005238,2022-04-08 05:00:00,29.2664,-94.8255,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0005560,2022-04-01 05:00:00,29.1954,-94.9488,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0005561,2022-04-01 05:00:00,29.1954,-94.9488,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0005562,2022-04-01 05:00:00,29.1954,-94.9488,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0005366,2022-04-18 05:00:00,29.2631,-94.8318,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0005563,2022-04-01 05:00:00,29.1954,-94.9488,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0005367,2022-04-18 05:00:00,29.2631,-94.8318,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0005565,2022-04-01 05:00:00,29.1954,-94.9488,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0005566,2022-04-01 05:00:00,29.1954,-94.9488,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0005567,2022-04-01 05:00:00,29.1954,-94.9488,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0005671,2022-05-01 05:00:00,29.2569,-94.8429,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0005672,2022-05-01 05:00:00,29.2569,-94.8429,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0005673,2022-05-02 05:00:00,29.2569,-94.8429,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0005674,2022-05-02 05:00:00,29.2569,-94.8429,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0005675,2022-05-02 05:00:00,29.2569,-94.8429,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0005676,2022-05-02 05:00:00,29.2569,-94.8429,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0005482,2022-05-02 05:00:00,29.2216,-94.905,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0005791,2022-03-08 06:00:00,27.3467,-97.3269,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0281206-0000003,2021-03-22 05:00:00,41.80855,-71.389458,Ocean sediment,Metal spoon,pieces/kg dry weight,0.0,,retain independent source ID
+0281206-0000004,2021-03-22 05:00:00,41.80855,-71.389458,Ocean sediment,Metal spoon,pieces/kg dry weight,0.0,,retain independent source ID
+0281206-0000007,2021-03-22 05:00:00,41.80855,-71.389458,Ocean sediment,Metal spoon,pieces/kg dry weight,0.0,,retain independent source ID
+0281206-0000008,2021-03-22 05:00:00,41.80855,-71.389458,Ocean sediment,Metal spoon,pieces/kg dry weight,0.0,,retain independent source ID
+0259486-0005798,2022-02-01 06:00:00,27.205,-97.3643,Nurdle Patrol,Hand picking,pieces/10 min,,23.0,retain independent source ID
+0259486-0005500,2022-05-02 05:00:00,29.2216,-94.905,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0290791-0000022,2023-02-05 06:00:00,14.533825,-92.230622,Beach,Stainless steel spatula,pieces/m3,4200.0,,retain independent source ID
+0290791-0000024,2023-02-05 06:00:00,14.533825,-92.230622,Beach,Stainless steel spatula,pieces/m3,4200.0,,retain independent source ID
+0285700-0000214,2017-07-18 05:00:00,27.61,-82.7832,Ocean water,Plankton net,pieces/m3,5.4,,retain independent source ID
+0285700-0000215,2017-07-18 05:00:00,27.61,-82.7832,Ocean water,Plankton net,pieces/m3,5.4,,retain independent source ID
+0308031-0000146,2019-07-10 05:00:00,-16.232255,124.084028,Beach,Metal trowel,pieces/m3,0.0,,retain independent source ID
+0308031-0000147,2019-07-10 05:00:00,-16.232255,124.084028,Beach,Metal trowel,pieces/m3,0.0,,retain independent source ID
+0259486-0005975,2022-07-19 05:00:00,39.44981,-76.270235,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0005976,2022-07-19 05:00:00,39.44981,-76.270235,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0006145,2022-09-23 05:00:00,34.401374,-119.699201,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0006146,2022-09-23 05:00:00,34.401374,-119.699201,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0006646,2023-01-13 06:00:00,32.776532,-79.925531,Nurdle Patrol,Hand picking,pieces/10 min,,112.0,retain independent source ID
+0259486-0006652,2023-01-18 06:00:00,32.754333,-79.848884,Nurdle Patrol,Hand picking,pieces/10 min,,89.0,retain independent source ID
+0259486-0006656,2023-01-27 06:00:00,32.802237,-79.934388,Nurdle Patrol,Hand picking,pieces/10 min,,116.0,retain independent source ID
+0259486-0006657,2023-03-07 06:00:00,32.775085,-79.926983,Nurdle Patrol,Hand picking,pieces/10 min,,115.0,retain independent source ID
+0259486-0006658,2023-03-07 06:00:00,32.787412,-79.959634,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0006667,2023-03-07 06:00:00,32.787412,-79.959634,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0006668,2023-03-07 06:00:00,32.775085,-79.926983,Nurdle Patrol,Hand picking,pieces/10 min,,115.0,retain independent source ID
+0259486-0006671,2023-02-10 06:00:00,32.801888,-79.9039,Nurdle Patrol,Hand picking,pieces/10 min,,14.0,retain independent source ID
+0259486-0006674,2023-03-07 06:00:00,32.787412,-79.959634,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0006940,2023-05-19 05:00:00,44.67295,-124.06178,Nurdle Patrol,Hand picking,pieces/10 min,,19.0,retain independent source ID
+0259486-0006712,2023-03-26 05:00:00,16.898748,-88.061516,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0006713,2023-03-26 05:00:00,16.898748,-88.061516,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0006714,2023-03-26 05:00:00,16.898748,-88.061516,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0006720,2023-03-28 05:00:00,16.898748,-88.061516,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0006721,2023-03-28 05:00:00,16.898748,-88.061516,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0006941,2023-05-19 05:00:00,44.67295,-124.06178,Nurdle Patrol,Hand picking,pieces/10 min,,19.0,retain independent source ID
+0259486-0007045,2023-06-08 05:00:00,16.898803,-88.06146,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0007046,2023-06-08 05:00:00,16.898803,-88.06146,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0007058,2023-06-15 05:00:00,16.898787,-88.061453,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0007059,2023-06-15 05:00:00,16.898787,-88.061453,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0007060,2023-06-15 05:00:00,16.898787,-88.061453,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0007070,2023-06-20 05:00:00,16.898753,-88.061453,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0007071,2023-06-20 05:00:00,16.898753,-88.061453,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0007084,2023-06-23 05:00:00,16.898765,-88.061451,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0007085,2023-06-23 05:00:00,16.898765,-88.061451,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0007086,2023-06-23 05:00:00,16.898765,-88.061451,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0007094,2023-06-28 05:00:00,43.344732,-124.349095,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007095,2023-06-28 05:00:00,43.344732,-124.349095,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007129,2023-06-30 05:00:00,16.898765,-88.061451,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0007130,2023-06-30 05:00:00,16.898765,-88.061451,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0006995,2023-06-06 05:00:00,16.898803,-88.061462,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0006996,2023-06-06 05:00:00,16.898803,-88.061462,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007169,2023-07-13 05:00:00,30.524835,-87.911731,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0007170,2023-07-13 05:00:00,30.524835,-87.911731,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0007207,2023-07-17 05:00:00,16.898732,-88.061467,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0007208,2023-07-17 05:00:00,16.898732,-88.061467,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0007209,2023-07-17 05:00:00,16.898732,-88.061467,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0007215,2023-07-25 05:00:00,16.898765,-88.061443,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0007216,2023-07-25 05:00:00,16.898765,-88.061443,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0007499,2023-11-09 06:00:00,40.692672,-80.295891,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007504,2023-11-09 06:00:00,40.692672,-80.295891,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0006848,2023-04-22 05:00:00,16.898791,-88.061465,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0006849,2023-04-22 05:00:00,16.898791,-88.061465,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0006925,2023-05-18 05:00:00,44.74661,-124.06216,Nurdle Patrol,Hand picking,pieces/10 min,,14.0,retain independent source ID
+0259486-0006926,2023-05-18 05:00:00,44.74661,-124.06216,Nurdle Patrol,Hand picking,pieces/10 min,,14.0,retain independent source ID
+0259486-0006936,2023-05-19 05:00:00,44.67295,-124.06178,Nurdle Patrol,Hand picking,pieces/10 min,,19.0,retain independent source ID
+0259486-0006937,2023-05-19 05:00:00,44.67295,-124.06178,Nurdle Patrol,Hand picking,pieces/10 min,,19.0,retain independent source ID
+0259486-0006938,2023-05-19 05:00:00,44.67295,-124.06178,Nurdle Patrol,Hand picking,pieces/10 min,,19.0,retain independent source ID
+0259486-0006939,2023-05-19 05:00:00,44.67295,-124.06178,Nurdle Patrol,Hand picking,pieces/10 min,,19.0,retain independent source ID
+0259486-0006789,2023-04-05 05:00:00,29.237611,-94.877454,Nurdle Patrol,Hand picking,pieces/10 min,,12.0,retain independent source ID
+0259486-0006790,2023-04-05 05:00:00,29.237611,-94.877454,Nurdle Patrol,Hand picking,pieces/10 min,,12.0,retain independent source ID
+0259486-0006795,2023-03-23 05:00:00,16.898748,-88.061516,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0006796,2023-03-23 05:00:00,16.898748,-88.061516,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0006798,2023-03-31 05:00:00,16.898748,-88.061516,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0006799,2023-03-31 05:00:00,16.898748,-88.061516,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0006808,2023-04-13 05:00:00,16.898748,-88.061516,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0006809,2023-04-13 05:00:00,16.898748,-88.061516,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0006810,2023-04-13 05:00:00,16.898748,-88.061516,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0006811,2023-04-13 05:00:00,16.898748,-88.061516,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0006820,2023-04-15 05:00:00,16.898748,-88.061516,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0006821,2023-04-15 05:00:00,16.898748,-88.061516,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0006822,2023-04-15 05:00:00,16.898748,-88.061516,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007650,2024-02-17 06:00:00,24.201862,-110.299785,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0007656,2024-02-22 06:00:00,24.147303,-110.338544,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0007659,2024-02-06 06:00:00,24.163714,-110.317034,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0007660,2024-02-17 06:00:00,24.201862,-110.299785,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0007661,2024-02-22 06:00:00,24.147303,-110.338544,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0007663,2024-02-24 06:00:00,16.898334,-88.081156,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007664,2024-02-24 06:00:00,16.898334,-88.081156,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007665,2024-02-24 06:00:00,16.898334,-88.081156,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0007666,2024-02-24 06:00:00,16.898334,-88.081156,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0007669,2024-02-24 06:00:00,16.898832,-88.061729,Nurdle Patrol,Hand picking,pieces/10 min,,11.0,retain independent source ID
+0259486-0007670,2024-02-24 06:00:00,16.898832,-88.061729,Nurdle Patrol,Hand picking,pieces/10 min,,8.0,retain independent source ID
+0259486-0007671,2024-02-24 06:00:00,16.898832,-88.061729,Nurdle Patrol,Hand picking,pieces/10 min,,11.0,retain independent source ID
+0259486-0007674,2024-02-24 06:00:00,16.898832,-88.061729,Nurdle Patrol,Hand picking,pieces/10 min,,8.0,retain independent source ID
+0259486-0007685,2024-02-24 06:00:00,16.89896,-88.061746,Nurdle Patrol,Hand picking,pieces/10 min,,28.0,retain independent source ID
+0259486-0007692,2024-02-24 06:00:00,16.89896,-88.061746,Nurdle Patrol,Hand picking,pieces/10 min,,28.0,retain independent source ID
+0259486-0007694,2024-02-21 06:00:00,16.898713,-88.061032,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007695,2024-02-21 06:00:00,16.898713,-88.061032,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007696,2024-02-24 06:00:00,16.898713,-88.061032,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007697,2024-02-24 06:00:00,16.898713,-88.061032,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007698,2024-02-24 06:00:00,16.898713,-88.061032,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007710,2024-02-24 06:00:00,16.898866,-88.062129,Nurdle Patrol,Hand picking,pieces/10 min,,11.0,retain independent source ID
+0259486-0007711,2024-02-24 06:00:00,16.898866,-88.062129,Nurdle Patrol,Hand picking,pieces/10 min,,11.0,retain independent source ID
+0259486-0007712,2024-02-24 06:00:00,16.898866,-88.062129,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007714,2024-02-24 06:00:00,16.898866,-88.062129,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007715,2024-02-24 06:00:00,16.898866,-88.062129,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007722,2024-02-24 06:00:00,25.739651,-80.147095,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0007723,2024-02-24 06:00:00,25.739651,-80.147095,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0007809,2024-03-22 05:00:00,48.276232,-4.617814,Nurdle Patrol,Hand picking,pieces/10 min,,162.0,retain independent source ID
+0259486-0007810,2024-03-22 05:00:00,48.276232,-4.617814,Nurdle Patrol,Hand picking,pieces/10 min,,162.0,retain independent source ID
+0259486-0007814,2024-03-22 05:00:00,16.898854,-88.061716,Nurdle Patrol,Hand picking,pieces/10 min,,32.0,retain independent source ID
+0259486-0007816,2024-03-22 05:00:00,16.898854,-88.061716,Nurdle Patrol,Hand picking,pieces/10 min,,32.0,retain independent source ID
+0259486-0007826,2024-03-22 05:00:00,16.898885,-88.061758,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007827,2024-03-22 05:00:00,16.898885,-88.061758,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0007828,2024-03-22 05:00:00,16.898885,-88.061758,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007830,2024-03-22 05:00:00,16.898885,-88.061758,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007831,2024-03-22 05:00:00,16.898885,-88.061758,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0007952,2024-04-22 05:00:00,16.898895,-88.061704,Nurdle Patrol,Hand picking,pieces/10 min,,16.0,retain independent source ID
+0259486-0007959,2024-04-22 05:00:00,16.898895,-88.061704,Nurdle Patrol,Hand picking,pieces/10 min,,29.0,retain independent source ID
+0259486-0007967,2024-04-22 05:00:00,16.898895,-88.061704,Nurdle Patrol,Hand picking,pieces/10 min,,16.0,retain independent source ID
+0259486-0007968,2024-04-22 05:00:00,16.898895,-88.061704,Nurdle Patrol,Hand picking,pieces/10 min,,29.0,retain independent source ID
+0259486-0007985,2021-01-19 06:00:00,30.151944,-95.896667,Nurdle Patrol,Hand picking,pieces/10 min,,74.0,retain independent source ID
+0259486-0007994,2024-04-24 05:00:00,31.71837,-116.665307,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007997,2024-04-24 05:00:00,31.71837,-116.665307,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007998,2024-04-24 05:00:00,31.71837,-116.665307,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0007999,2024-04-24 05:00:00,31.71837,-116.665307,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0008000,2024-04-24 05:00:00,31.71837,-116.665307,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0008001,2024-04-24 05:00:00,31.71837,-116.665307,Nurdle Patrol,Hand picking,pieces/10 min,,4.0,retain independent source ID
+0259486-0008002,2024-04-24 05:00:00,31.71837,-116.665307,Nurdle Patrol,Hand picking,pieces/10 min,,4.0,retain independent source ID
+0259486-0008008,2021-01-19 06:00:00,30.151944,-95.896667,Nurdle Patrol,Hand picking,pieces/10 min,,74.0,retain independent source ID
+0259486-0008321,2024-06-28 05:00:00,20.623813,-87.073261,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0008323,2024-06-28 05:00:00,20.623813,-87.073261,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0007860,2024-03-30 05:00:00,16.898832,-88.061729,Nurdle Patrol,Hand picking,pieces/10 min,,10.0,retain independent source ID
+0259486-0007861,2024-03-30 05:00:00,16.898832,-88.061729,Nurdle Patrol,Hand picking,pieces/10 min,,14.0,retain independent source ID
+0259486-0007865,2024-03-30 05:00:00,16.898832,-88.061729,Nurdle Patrol,Hand picking,pieces/10 min,,10.0,retain independent source ID
+0259486-0007867,2024-03-30 05:00:00,16.898832,-88.061729,Nurdle Patrol,Hand picking,pieces/10 min,,17.0,retain independent source ID
+0259486-0007868,2024-03-30 05:00:00,16.898832,-88.061729,Nurdle Patrol,Hand picking,pieces/10 min,,17.0,retain independent source ID
+0259486-0007873,2024-03-30 05:00:00,16.898832,-88.061729,Nurdle Patrol,Hand picking,pieces/10 min,,14.0,retain independent source ID
+0259486-0007877,2024-03-30 05:00:00,16.898885,-88.061758,Nurdle Patrol,Hand picking,pieces/10 min,,7.0,retain independent source ID
+0259486-0007880,2024-03-30 05:00:00,16.898885,-88.061758,Nurdle Patrol,Hand picking,pieces/10 min,,7.0,retain independent source ID
+0259486-0007889,2024-03-30 05:00:00,16.89896,-88.061746,Nurdle Patrol,Hand picking,pieces/10 min,,19.0,retain independent source ID
+0259486-0007891,2024-03-30 05:00:00,16.89896,-88.061746,Nurdle Patrol,Hand picking,pieces/10 min,,19.0,retain independent source ID
+0259486-0008146,2024-05-23 05:00:00,16.8987,-88.06176,Nurdle Patrol,Hand picking,pieces/10 min,,80.0,retain independent source ID
+0259486-0008147,2024-05-23 05:00:00,16.8987,-88.06176,Nurdle Patrol,Hand picking,pieces/10 min,,80.0,retain independent source ID
+0259486-0008151,2024-05-23 05:00:00,16.8987,-88.06176,Nurdle Patrol,Hand picking,pieces/10 min,,20.0,retain independent source ID
+0259486-0008152,2024-05-23 05:00:00,16.8987,-88.06176,Nurdle Patrol,Hand picking,pieces/10 min,,20.0,retain independent source ID
+0259486-0007634,2024-02-06 06:00:00,24.163714,-110.317034,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0008505,2024-09-21 05:00:00,19.183213,-96.124271,Nurdle Patrol,Hand picking,pieces/10 min,,10.0,retain independent source ID
+0259486-0008507,2024-09-21 05:00:00,19.183213,-96.124271,Nurdle Patrol,Hand picking,pieces/10 min,,10.0,retain independent source ID
+0259486-0009349,2025-05-06 05:00:00,29.389644,-94.88547,Nurdle Patrol,Hand picking,pieces/10 min,,3606.0,retain independent source ID
+0259486-0009350,2025-05-06 05:00:00,29.389644,-94.88547,Nurdle Patrol,Hand picking,pieces/10 min,,3606.0,retain independent source ID
+0259486-0009351,2025-05-06 05:00:00,29.389644,-94.88547,Nurdle Patrol,Hand picking,pieces/10 min,,3606.0,retain independent source ID
+0259486-0009352,2025-05-06 05:00:00,29.655584,-95.007556,Nurdle Patrol,Hand picking,pieces/10 min,,168.0,retain independent source ID
+0259486-0009353,2025-05-06 05:00:00,29.655584,-95.007556,Nurdle Patrol,Hand picking,pieces/10 min,,168.0,retain independent source ID
+0259486-0009354,2025-05-06 05:00:00,29.655584,-95.007556,Nurdle Patrol,Hand picking,pieces/10 min,,168.0,retain independent source ID
+0259486-0009355,2025-05-06 05:00:00,29.655584,-95.007556,Nurdle Patrol,Hand picking,pieces/10 min,,168.0,retain independent source ID
+0259486-0009356,2025-05-06 05:00:00,29.655584,-95.007556,Nurdle Patrol,Hand picking,pieces/10 min,,168.0,retain independent source ID
+0259486-0009087,2025-05-03 05:00:00,32.78041,-79.924662,Nurdle Patrol,Hand picking,pieces/10 min,,72.0,retain independent source ID
+0259486-0008966,2025-04-07 05:00:00,39.779053,-104.870487,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0008967,2025-04-07 05:00:00,39.779053,-104.870487,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0009143,2025-05-03 05:00:00,32.78041,-79.924662,Nurdle Patrol,Hand picking,pieces/10 min,,72.0,retain independent source ID
+0259486-0009151,2025-05-03 05:00:00,42.383736,-71.010677,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009153,2025-05-03 05:00:00,42.383736,-71.010677,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009160,2025-05-03 05:00:00,42.383837,-71.010431,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009162,2025-05-03 05:00:00,42.383736,-71.010677,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009165,2025-05-03 05:00:00,42.383837,-71.010431,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009197,2025-05-03 05:00:00,41.906708,-87.651905,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0009198,2025-05-03 05:00:00,41.906708,-87.651905,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0009200,2025-05-03 05:00:00,41.906708,-87.651905,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0009201,2025-05-03 05:00:00,41.906708,-87.651905,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0009211,2025-05-03 05:00:00,39.443056,-77.38892,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009218,2025-05-03 05:00:00,39.443056,-77.38892,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009227,2025-05-03 05:00:00,45.478164,-122.660378,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009228,2025-05-03 05:00:00,45.478164,-122.660378,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009229,2025-05-03 05:00:00,45.478164,-122.660378,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009247,2025-05-03 05:00:00,34.407304,-119.850335,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009248,2025-05-03 05:00:00,34.407304,-119.850335,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009280,2025-05-04 05:00:00,40.257707,-80.108409,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009281,2025-05-04 05:00:00,40.257707,-80.108409,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009282,2025-05-04 05:00:00,40.257387,-80.108499,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009285,2025-05-04 05:00:00,40.257387,-80.108499,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009286,2025-05-04 05:00:00,40.257707,-80.108409,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009287,2025-05-04 05:00:00,40.257707,-80.108409,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009288,2025-05-04 05:00:00,40.255755,-80.11071,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009289,2025-05-04 05:00:00,40.257707,-80.108409,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009290,2025-05-04 05:00:00,40.255755,-80.11071,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009291,2025-05-04 05:00:00,40.257707,-80.108409,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0010147,2025-10-10 05:00:00,29.289967,-94.787943,Nurdle Patrol,Hand picking,pieces/10 min,,20.0,retain independent source ID
+0259486-0010186,2025-10-26 05:00:00,20.363433,-87.331968,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0010187,2025-10-26 05:00:00,20.363433,-87.331968,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0010440,2026-02-05 06:00:00,29.227739,-94.894921,Nurdle Patrol,Hand picking,pieces/10 min,,8.0,retain independent source ID
+0259486-0010295,2025-11-22 06:00:00,19.182421,-96.123836,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0010296,2025-11-22 06:00:00,19.182421,-96.123836,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0010322,2025-12-13 06:00:00,33.6983,-118.0509,Nurdle Patrol,Hand picking,pieces/10 min,,4.0,retain independent source ID
+0259486-0010323,2025-12-13 06:00:00,33.6983,-118.0509,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0010324,2025-12-13 06:00:00,33.6983,-118.0509,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0010327,2025-12-13 06:00:00,33.6983,-118.0509,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0010329,2025-12-13 06:00:00,33.6983,-118.0509,Nurdle Patrol,Hand picking,pieces/10 min,,4.0,retain independent source ID
+0259486-0010330,2025-12-13 06:00:00,33.6983,-118.0509,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0010332,2025-12-13 06:00:00,33.6983,-118.0509,Nurdle Patrol,Hand picking,pieces/10 min,,3.0,retain independent source ID
+0259486-0010334,2025-12-13 06:00:00,33.6983,-118.0509,Nurdle Patrol,Hand picking,pieces/10 min,,2.0,retain independent source ID
+0259486-0009772,2025-08-03 05:00:00,42.786434,-78.853776,Nurdle Patrol,Hand picking,pieces/10 min,,5.0,retain independent source ID
+0259486-0009773,2025-08-03 05:00:00,42.786434,-78.853776,Nurdle Patrol,Hand picking,pieces/10 min,,5.0,retain independent source ID
+0259486-0009775,2025-08-03 05:00:00,42.658193,-79.062491,Nurdle Patrol,Hand picking,pieces/10 min,,6.0,retain independent source ID
+0259486-0009776,2025-08-03 05:00:00,42.658193,-79.062491,Nurdle Patrol,Hand picking,pieces/10 min,,6.0,retain independent source ID
+0259486-0009883,2025-08-11 05:00:00,16.109157,-88.269488,Nurdle Patrol,Hand picking,pieces/10 min,,26.0,retain independent source ID
+0259486-0009677,2025-06-28 05:00:00,29.677742,-94.033012,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0009678,2025-06-28 05:00:00,29.677742,-94.033012,Nurdle Patrol,Hand picking,pieces/10 min,,1.0,retain independent source ID
+0259486-0009884,2025-08-11 05:00:00,16.109157,-88.269488,Nurdle Patrol,Hand picking,pieces/10 min,,26.0,retain independent source ID
+0259486-0009789,2025-08-02 05:00:00,48.458675,-92.453807,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009790,2025-08-02 05:00:00,48.458675,-92.453807,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0010495,2026-03-24 05:00:00,19.554361,-155.488381,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0010497,2026-03-24 05:00:00,19.554361,-155.488381,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009802,2023-01-13 06:00:00,32.776532,-79.925531,Nurdle Patrol,Hand picking,pieces/10 min,,112.0,retain independent source ID
+0259486-0009808,2023-01-18 06:00:00,32.754333,-79.848884,Nurdle Patrol,Hand picking,pieces/10 min,,89.0,retain independent source ID
+0259486-0009812,2023-01-27 06:00:00,32.802237,-79.934388,Nurdle Patrol,Hand picking,pieces/10 min,,116.0,retain independent source ID
+0259486-0009813,2025-08-11 05:00:00,32.775085,-79.926983,Nurdle Patrol,Hand picking,pieces/10 min,,115.0,retain independent source ID
+0259486-0009814,2025-08-11 05:00:00,32.787412,-79.959634,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009823,2025-08-11 05:00:00,32.787412,-79.959634,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009824,2025-08-11 05:00:00,32.775085,-79.926983,Nurdle Patrol,Hand picking,pieces/10 min,,115.0,retain independent source ID
+0259486-0009827,2023-02-10 06:00:00,32.801888,-79.9039,Nurdle Patrol,Hand picking,pieces/10 min,,14.0,retain independent source ID
+0259486-0009922,2025-08-21 05:00:00,40.501467,-79.948636,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0009830,2025-08-11 05:00:00,32.787412,-79.959634,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0010133,2025-10-10 05:00:00,29.289967,-94.787943,Nurdle Patrol,Hand picking,pieces/10 min,,20.0,retain independent source ID
+0259486-0009938,2025-08-21 05:00:00,40.501467,-79.948636,Nurdle Patrol,Hand picking,pieces/10 min,,0.0,retain independent source ID
+0259486-0010615,2026-02-05 06:00:00,29.227739,-94.894921,Nurdle Patrol,Hand picking,pieces/10 min,,8.0,retain independent source ID

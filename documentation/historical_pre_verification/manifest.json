@@ -1,0 +1,260 @@
+{
+  "scope": "historical pre-source-verification, 29075 records; not current analysis outputs",
+  "files": [
+    {
+      "original": "audit\\boundary_review_candidates.csv",
+      "archive": "audit\\historical_pre_verification\\boundary_review_candidates.csv",
+      "sha256": "58229dcfac10511c47226b92894421487c79eb30d1bff580582fe978f8e689f4"
+    },
+    {
+      "original": "audit\\category_changes.csv",
+      "archive": "audit\\historical_pre_verification\\category_changes.csv",
+      "sha256": "1e0a3213c41be59aff6baad52e2148980ac3fd8a5ab9ea438b6bb1b97bfe3060"
+    },
+    {
+      "original": "audit\\cell_change_audit.csv",
+      "archive": "audit\\historical_pre_verification\\cell_change_audit.csv",
+      "sha256": "8f8087c49a31f0fcf3bf8a6ef27999804ea4df07256a9451083c3837d6aedd3b"
+    },
+    {
+      "original": "audit\\coordinate_validation.csv",
+      "archive": "audit\\historical_pre_verification\\coordinate_validation.csv",
+      "sha256": "024a7f18644ee97bd2aaae603b5d0ca2aa82b1e03ccf2d546760a741bd3f0761"
+    },
+    {
+      "original": "audit\\date_parse_failures.csv",
+      "archive": "audit\\historical_pre_verification\\date_parse_failures.csv",
+      "sha256": "dd1b1d09bfaec8b5720f5294891ebd0319354f86e40d153a29c92ed59ed144bb"
+    },
+    {
+      "original": "audit\\duplicate_records.csv",
+      "archive": "audit\\historical_pre_verification\\duplicate_records.csv",
+      "sha256": "65dbea045dc796ef4fea4abea1cc8e51db864030d1ca3701b7c6c74489185058"
+    },
+    {
+      "original": "audit\\existing_unknown_marker_check.csv",
+      "archive": "audit\\historical_pre_verification\\existing_unknown_marker_check.csv",
+      "sha256": "ca0930113fd248576596f689de227a7fcf951254879f6e4be5d21bba12bfa3c3"
+    },
+    {
+      "original": "audit\\geographic_candidates.csv",
+      "archive": "audit\\historical_pre_verification\\geographic_candidates.csv",
+      "sha256": "c92acbe0b707f59aba63be24bb18393d1881b7b0459dabc544e1e6bcfbc573c7"
+    },
+    {
+      "original": "audit\\geographic_conflicts.csv",
+      "archive": "audit\\historical_pre_verification\\geographic_conflicts.csv",
+      "sha256": "c85e701dfa72a7bb6a6611565e25a125e0de30ec895df2257f5da537d95e6dcb"
+    },
+    {
+      "original": "audit\\geographic_donors.csv",
+      "archive": "audit\\historical_pre_verification\\geographic_donors.csv",
+      "sha256": "e06cb4f1dff75c0f43e725168e95f68ef698b2ba439b93bffd69fdb51e0dc850"
+    },
+    {
+      "original": "audit\\geographic_fill_log.csv",
+      "archive": "audit\\historical_pre_verification\\geographic_fill_log.csv",
+      "sha256": "d23eebe4e58c01f6b1dbca4ab5150538b47a4672dea357032e48bd09d3f56607"
+    },
+    {
+      "original": "audit\\geographic_label_review.csv",
+      "archive": "audit\\historical_pre_verification\\geographic_label_review.csv",
+      "sha256": "01c72646534bee835d888b5edb13cc62124a7ab2744f4e8cfa22fdb40e1b843f"
+    },
+    {
+      "original": "audit\\geographic_validation.csv",
+      "archive": "audit\\historical_pre_verification\\geographic_validation.csv",
+      "sha256": "553f9f6fa91b482dc99464c3a1d530fb4e6167681b18e1826f37144f572cc517"
+    },
+    {
+      "original": "audit\\imputation_candidates.csv",
+      "archive": "audit\\historical_pre_verification\\imputation_candidates.csv",
+      "sha256": "2ae7094ae58c79a56c5464259a72a1d675f1805cc1facd2153d754db095c327f"
+    },
+    {
+      "original": "audit\\imputation_group_statistics.csv",
+      "archive": "audit\\historical_pre_verification\\imputation_group_statistics.csv",
+      "sha256": "70603f2523e1c87d4c6af1c2252a72e97cd2201dcf38cba9def240784fef4a3c"
+    },
+    {
+      "original": "audit\\imputation_log.csv",
+      "archive": "audit\\historical_pre_verification\\imputation_log.csv",
+      "sha256": "ba47470aa703780e0d0979686518ba507962dca64312c311138c8a2546816a1a"
+    },
+    {
+      "original": "audit\\imputation_split_audit.csv",
+      "archive": "audit\\historical_pre_verification\\imputation_split_audit.csv",
+      "sha256": "22b9f115a7cd7c1107f148acc3cfae74ed217bd92ff38c62ca0f954309e86bdf"
+    },
+    {
+      "original": "audit\\imputation_validation.csv",
+      "archive": "audit\\historical_pre_verification\\imputation_validation.csv",
+      "sha256": "081e812d15ffa7bbc19d0c51fddd225ad19c9fc1616357443cdc23a5518786a5"
+    },
+    {
+      "original": "audit\\invalid_value_corrections.csv",
+      "archive": "audit\\historical_pre_verification\\invalid_value_corrections.csv",
+      "sha256": "76639af79edc7dd3e5eb71787cfbae14290260c04b1d52bfd1a7351052eb911f"
+    },
+    {
+      "original": "audit\\numeric_parse_failures.csv",
+      "archive": "audit\\historical_pre_verification\\numeric_parse_failures.csv",
+      "sha256": "9f84619b7ba3fabd6458a00d5bdb316953de7642e1431c38194a5fa7a067aa10"
+    },
+    {
+      "original": "audit\\outlier_group_report.csv",
+      "archive": "audit\\historical_pre_verification\\outlier_group_report.csv",
+      "sha256": "e0916c6d032d159d1fda100f7d8403d80f57afe4c42896be248b47ce89979176"
+    },
+    {
+      "original": "audit\\projection_verification.csv",
+      "archive": "audit\\historical_pre_verification\\projection_verification.csv",
+      "sha256": "1cee6a849651779bba93f7fe988e5bbccb2d75ac521d93f4f663fb2153ae1c21"
+    },
+    {
+      "original": "audit\\removed_columns_provenance.csv",
+      "archive": "audit\\historical_pre_verification\\removed_columns_provenance.csv",
+      "sha256": "a5292037eccb27736506807645e8969c29e9092eeae51246aa508368fb40fa8d"
+    },
+    {
+      "original": "audit\\repeated_measurement_review.csv",
+      "archive": "audit\\historical_pre_verification\\repeated_measurement_review.csv",
+      "sha256": "9d398ffca1bd8c5bef5d927d1f403496f8a0582b24df586c758a09e59561f462"
+    },
+    {
+      "original": "audit\\review_queue.csv",
+      "archive": "audit\\historical_pre_verification\\review_queue.csv",
+      "sha256": "f49f316666610dd07db890151469b8e7303b74d00adb60f0147324a1db8d2cc6"
+    },
+    {
+      "original": "audit\\source_value_frequencies.csv",
+      "archive": "audit\\historical_pre_verification\\source_value_frequencies.csv",
+      "sha256": "342ee0fb591b2d5773282021d3e20c0ec0513b2be03e1645d628be2e63c6fa32"
+    },
+    {
+      "original": "documentation\\boundary_validation_summary.csv",
+      "archive": "documentation\\historical_pre_verification\\boundary_validation_summary.csv",
+      "sha256": "f9710c997c5ef6328c3fff13b77297f545a43771094802db9fc494a61e4364b4"
+    },
+    {
+      "original": "documentation\\categorical_imputation_review.csv",
+      "archive": "documentation\\historical_pre_verification\\categorical_imputation_review.csv",
+      "sha256": "8372605e7628ccd49d3b636ab102d42f5d839f01677f8bd194649f33e5b5a143"
+    },
+    {
+      "original": "documentation\\cleaning_readiness_audit.md",
+      "archive": "documentation\\historical_pre_verification\\cleaning_readiness_audit.md",
+      "sha256": "a0dbf042f04493e27eaa8d72b578d70ecebf9238ab99d0e96f84a10c77092f06"
+    },
+    {
+      "original": "documentation\\cleaning_report.md",
+      "archive": "documentation\\historical_pre_verification\\cleaning_report.md",
+      "sha256": "dfd09e1c6b3b198604143ae95a98573a63ac16292a9bdc6b14c0c01191f0c1c1"
+    },
+    {
+      "original": "documentation\\clock_time_frequencies.csv",
+      "archive": "documentation\\historical_pre_verification\\clock_time_frequencies.csv",
+      "sha256": "87c4dcfd649f98ffbe85ade83e05db3a2e34e6dc588a3e298f60acdd977a85b7"
+    },
+    {
+      "original": "documentation\\column_decisions.csv",
+      "archive": "documentation\\historical_pre_verification\\column_decisions.csv",
+      "sha256": "3a71ee285701a861afda5cd9b61c7425c38a4942d5304c3d90d0738c0d7ddbc3"
+    },
+    {
+      "original": "documentation\\concentration_class_relationship.csv",
+      "archive": "documentation\\historical_pre_verification\\concentration_class_relationship.csv",
+      "sha256": "687220d497138e71ad20c5ec9327a9820b5061bee88f23bd4b05f9fe739853c3"
+    },
+    {
+      "original": "documentation\\coordinate_precision.csv",
+      "archive": "documentation\\historical_pre_verification\\coordinate_precision.csv",
+      "sha256": "b47b47026ac1a25f0323687335c3a00dbef40de566d61ba3f6ed853a13a73659"
+    },
+    {
+      "original": "documentation\\data_dictionary.csv",
+      "archive": "documentation\\historical_pre_verification\\data_dictionary.csv",
+      "sha256": "543d5ab7b463af10897e73c6cef3ccd8aca0c99263a0a8cfaeb81af316e93558"
+    },
+    {
+      "original": "documentation\\date_formats.csv",
+      "archive": "documentation\\historical_pre_verification\\date_formats.csv",
+      "sha256": "204551dadb06fa0582212486325f895c24c634cf73fb685e15c325daf90f65f1"
+    },
+    {
+      "original": "documentation\\environment_versions.json",
+      "archive": "documentation\\historical_pre_verification\\environment_versions.json",
+      "sha256": "6b39592227efd568af60260b67ec9fd22ce35a31a154786f5f88ccb48a53fb1f"
+    },
+    {
+      "original": "documentation\\geographic_holdout_summary.csv",
+      "archive": "documentation\\historical_pre_verification\\geographic_holdout_summary.csv",
+      "sha256": "a676b66d06ec2bed022773f9d654fee03c5c61ec6689571208f3be93a596c3ad"
+    },
+    {
+      "original": "documentation\\geographic_recovery_summary.csv",
+      "archive": "documentation\\historical_pre_verification\\geographic_recovery_summary.csv",
+      "sha256": "28e3f9cc34d41b0d658322aee9e6845ed9bdc26e41385bb1397862196aed9f9f"
+    },
+    {
+      "original": "documentation\\header_mapping.csv",
+      "archive": "documentation\\historical_pre_verification\\header_mapping.csv",
+      "sha256": "373eb4cd53a9cf5dc9570b8d8d4266469bbf0043616c295ae0841600cdcb78e6"
+    },
+    {
+      "original": "documentation\\imputation_baseline_comparison.csv",
+      "archive": "documentation\\historical_pre_verification\\imputation_baseline_comparison.csv",
+      "sha256": "d577e8ef026ba1f8a122da0f0870c34b799bde47d348513ec51cd6ef11d04246"
+    },
+    {
+      "original": "documentation\\imputation_evaluation.csv",
+      "archive": "documentation\\historical_pre_verification\\imputation_evaluation.csv",
+      "sha256": "b39ec9f2a55bbf204aef0efb96d84eeca3b2f13f825324d61fab1f5c7e5eea63"
+    },
+    {
+      "original": "documentation\\imputation_target_coverage.csv",
+      "archive": "documentation\\historical_pre_verification\\imputation_target_coverage.csv",
+      "sha256": "a63dfeeb91784f8a6cbe03849620c4bc99bc381832c298b1df94dde63996e4a0"
+    },
+    {
+      "original": "documentation\\initial_schema.csv",
+      "archive": "documentation\\historical_pre_verification\\initial_schema.csv",
+      "sha256": "1e77af9f7ebcf172fc26ce076b55b95dce6b7fdfb4fc022976accd31e286d5c2"
+    },
+    {
+      "original": "documentation\\measurement_systems.csv",
+      "archive": "documentation\\historical_pre_verification\\measurement_systems.csv",
+      "sha256": "b3eb3aa52d96f8378e8187e030a8fe5ea920c6a5193606a6c321e2b7d18c1d09"
+    },
+    {
+      "original": "documentation\\missing_value_decisions.csv",
+      "archive": "documentation\\historical_pre_verification\\missing_value_decisions.csv",
+      "sha256": "982f713547e6e0f9ad718515cb4754382fe698a300d9aa9daa56d68234f8ea83"
+    },
+    {
+      "original": "documentation\\numeric_summary_before.csv",
+      "archive": "documentation\\historical_pre_verification\\numeric_summary_before.csv",
+      "sha256": "ce8cb80da81a7ca46b199c8742c3abea3ef7cc4fbb0020fc3e2de335237608f6"
+    },
+    {
+      "original": "documentation\\output_manifest.csv",
+      "archive": "documentation\\historical_pre_verification\\output_manifest.csv",
+      "sha256": "8982e6d0ac53dde9302b1c9021c39bb9fbd134afdeff7ea4ddf9791ec73c4921"
+    },
+    {
+      "original": "documentation\\reproducibility.json",
+      "archive": "documentation\\historical_pre_verification\\reproducibility.json",
+      "sha256": "a5ba40a4afeb2636258b1e3c48d1f5179d91dcfbca6223c5253e37d110df1729"
+    },
+    {
+      "original": "documentation\\sampling_systems_before.csv",
+      "archive": "documentation\\historical_pre_verification\\sampling_systems_before.csv",
+      "sha256": "1073424ab586615aa8da50a78f09b6c1778b108061913125fed84280e68d3701"
+    },
+    {
+      "original": "documentation\\validation_results.csv",
+      "archive": "documentation\\historical_pre_verification\\validation_results.csv",
+      "sha256": "4ee8ceaa69e7c3a7bd1024f23089f4f462fec5fe97c74a40e6f2561ec3607e14"
+    }
+  ]
+}

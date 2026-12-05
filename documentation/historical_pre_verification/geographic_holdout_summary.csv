@@ -1,0 +1,24 @@
+field,marine_setting,holdout_records,predictions,correct,conflicts,coverage,accuracy,auto_fill_allowed
+beach_location,Beach,183,127,126,8,0.6939890710382514,0.9921259842519685,True
+beach_location,Nurdle Patrol,1965,312,237,114,0.15877862595419848,0.7596153846153846,False
+beach_location,Ocean sediment,42,27,26,0,0.6428571428571429,0.9629629629629629,False
+beach_location,Ocean water,2,0,0,0,0.0,,False
+country,Beach,158,113,113,0,0.7151898734177216,1.0,True
+country,Nurdle Patrol,2139,515,515,0,0.24076671341748482,1.0,True
+country,Ocean sediment,39,32,32,0,0.8205128205128205,1.0,True
+ocean,Beach,156,112,112,0,0.717948717948718,1.0,True
+ocean,Nurdle Patrol,1808,394,394,0,0.2179203539823009,1.0,True
+ocean,Ocean sediment,115,83,83,0,0.7217391304347827,1.0,True
+ocean,Ocean water,3458,1044,1044,0,0.3019086176980914,1.0,True
+region,Beach,106,79,79,0,0.7452830188679245,1.0,True
+region,Nurdle Patrol,1297,308,308,0,0.23747108712413262,1.0,True
+region,Ocean sediment,53,34,34,0,0.6415094339622641,1.0,True
+region,Ocean water,1205,273,273,0,0.22655601659751037,1.0,True
+state,Beach,114,99,99,0,0.868421052631579,1.0,True
+state,Nurdle Patrol,1694,308,307,14,0.18181818181818182,0.9967532467532467,True
+state,Ocean sediment,22,17,17,0,0.7727272727272727,1.0,False
+state,Ocean water,1,0,0,0,0.0,,False
+subregion,Beach,11,2,2,0,0.18181818181818182,1.0,False
+subregion,Nurdle Patrol,2,0,0,0,0.0,,False
+subregion,Ocean sediment,31,15,15,0,0.4838709677419355,1.0,False
+subregion,Ocean water,324,126,126,0,0.3888888888888889,1.0,True

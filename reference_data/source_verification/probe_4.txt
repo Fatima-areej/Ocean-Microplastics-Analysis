@@ -1,0 +1,1543 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# ">
+  <head>
+            <meta charset="utf-8" />
+<meta name="description" content="A step-by-step user guide for the Marine Microplastics Interactive map." />
+<meta name="geo.region" content="US" />
+<link rel="canonical" href="https://www.ncei.noaa.gov/products/microplastics/help" />
+<link rel="shortlink" href="https://www.ncei.noaa.gov/node/3636" />
+<meta name="robots" content="index" />
+<meta name="generator" content="Drupal 8 (http://drupal.org)" />
+<link rel="icon" href="https://www.ncei.noaa.gov/themes/custom/ncei/favicon.ico" />
+<meta property="og:site_name" content="National Centers for Environmental Information (NCEI)" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.ncei.noaa.gov/products/microplastics/help" />
+<meta property="og:title" content="Marine Microplastics Map Tutorial" />
+<meta property="og:description" content="A step-by-step user guide for the Marine Microplastics Interactive map." />
+<meta property="og:updated_time" content="2026-07-07T09:13:05-0400" />
+<meta property="article:published_time" content="2023-03-27T11:19:35-0400" />
+<meta property="article:modified_time" content="2026-07-07T09:13:05-0400" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Marine Microplastics Map Tutorial" />
+<meta name="twitter:site" content="@NOAANCEI" />
+<meta name="twitter:description" content="A step-by-step user guide for the Marine Microplastics Interactive map." />
+<link name="pullquote_css" rel="stylesheet" type="text/css" href="/modules/custom/pullquote/css/pullquote_style_1.css" />
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>window.a2a_config=window.a2a_config||{};a2a_config.callbacks=[];a2a_config.overlays=[];a2a_config.templates={};
+</script>
+
+    <title>Marine Microplastics Map Tutorial | National Centers for Environmental Information (NCEI)</title>
+    <link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/align.module.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/fieldgroup.module.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/container-inline.module.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/clearfix.module.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/details.module.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/hidden.module.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/item-list.module.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/js.module.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/nowrap.module.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/position-container.module.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/reset-appearance.module.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/resize.module.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/system-status-counter.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/system-status-report-counters.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/system-status-report-general-info.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/tablesort.module.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/filter/filter.caption.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/modules/contrib/iconify_icons/css/iconify_icons.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/views/views.module.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/modules/contrib/addtoany/css/addtoany.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/modules/contrib/back_to_top/css/back_to_top.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/modules/contrib/extlink/css/extlink.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/modules/contrib/paragraphs/css/paragraphs.unpublished.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/custom/ncei/public/css/breadcrumbs.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/libraries/uswds/css/uswds.min.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/custom/ncei/dist/style.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/custom/ncei/public/css/iconify.css?tp34d3" />
+<link rel="stylesheet" media="all" href="/themes/custom/ncei/public/css/tables.css?tp34d3" />
+
+    
+          </head>
+  <body class="path-products-microplastics-help path-node page-node-type-related-content">
+    <a id="main-content-skip-link" href="#main-content" class="visually-hidden focusable">Skip to main content</a>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQ2NRRD"
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+          <div class="container-fluid main" >
+
+    <section class="usa-banner">
+    
+ <div class="usa-banner">
+  <div class="usa-accordion">
+    <header role="banner" class="usa-banner__header">
+      <div class="usa-banner__inner">
+        <div class="grid-col-auto">
+          <img class="usa-banner__header-flag" src="/libraries/uswds/img/us_flag_small.png" width="16px" height="10px" alt="U.S. flag">
+        </div>
+        <div class="grid-col-fill tablet:grid-col-auto">
+          <p class="usa-banner__header-text">An official website of the United States government</p>
+          <p class="usa-banner__header-action" aria-hidden="true">Here's how you know</p>
+        </div>
+        <button class="usa-accordion__button usa-banner__button" aria-expanded="false" aria-controls="gov-banner">
+          <span class="usa-banner__button-text">Here's how you know</span>
+        </button>
+      </div>
+    </header>
+    <div class="usa-banner__content usa-accordion__content" id="gov-banner" hidden="">
+      <div class="grid-row grid-gap-lg">
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img class="usa-banner__icon usa-media-block__img" src="/libraries/uswds/img/icon-dot-gov.svg" alt="Dot gov">
+          <div class="usa-media-block__body">
+            <p>
+              <strong>The .gov means it’s official.</strong>
+              <br>
+              Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site.
+            </p>
+          </div>
+        </div>
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img class="usa-banner__icon usa-media-block__img" src="/libraries/uswds/img/icon-https.svg" alt="Https">
+          <div class="usa-media-block__body">
+            <p>
+              <strong>The site is secure.</strong>
+              <br>
+              The <strong>https://</strong> ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  </section>
+  
+      <header role="banner">
+	<a name="pagetop"></a>
+
+  <nav class="navbar navbar-expand-sm navbar-dark header-dark container-fluid flex-row">
+    <div class="container">
+      <div class="system-branding">
+        <a href="/" class="branding" rel="home">
+          <img src="/themes/custom/ncei/logo.svg" class="logo" id="ncei-logo" title="National Centers for Environmental Information logo" alt="National Centers for Environmental Information logo"/>
+        </a>
+      </div>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target=".navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+        <!--<span class="navbar-toggler-icon"></span>
+        <span class="navbar-toggler-icon"></span>
+        <span class="navbar-toggler-icon"></span>-->
+        <span class="mobilemenubutton">MENU</span>
+      </button>
+    </div>
+  </nav>
+  <nav class="navbar navbar-expand-sm navbar-dark header-dark container-fluid">
+    <div class="container">
+          <nav role="navigation" aria-labelledby="block-ncei-main-menu-menu" id="block-ncei-main-menu" class="block block-menu navigation menu--main navbar navbar-expand-lg">
+
+          
+    
+        
+<div class="collapse navbar-collapse order-1 order-md-0" id="navbarSupportedContent">
+                <ul class="navbar-nav mr-auto">
+              <li class="nav-item">
+        <a href="/" class="nav-link" data-drupal-link-system-path="&lt;front&gt;">Home</a>
+              </li>
+          <li class="nav-item">
+        <a href="/products" class="nav-link" data-drupal-link-system-path="products">Products</a>
+                                <ul class="navbar-nav mr-auto">
+              <li class="nav-item">
+        <a href="/search/content" title="Search and filter content on the site" class="nav-link" data-drupal-link-system-path="search/content">Search/Filter</a>
+              </li>
+        </ul>
+  
+              </li>
+          <li class="nav-item">
+        <span class="nav-link">Services</span>
+                                <ul class="navbar-nav mr-auto">
+              <li class="nav-item">
+        <a href="/access" class="nav-link" data-drupal-link-system-path="node/723">Access</a>
+              </li>
+          <li class="nav-item">
+        <a href="/data-submission" class="nav-link" data-drupal-link-system-path="node/8436">Archive</a>
+              </li>
+          <li class="nav-item">
+        <a href="/services/certification" class="nav-link" data-drupal-link-system-path="node/5761">Data Certification</a>
+              </li>
+          <li class="nav-item">
+        <a href="/maps-and-geospatial-products" class="nav-link" data-drupal-link-system-path="node/469">Maps</a>
+              </li>
+          <li class="nav-item">
+        <a href="https://www.ncei.noaa.gov/access/monitoring/products/" class="nav-link">Monitoring</a>
+              </li>
+          <li class="nav-item">
+        <a href="/online-store" class="nav-link" data-drupal-link-system-path="node/1833">Online Store</a>
+              </li>
+          <li class="nav-item">
+        <a href="/regional" class="nav-link" data-drupal-link-system-path="node/3611">Regional</a>
+              </li>
+          <li class="nav-item">
+        <a href="/services/state-of-the-services" class="nav-link" data-drupal-link-system-path="node/4871">State of the Services</a>
+              </li>
+          <li class="nav-item">
+        <a href="/services/world-data-system" class="nav-link" data-drupal-link-system-path="node/1597">World Data System</a>
+              </li>
+        </ul>
+  
+              </li>
+          <li class="nav-item">
+        <a href="/resources" class="nav-link" data-drupal-link-system-path="node/627">Resources</a>
+                                <ul class="navbar-nav mr-auto">
+              <li class="nav-item">
+        <a href="/alerts" class="nav-link" data-drupal-link-system-path="alerts">Alerts</a>
+              </li>
+          <li class="nav-item">
+        <a href="https://www.nesdis.noaa.gov/about/documents-reports/notice-of-changes" class="nav-link">Change Notices</a>
+              </li>
+          <li class="nav-item">
+        <a href="/resources/education" class="nav-link" data-drupal-link-system-path="node/629">Education</a>
+              </li>
+          <li class="nav-item">
+        <a href="/resources/metadata" class="nav-link" data-drupal-link-system-path="node/5586">Metadata</a>
+              </li>
+          <li class="nav-item">
+        <a href="/resources/weather-climate-links" class="nav-link" data-drupal-link-system-path="node/1783">Quick Links</a>
+              </li>
+        </ul>
+  
+              </li>
+          <li class="nav-item">
+        <a href="/news" class="nav-link" data-drupal-link-system-path="node/53">News</a>
+                                <ul class="navbar-nav mr-auto">
+              <li class="nav-item">
+        <a href="/bams-state-of-climate" class="nav-link" data-drupal-link-system-path="node/1776">BAMS</a>
+              </li>
+          <li class="nav-item">
+        <a href="https://repository.library.noaa.gov/gsearch?terms=national%20centers%20for%20environmental%20information" target="_blank" class="nav-link">Publications</a>
+              </li>
+        </ul>
+  
+              </li>
+          <li class="nav-item">
+        <a href="/contact" class="nav-link" data-drupal-link-system-path="node/32">Contact</a>
+              </li>
+          <li class="nav-item">
+        <a href="/about-us" class="nav-link" data-drupal-link-system-path="node/3001">About</a>
+                                <ul class="navbar-nav mr-auto">
+              <li class="nav-item">
+        <a href="/about/locations" class="nav-link" data-drupal-link-system-path="node/1572">Locations</a>
+              </li>
+          <li class="nav-item">
+        <a href="https://www.ncei.noaa.gov/about/our-impact" class="nav-link">Our Impact</a>
+              </li>
+        </ul>
+  
+              </li>
+        </ul>
+  
+</div>
+
+
+  </nav>
+
+
+
+      <div class="collapse navbar-collapse order-1">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item">
+            <form id="search_form" class="form-inline ncei-search" title="Search NCEI" action="https://search.usa.gov/search" accept-charset="UTF-8" method="get">
+              <input type="hidden" name="utf8" value="&#x2713;" class="d-none" />
+              <input type="hidden" name="affiliate" id="affiliate" class="d-none" value="nceinoaa" />
+              <label class="d-none" for="query">Enter Search Term(s):</label>
+              <input type="text" name="query" id="query" autocomplete="off" class="usagov-search-autocomplete" placeholder="Search NCEI" tabindex="0" aria-label="Search" />
+              <button class="btn btn-sm btn-search" name="commit" type="submit">
+                <img src="/themes/custom/ncei/images/icons/src/search.svg" class="icon-search" alt="Click to run NCEI search">
+                Search
+              </button>
+            </form>
+          </li>
+        </ul>
+      </div>
+        </div>
+  </nav>
+</header>
+
+  
+  
+  
+  
+  
+
+
+  
+      <div class="layout-content col-md-12">
+  
+                <div class="alerts">
+                  <div class="block"  class="views-element-container" id="block-views-block-ncei-alert-block-1">
+  
+    
+      <div><div class="js-view-dom-id-53728e163718dade9e031e49f7597d25e78ed410052f19b5f117621bf44fc6a3">
+  
+  
+  
+
+  
+  
+  
+
+  
+<div class="site-alert">
+        <div class="alert-container">
+    <div class="alert-rect severity-high"></div>
+    <div class="alert-wrapper severity-high" role="alert">
+      <div class="alert-body">
+        <div class="alert-text"> <p dir="ltr"><strong>Please Note:&nbsp;</strong>NCEI is currently&nbsp;<a href="https://www.ncei.noaa.gov/news/cloud-migration" rel="nofollow"><u>moving its data and applications to the cloud</u></a>. This upgrade may result in temporary data access delays. Check the&nbsp;<a href="https://www.ncei.noaa.gov/alerts" rel="nofollow"><u>NCEI Alerts page</u></a> for impacted products and datasets.&nbsp;</p><p dir="ltr"><strong>Current Impact:</strong> Many access portals, interactive maps, and data folders are currently unavailable due to the migration. Expect delayed data archival, slower update cycles for many products, and delayed order processing.</p>
+ </div>
+      </div>
+    </div>
+  </div>
+
+        
+        
+        
+  </div>
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+  </div>
+
+              </div>
+      <div class="row bg-blue blue-section">
+        <div class="container">
+          <div class="text-white">
+                            <div class="block"  id="block-breadcrumbs">
+  
+    
+      
+  <nav role="navigation" aria-label="breadcrumb">
+    <ol class="breadcrumb">
+          <li class="breadcrumb-item">
+                  <a class="breadcrumb-link" href="/">Home</a>
+              </li>
+          <li class="breadcrumb-item">
+                  <a class="breadcrumb-link" href="/products">Products</a>
+              </li>
+          <li class="breadcrumb-item">
+                  <a class="breadcrumb-link" href="/products/microplastics">Marine Microplastics</a>
+              </li>
+          <li class="breadcrumb-item">
+                  Marine Microplastics Map Tutorial
+              </li>
+        </ol>
+  </nav>
+
+  </div>
+
+  
+                    </div>
+                                <h1 class=""><span>Marine Microplastics Map Tutorial</span>
+</h1>
+          
+                    
+                            </div>
+      </div>
+          
+              <div id="main-content" class="container main-body">
+                      <div data-drupal-messages-fallback class="hidden"></div>
+<div class="block"  id="block-ncei-content">
+  
+    
+      <article data-history-node-id="3636" about="/products/microplastics/help">
+  <div class="node__content">
+  <div id="paragraph-wrapper">
+    
+
+
+            <div class="clearfix text-formatted"><p>Use the <a href="https://marinemicroplastics-noaa.hub.arcgis.com/pages/web-map">marine microplastics interactive map</a> to view, filter, and download marine microplastics from the NCEI archive. Contact the NCEI user services (<a href="mailto: ncei.info@noaa.gov">ncei.info@noaa.gov</a>) with questions.</p>
+<p><em><strong>Data Usage Disclaimer: </strong>Microplastics vary in origin, density, chemical properties, morphology, size and color. There is currently no single combination of methods for sampling, extracting, analyzing, and reporting, which means that microplastic concentrations in the database may not always be comparable across studies. Review the archive metadata for more details about the data records (such as sampling protocols and instrumental analysis) before using the data.</em></p>
+<h2>How do I download marine microplastics data?</h2>
+</div>
+      
+
+
+
+      <div>
+                <div><div class="accordion">
+    
+
+                            
+
+  <div class="accordion" id="accordion-11456">
+    <div class="card">
+      <div class="card-header" id="heading-11456">
+        <button aria-controls="collapseOne" aria-expanded="false" class="btn btn-link collapsed" data-target="#collapse-11456" data-toggle="collapse"><div class="accordion-icon-text-wrapper">
+
+
+            <div><div class="iconify-icons">
+    
+
+<div class="iconify-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24"><path fill="#000000" d="M7 18q-2.5 0-4.25-1.75T1 12t1.75-4.25T7 6h10q2.5 0 4.25 1.75T23 12t-1.75 4.25T17 18zm12.125-3.875Q20 13.25 20 12t-.875-2.125T17 9t-2.125.875T14 12t.875 2.125T17 15t2.125-.875"/></svg>
+    </div>
+</div>
+</div>
+      
+Option 1: Export Filtered Data</div></button>
+      </div>
+      <div aria-labelledby="heading-11456" class="collapse" data-parent="#paragraph-wrapper" id="collapse-11456">
+        <div class="card-body">
+        <p><ol>
+<li data-list-item-id="e0f741bb5833027e96c54efbc88e67144">Use the <strong>Filters</strong> panel to input coordinates, dates, locations, etc.</li>
+<li data-list-item-id="eaebf2e843238cc0e5a9e3824f1be9832">Select the <strong>Table View</strong> tab to show the data records.</li>
+<li data-list-item-id="e4a5ec1464d2e241387fa512f0bca84c8">If the Professional and/or Citizen Science layers are active, choose a Marine Setting tab.&nbsp;</li>
+<li data-list-item-id="e08761c0a54d585fd86a04d2707281abd">Use the <em>Show/hide columns</em> button to choose which variables to include in your results (optional).</li>
+<li data-list-item-id="e35284c8fa77ab23d98c268c3c8baa1f0">From the <strong>Actions menu</strong>, choose "<strong>All data"</strong>, then <strong>"Export"</strong>.</li>
+<li data-list-item-id="eddc7bf5d0b5a0e4ab0b8d2ff97a5421c">Choose an export format (e.g., JSON, CSV, GeoJSON).</li>
+</ol>
+<p></p><figure role="group">
+<a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/Export_all_data_4.png"><img alt data-entity-type="file" data-entity-uuid="7facc7fb-9a89-440c-967a-abe0fd7813b6" height="312" src="/sites/default/files/inline-images/Export_all_data_4.png" width="686" loading="lazy"></a>
+<figcaption><a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/Export_all_data_4.png">Figure 1: Export data from filters</a></figcaption>
+</figure>
+
+</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+                <div><div class="accordion">
+    
+
+                            
+
+  <div class="accordion" id="accordion-11461">
+    <div class="card">
+      <div class="card-header" id="heading-11461">
+        <button aria-controls="collapseOne" aria-expanded="false" class="btn btn-link collapsed" data-target="#collapse-11461" data-toggle="collapse"><div class="accordion-icon-text-wrapper">
+
+
+            <div><div class="iconify-icons">
+    
+
+<div class="iconify-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24"><path fill="#000000" d="M3.288 4.713Q3 4.425 3 4t.288-.712T4 3t.713.288T5 4t-.288.713T4 5t-.712-.288m4 0Q7 4.426 7 4t.288-.712T8 3t.713.288T9 4t-.288.713T8 5t-.712-.288m4 0Q11 4.426 11 4t.288-.712T12 3t.713.288T13 4t-.288.713T12 5t-.712-.288m4 0Q15 4.426 15 4t.288-.712T16 3t.713.288T17 4t-.288.713T16 5t-.712-.288m4 0Q19 4.426 19 4t.288-.712T20 3t.713.288T21 4t-.288.713T20 5t-.712-.288m-16 4Q3 8.426 3 8t.288-.712T4 7t.713.288T5 8t-.288.713T4 9t-.712-.288m16 0Q19 8.426 19 8t.288-.712T20 7t.713.288T21 8t-.288.713T20 9t-.712-.288m-16 4Q3 12.426 3 12t.288-.712T4 11t.713.288T5 12t-.288.713T4 13t-.712-.288m16 0Q19 12.426 19 12t.288-.712T20 11t.713.288T21 12t-.288.713T20 13t-.712-.288m-16 4Q3 16.426 3 16t.288-.712T4 15t.713.288T5 16t-.288.713T4 17t-.712-.288m16 0Q19 16.426 19 16t.288-.712T20 15t.713.288T21 16t-.288.713T20 17t-.712-.288m-16 4Q3 20.426 3 20t.288-.712T4 19t.713.288T5 20t-.288.713T4 21t-.712-.288m4 0Q7 20.426 7 20t.288-.712T8 19t.713.288T9 20t-.288.713T8 21t-.712-.288m4 0Q11 20.426 11 20t.288-.712T12 19t.713.288T13 20t-.288.713T12 21t-.712-.288m4 0Q15 20.426 15 20t.288-.712T16 19t.713.288T17 20t-.288.713T16 21t-.712-.288m4 0Q19 20.426 19 20t.288-.712T20 19t.713.288T21 20t-.288.713T20 21t-.712-.288"/></svg>
+    </div>
+</div>
+</div>
+      
+Option 2: Export Selection Tool Data</div></button>
+      </div>
+      <div aria-labelledby="heading-11461" class="collapse" data-parent="#paragraph-wrapper" id="collapse-11461">
+        <div class="card-body">
+        <p><ol>
+<li data-list-item-id="ee64e1bfb3215150c52c786fe61e19699">Use the <strong>selection tool </strong>to draw a rectangle (default), lasso/polygon, circle, line, or point.</li>
+<li data-list-item-id="ee24e23821b3386dc3e802bff9a7eed9e">Choose a selection mode (partially or completely within (default) or completely contained by) in the selection tool (optional).</li>
+<li data-list-item-id="e1b95014edd91aed004461744f5d2e21b">Click, hold, and drag your mouse or keypad to draw your chosen shape.</li>
+<li data-list-item-id="e82165776f024977bae1811df5d769055">Switch to <strong>Table View</strong> tab to display the data records.</li>
+<li data-list-item-id="e34cda6a0795dbf86c71f16628e30be2e">If the Professional and/or Citizen Science layers are active, choose a Marine Setting tab.</li>
+<li data-list-item-id="e231de6e55fe8d7a1fa314c48aa596df3">Use the <em>Show/hide columns</em> button to customize specific data columns/record information (optional).</li>
+<li data-list-item-id="e4123323ec3c073fbca75deb2b3d26614">Use the <strong>"Show selection"</strong> button (<img class="iconify-icons-ckeditor" src="https://api.iconify.design/ic/round-checklist.svg?width=18&amp;height=18&amp;color=%23000000&amp;flip=&amp;rotate=" alt="round-checklist (ic)" width="18" height="18" loading="lazy">) to show the selected data records in the table (optional).&nbsp;</li>
+<li data-list-item-id="ed23f01133765dc5df28f5fe4f54c0bfa">From the <strong>Actions menu</strong>, choose "<strong>Selected", </strong>then <strong>"Export"</strong>.</li>
+<li data-list-item-id="ea7fca2f2572432a8153461f6a25450bc">Choose an export format (e.g., JSON, CSV, GeoJSON).</li>
+</ol>
+<p></p><figure role="group">
+<a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/Export_Selected_1.png"><img alt data-entity-type="file" data-entity-uuid="93d548f4-7808-4aaa-954c-ab3a0f961d44" height="314" src="/sites/default/files/inline-images/Export_Selected_1.png" width="686" loading="lazy"></a>
+<figcaption><a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/Export_Selected_1.png">Figure 2: Export data from selection tool</a></figcaption>
+</figure>
+
+</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+                <div><div class="accordion">
+    
+
+                            
+
+  <div class="accordion" id="accordion-11466">
+    <div class="card">
+      <div class="card-header" id="heading-11466">
+        <button aria-controls="collapseOne" aria-expanded="false" class="btn btn-link collapsed" data-target="#collapse-11466" data-toggle="collapse"><div class="accordion-icon-text-wrapper">
+
+
+            <div><div class="iconify-icons">
+    
+
+<div class="iconify-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24"><path fill="#000000" d="M11.625 15.513q-.175-.063-.325-.213l-3.6-3.6q-.3-.3-.288-.7t.288-.7q.3-.3.713-.312t.712.287L11 12.15V5q0-.425.288-.712T12 4t.713.288T13 5v7.15l1.875-1.875q.3-.3.713-.288t.712.313q.275.3.288.7t-.288.7l-3.6 3.6q-.15.15-.325.213t-.375.062t-.375-.062M6 20q-.825 0-1.412-.587T4 18v-2q0-.425.288-.712T5 15t.713.288T6 16v2h12v-2q0-.425.288-.712T19 15t.713.288T20 16v2q0 .825-.587 1.413T18 20z"/></svg>
+    </div>
+</div>
+</div>
+      
+Option 3: Download the Entire Database</div></button>
+      </div>
+      <div aria-labelledby="heading-11466" class="collapse" data-parent="#paragraph-wrapper" id="collapse-11466">
+        <div class="card-body">
+        <p><ol><li>The entire collection of the Marine Microplastics Database is available for download.</li><li>If data has been filtered, click the Reset filters button <img src="https://api.iconify.design/ic/baseline-refresh.svg?width=18&amp;height=18&amp;color=%23000000&amp;flip=horizontal&amp;rotate=" alt="baseline-refresh (ic)" width="18" height="18" loading="lazy"> at the bottom of the Filter panel to clear all filters and return to default settings. Otherwise, skip this step and start at step 3 below.</li><li>Select the&nbsp;<strong>Entire Microplastics Collection</strong> map layer.&nbsp;</li><li>Select the&nbsp;<strong>Table View</strong> tab to show the data records in the right panel, and make sure the Entire Microplastics Collection tab is selected.&nbsp;&nbsp;</li><li dir="ltr">The number of records in the entire database is displayed in the&nbsp;<strong>Actions menu</strong>.&nbsp;</li><li>Use the&nbsp;<em>Show/hide columns</em> button to customize specific data columns/record information, if needed.&nbsp;</li><li>From the&nbsp;<strong>Actions menu</strong>, choose <strong>"All data"</strong>, then "<strong>Export"</strong>.</li><li>Choose the desired format to export the data.&nbsp;</li><li>A popup warning, “Are you sure you want to export all data records? Exporting this large dataset will take time”, is displayed.&nbsp;</li><li>Click&nbsp;<em><strong>Export&nbsp;</strong></em>to export the entire data records</li></ol><figure role="group">
+<a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/export_all_data.png" rel="nofollow"><img alt data-entity-type="file" data-entity-uuid="829927bc-02b3-40a3-b411-69b1dd096056" height="325" src="/sites/default/files/inline-images/export_all_data.png" width="731" loading="lazy"></a>
+<figcaption><a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/export_all_data.png">Figure 3: Export all data</a></figcaption>
+</figure>
+</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+                <div>
+
+<div class="text-block-paragraph">
+  
+
+            <div class="text-long"><h2>Metadata and Citation Information</h2>
+<p>Before using downloaded data, please review the dataset metadata, which provides information on data sources, sampling methods, processing procedures, quality-control practices, and citation requirements.</p>
+<p>Metadata can be accessed by pressing "<a href="https://data.noaa.gov/onestop/collections/details/b1586022-998a-461e-b969-9d17dde6476c"><strong>Click here to view metadata</strong></a>" at the top of the map portal.</p>
+<h2>How do I use the Marine Microplastics interactive map and data portal?</h2>
+<p>When the interactive map viewer is first opened, no map layers and filters are applied, and no microplastic concentration data is displayed. Only the basemap is visible (Figure 4).&nbsp;</p>
+<p></p><figure role="group">
+<a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/figure_1_microplastics_map_no_filter.png"><img alt data-entity-type="file" data-entity-uuid="caa3bd1d-66c2-4e1b-82a9-dbbd38fa004b" height="387" src="/sites/default/files/inline-images/figure_1_microplastics_map_no_filter.png" width="731" loading="lazy"></a>
+<figcaption><a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/figure_1_microplastics_map_no_filter.png">Figure 4: Microplastics map with no active layers and filters</a></figcaption>
+</figure>
+
+<p>Choose a data layer to display data on the map. The map shows an icon/symbol that corresponds with each record in the database. You can use additional filters to narrow the search and make it easier to navigate different data points.</p>
+<h2>Interactive Map Features</h2>
+</div>
+      
+</div>
+</div>
+                <div><div class="accordion">
+    
+
+                            
+
+  <div class="accordion" id="accordion-11336">
+    <div class="card">
+      <div class="card-header" id="heading-11336">
+        <button aria-controls="collapseOne" aria-expanded="false" class="btn btn-link collapsed" data-target="#collapse-11336" data-toggle="collapse"><div class="accordion-icon-text-wrapper">
+
+
+            <div><div class="iconify-icons">
+    
+
+<div class="iconify-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24"><path fill="#000000" d="M4.025 14.85q-.4-.3-.387-.787t.412-.788q.275-.2.6-.2t.6.2L12 18.5l6.75-5.225q.275-.2.6-.2t.6.2q.4.3.413.787t-.388.788l-6.75 5.25q-.55.425-1.225.425t-1.225-.425zm6.75.2l-5.75-4.475Q4.25 9.975 4.25 9t.775-1.575l5.75-4.475q.55-.425 1.225-.425t1.225.425l5.75 4.475q.775.6.775 1.575t-.775 1.575l-5.75 4.475q-.55.425-1.225.425t-1.225-.425M12 13.45L17.75 9L12 4.55L6.25 9zM12 9"/></svg>
+    </div>
+</div>
+</div>
+      
+Data Layers</div></button>
+      </div>
+      <div aria-labelledby="heading-11336" class="collapse" data-parent="#paragraph-wrapper" id="collapse-11336">
+        <div class="card-body">
+        <p><p>Map layers display different data types or categories, and make it easier to search for a specific record.</p>
+<h3>Entire Microplastics Collection Layer</h3>
+<p>The Entire Microplastics Collection layer contains all microplastic concentration records currently available in the Marine Microplastics Database, regardless of data source.</p>
+<p></p><figure role="group">
+<a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/microplastics_map_data_layers.png"><img alt data-entity-type="file" data-entity-uuid="8307e431-f1dc-4dff-baf3-3f0e0d4ddea2" height="306" src="/sites/default/files/inline-images/microplastics_map_data_layers.png" width="731" loading="lazy"></a>
+<figcaption><a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/microplastics_map_data_layers.png">Figure 5: Data layers</a></figcaption>
+</figure>
+<br>
+<h3>Professional Science (PS) Microplastics Layer</h3>
+<p>Professional Science (PS) microplastics concentration records are collected by professional scientists through academic, government, monitoring, or research programs. The four professional science layers are:&nbsp;</p>
+<ul>
+<li data-list-item-id="ee1e5cadb368bc5e4ca0d47f6edc2b1ed">Beach (PS)</li>
+<li data-list-item-id="ede4e2f8fabc691486e096632f429c835">Ocean Sediment (PS)</li>
+<li data-list-item-id="e0b4a864d5724974fafa28b40eabf17f0">Ocean Subsurface (PS)</li>
+<li data-list-item-id="e9236d15a267ba985016efab34eb7072a">Ocean Surface (PS)</li>
+</ul>
+<p>The Professional Science (PS) Microplastics checkbox must be checked for these layers to be active for display.</p>
+<h3>Citizen Science (CS) Microplastics Layer</h3>
+<p>Citizen Science (CS) microplastics concentration records are collected by trained volunteers, community monitoring groups, educational programs, and ship crews participating in citizen science initiatives. The two citizen science layers are:&nbsp;</p>
+<ul>
+<li data-list-item-id="eb5bb1d274b097a5cc4fda087f6d3ed85">Nurdle Patrol (CS)</li>
+<li data-list-item-id="e85c4437b6b2aedbb0b918aaa48dd64d8">Ocean Surface (CS)&nbsp;</li>
+</ul>
+<p>The Citizen Science (CS) Microplastics checkbox must be checked for these layers to be active for display.</p>
+<p>Professional Science and Citizen Science data go through the same quality-control procedures before being incorporated into the archive database. Professional Science datasets often contain more comprehensive metadata and may be more spatially and temporally consistent spatial and temporal coverage, while Citizen Science datasets contribute valuable observations from regions and periods that may otherwise be under-sampled.</p>
+</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+                <div><div class="accordion">
+    
+
+                            
+
+  <div class="accordion" id="accordion-11341">
+    <div class="card">
+      <div class="card-header" id="heading-11341">
+        <button aria-controls="collapseOne" aria-expanded="false" class="btn btn-link collapsed" data-target="#collapse-11341" data-toggle="collapse"><div class="accordion-icon-text-wrapper">
+
+
+            <div><div class="iconify-icons">
+    
+
+<div class="iconify-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24"><path fill="#000000" d="M5 17h14q.425 0 .713.288T20 18t-.288.713T19 19H5q-.425 0-.712-.288T4 18t.288-.712T5 17m0-4h14q.425 0 .713.288T20 14t-.288.713T19 15H5q-.425 0-.712-.288T4 14t.288-.712T5 13m-.525-4.65l4.4-2.675q.5-.325 1.1-.3t1.1.375L15 8.55l3.425-2.425q.5-.35 1.038-.088t.537.888q0 .25-.112.475t-.313.35l-3.425 2.425q-.525.375-1.15.375t-1.15-.375L9.925 7.4l-4.4 2.675q-.5.3-1.012.013T4 9.225q0-.275.125-.513t.35-.362"/></svg>
+    </div>
+</div>
+</div>
+      
+Legend and Symbols</div></button>
+      </div>
+      <div aria-labelledby="heading-11341" class="collapse" data-parent="#paragraph-wrapper" id="collapse-11341">
+        <div class="card-body">
+        <p><p>Each point on the map represents a location where at least one microplastic concentration measurement was recorded. A record contains information on the number of microplastic particles observed within a sampled environmental medium (e.g., ocean surface water, subsurface water, beach sediment, or seafloor sediment). Reported units vary depending on the sampling environment and methodology used.</p>
+<p>A single location may contain multiple records collected at different times or sampling conditions.</p>
+<p>Each microplastic concentration classification has a corresponding symbol with a different color, shape, and size.&nbsp;</p>
+<h3>How do I understand the symbols on the map?</h3>
+<p>Use the Legend panel, located on the right-hand side of the map, for explanations of each color, symbol, and concentration category. Each layer has it's own legend.&nbsp;</p>
+<div class="bs_grid ck-widget" contenteditable="false">
+<div class="row ck-widget" data-row-none="equal_equal_equal" data-row-sm="equal_equal_equal" data-row-md="equal_equal_equal" data-row-lg="equal_equal_equal" data-row-xl="equal_equal_equal" data-row-xxl="equal_equal_equal" contenteditable="false">
+<div class="col col-sm col-md col-lg col-xl col-xxl"><figure role="group">
+<a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/Figure_Entire_Collection_Legend.png"><img alt data-entity-type="file" data-entity-uuid="79e60031-d057-4fcd-8087-6e52d5c86676" height="2083" src="/sites/default/files/inline-images/Figure_Entire_Collection_Legend.png" width="911" loading="lazy"></a>
+<figcaption><a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/Figure_Entire_Collection_Legend.png">Figure 6: Entire Microplastics Collection Legend</a></figcaption>
+</figure>
+</div>
+<div class="col col-sm col-md col-lg col-xl col-xxl"><figure role="group">
+<a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/Figure_Professional_Science_Legend.png"><img alt data-entity-type="file" data-entity-uuid="2eee5bb1-179f-4f81-a68b-e8fc519ad845" height="2313" src="/sites/default/files/inline-images/Figure_Professional_Science_Legend.png" width="911" loading="lazy"></a>
+<figcaption><a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/Figure_Professional_Science_Legend.png">Figure 7: Professional Science Microplastics Legend</a></figcaption>
+</figure>
+</div>
+<div class="col col-sm col-md col-lg col-xl col-xxl"><figure role="group">
+<a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/citizen_science_microplastics_layer.jpg"><img alt data-entity-type="file" data-entity-uuid="e98399e1-d7b7-4537-bdb0-fee885f4d4e7" height="658" src="/sites/default/files/inline-images/citizen_science_microplastics_layer.jpg" width="497" loading="lazy"></a>
+<figcaption><a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/citizen_science_microplastics_layer.jpg">Figure 8: Citizen Science Microplastics Legend</a></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>The legend explains the meaning of each icon on the map. The icon shape (circle, triangle, star, square, asterisk) shows it's marine setting, the size and color gradient indicate its concentration threshold (larger and darker=higher concentration, smaller and lighter=lower concentration).&nbsp;</p>
+<h4>What are marine settings?</h4>
+<p>In the database, microplastic concentration records are grouped into five marine environments or “settings”:</p>
+<ol>
+<li data-list-item-id="ec01659c73cb940c3bbb0bf7448f7e08e">Beach</li>
+<li data-list-item-id="e8c84e0b53509a0335695bbf5db3fab20">Nurdle Patrol</li>
+<li data-list-item-id="e8e926704a0f1a0fb62f472af213fb794">Ocean Sediment</li>
+<li data-list-item-id="e4ca5fd6bf8d07a1fc2592165a06f0788">Ocean Surface</li>
+<li data-list-item-id="ee11a7f72d34a7ecb444d5d6c4530f168">Ocean Subsurface</li>
+</ol>
+<p>These marine settings represent different sampling environments and collection methods. Each setting has different concentration units and classification ranges because microplastic concentrations are measured differently in different environments.</p>
+<p>For example, ocean water concentrations report the number of particles per cubic meter of water, while ocean sediment concentrations measure the number of particles per kilogram of dry sediment. Nurdle Patrol observations are based on standardized beach surveys and report the number of nurdles collected during a 10-minute survey.</p>
+<h4>What are concentration thresholds?</h4>
+<p>The marine microplastics database groups measurements into concentration classes ranging from Very Low to Very High. Each marine setting has specific thresholds that determine where a sample ranks on the scale. These thresholds are based on the current data, and may change as new data are added.</p>
+<h4>Professional Science (PS) Classifications</h4>
+<div class="bs_grid ck-widget" contenteditable="false">
+<div class="row ck-widget" data-row-none="equal_equal" data-row-sm="4_8" data-row-md="equal_equal" data-row-lg="equal_equal" data-row-xl="equal_equal" data-row-xxl="equal_equal" contenteditable="false">
+<div class="col col-sm-4 col-md col-lg col-xl col-xxl">
+<h5>Beach (PS)</h5>
+<ul>
+<li data-list-item-id="e3ae9a181b175f416c38d24b3fac6ad2e">Beach, Very High, &gt;40000 pieces/m<sup>3</sup></li>
+<li data-list-item-id="e16c2d04f753e94e58c0802effae86db4">Beach, High, 30000-40000 pieces/m<sup>3</sup></li>
+<li data-list-item-id="e01b2ac2b4a1449c60bc9134577c3b2b7">Beach, Medium, 500-30000 pieces/m<sup>3</sup></li>
+<li data-list-item-id="e69a484e4a0e0081580c46b7ae4866d62">Beach, Low, 100-500 pieces/m<sup>3</sup></li>
+<li data-list-item-id="e4b3a8a1e6216557a8a5e6c7da47a2100">Beach, Very Low, 0-100 pieces/m<sup>3</sup></li>
+</ul>
+</div>
+<div class="col col-sm-8 col-md col-lg col-xl col-xxl">
+<h5>Ocean Sediment (PS)</h5>
+<ul>
+<li data-list-item-id="e7ef503ea7a3422d7891a716ecfce0d92">Ocean Sediment, Very High, &gt;200 pieces kg<sup>-1</sup> d.w.</li>
+<li data-list-item-id="e3b18dfa105b316bc085a76131f56dc06">Ocean Sediment, High, 150-200 pieces kg<sup>-1</sup> d.w.</li>
+<li data-list-item-id="e65f37300f96fa293250b431b002fb436">Ocean Sediment, Medium, 20-150 pieces kg<sup>-1</sup> d.w.</li>
+<li data-list-item-id="e339edce7ef55d83d7d28665781bd3787">Ocean Sediment, Low, 2-20 pieces kg<sup>-1</sup> d.w.</li>
+<li data-list-item-id="e97535f9c289119494f1d11cf1215a506">Ocean Sediment, Very Low, 0-2 pieces kg<sup>-1</sup> d.w.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="bs_grid ck-widget" contenteditable="false">
+<div class="row ck-widget" data-row-none="equal_equal" data-row-sm="equal_equal" data-row-md="equal_equal" data-row-lg="equal_equal" data-row-xl="equal_equal" data-row-xxl="equal_equal" contenteditable="false">
+<div class="col col-sm col-md col-lg col-xl col-xxl">
+<h5>Ocean Subsurface (PS)</h5>
+<ul>
+<li data-list-item-id="e4dc395466b60d36bb2f2a8851af09b39">Ocean Subsurface, Very High, &gt;=10 pieces/m<sup>3</sup></li>
+<li data-list-item-id="e1431b865a7a3a4388daf523c6209609b">Ocean Subsurface, High, 1-10 pieces/m<sup>3</sup></li>
+<li data-list-item-id="e950d23f06f5f20cd4c299f7620f8dbe6">Ocean Subsurface, Medium, 0.005-1 pieces/m<sup>3</sup></li>
+<li data-list-item-id="e4680f66f3e28888bebc1f428aa3b980f">Ocean Subsurface, Low, 0.0005-0.005 pieces/m<sup>3</sup></li>
+<li data-list-item-id="e5ad6c09ccff1fc56ed60d9d9f91f37f8">Ocean Subsurface, Very Low, 0-0.0005 pieces/m<sup>3</sup></li>
+</ul>
+</div>
+<div class="col col-sm col-md col-lg col-xl col-xxl">
+<h5>Ocean Surface (PS)</h5>
+<ul>
+<li data-list-item-id="e49c9900a629616ef08671fcd2691d632">Ocean Surface, Very High, &gt;=10 pieces/m<sup>3</sup></li>
+<li data-list-item-id="eb2f9d2f34212e3c461acc0eceb8dc493">Ocean Surface, High, 1-10 pieces/m<sup>3</sup></li>
+<li data-list-item-id="e9b5f0134c779a9d1ac62e7b3e8c97dcb">Ocean Surface, Medium, 0.005-1 pieces/m<sup>3</sup></li>
+<li data-list-item-id="e27d3b37c99ce058a4e2a136964ffc44a">Ocean Surface, Low, 0.0005-0.005 pieces/m<sup>3</sup></li>
+<li data-list-item-id="e99b1a49778590d7008120a08e2462806">Ocean Surface, Very Low, 0-0.0005 pieces/m<sup>3</sup></li>
+</ul>
+</div>
+</div>
+</div>
+<h4>Citizen Science (CS)</h4>
+<div class="bs_grid ck-widget" contenteditable="false">
+<div class="row ck-widget" data-row-none="equal_equal" data-row-sm="equal_equal" data-row-md="equal_equal" data-row-lg="equal_equal" data-row-xl="equal_equal" data-row-xxl="equal_equal" contenteditable="false">
+<div class="col col-sm col-md col-lg col-xl col-xxl">
+<h5>Nurdle Patrol (CS)</h5>
+<ul>
+<li data-list-item-id="ed13fa7bc8e9b4f78547e4c1fd1b8bdee">Nurdle Patrol, Very High, &gt;200 pieces/10 mins</li>
+<li data-list-item-id="e7a3c78e3e14df12041ab7a54da6df539">Nurdle Patrol, High, 40-200 pieces/10 mins</li>
+<li data-list-item-id="e047735d4c2934f413cce784a55e72f79">Nurdle Patrol, Medium, 2-40 pieces/10 mins</li>
+<li data-list-item-id="ef92daf6ec5072cda1d32560e9d083f55">Nurdle Patrol, Low, 1-2 pieces/10 mins</li>
+<li data-list-item-id="ef8d26a7fa45ff2f3d5983e9062cd561d">Nurdle Patrol, Very Low, 0 pieces/10 mins</li>
+</ul>
+</div>
+<div class="col col-sm col-md col-lg col-xl col-xxl">
+<h5>Ocean Surface (CS)</h5>
+<ul>
+<li data-list-item-id="eb682bc0b092db65a1c28c658c85b6e29">Ocean Surface, Very High, &gt;=10 pieces/m<sup>3</sup></li>
+<li data-list-item-id="ed68d24e6916255a1080a008b465cb6f3">Ocean Surface, High, 1-10 pieces/m<sup>3</sup></li>
+<li data-list-item-id="ea56826097efe440292607dc58ddc5b9f">Ocean Surface, Medium, 0.005-1 pieces/m<sup>3</sup></li>
+<li data-list-item-id="e38479a93aadba6cbeeb2eaf927eaeed7">Ocean Surface, Low, 0.0005-0.005 pieces/m<sup>3</sup></li>
+<li data-list-item-id="efa0f5b2ecce2d0740f6f6270b1532481">Ocean Surface, Very Low, 0-0.0005 pieces/m<sup>3</sup></li>
+</ul>
+</div>
+</div>
+</div>
+</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+                <div><div class="accordion">
+    
+
+                            
+
+  <div class="accordion" id="accordion-11346">
+    <div class="card">
+      <div class="card-header" id="heading-11346">
+        <button aria-controls="collapseOne" aria-expanded="false" class="btn btn-link collapsed" data-target="#collapse-11346" data-toggle="collapse"><div class="accordion-icon-text-wrapper">
+
+
+            <div><div class="iconify-icons">
+    
+
+<div class="iconify-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24"><path fill="#000000" d="M4 20q-.825 0-1.412-.587T2 18V6q0-.825.588-1.412T4 4h5.175q.4 0 .763.15t.637.425L12 6h8q.825 0 1.413.588T22 8v10q0 .825-.587 1.413T20 20zm0-2h16V8h-8.825l-2-2H4zm0 0V6zm3-2h6q.425 0 .713-.288T14 15t-.288-.712T13 14H7q-.425 0-.712.288T6 15t.288.713T7 16m0-4h10q.425 0 .713-.288T18 11t-.288-.712T17 10H7q-.425 0-.712.288T6 11t.288.713T7 12"/></svg>
+    </div>
+</div>
+</div>
+      
+Feature Info Panel/Record Details</div></button>
+      </div>
+      <div aria-labelledby="heading-11346" class="collapse" data-parent="#paragraph-wrapper" id="collapse-11346">
+        <div class="card-body">
+        <p><p>The Feature Info panel, located below the Legend panel on the right-hand side of the map, provides detailed metadata and attribute information of one selected record displayed on the map. If no specific record is manually selected initially, information of the first record (i.e. “1 of N” in the selected feature indicator) is displayed where N is the total number of records displayed on the map.</p>
+<p>To display feature information of a different record, click the left or right arrow button adjacent to this selected feature indicator or click a data point on the map directly. Each selected feature is highlighted in cyan on the map.</p>
+<p>The Actions Menu in this panel provides zoom to, pan to, show on map, view in table, add marker and export capabilities for the currently selected feature. A subset of these functions is also available for the rest of the displayed data points.</p>
+<p></p><figure role="group">
+<a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/figure_6_feature_lLayer_1.png"><img alt="Feature info panel with highlighting the actions panel, selected feature indicator, record information, and number of selected records on the map." data-entity-type="file" data-entity-uuid="fc5176f5-70ac-42cf-801b-556777af04b3" height="552" src="/sites/default/files/inline-images/figure_6_feature_lLayer_1.png" width="731" loading="lazy"></a>
+<figcaption><a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/figure_6_feature_lLayer_1.png">Figure 9: Feature Info Panel</a></figcaption>
+</figure>
+
+<p>You can also click a location on the interactive map to view detailed information of the records at that location in a pop-up window.</p>
+<p>The specific information displayed may vary depending on the marine setting, sampling method, and data source. For example, some fields are applicable only to ocean-water samples, while others apply only to sediment, beach, or Nurdle Patrol observations.</p>
+<table class="table">
+<caption>Table 1: Data Dictionary for Record Information</caption>
+<thead>
+<tr>
+<th>
+<p class="text-align-center" dir="ltr">Parameter</p>
+</th>
+<th>
+<p class="text-align-center" dir="ltr">Definition</p>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p dir="ltr">ObjectId</p>
+</td>
+<td>
+<p dir="ltr">Internal database identifier for the record.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Unique ID</p>
+</td>
+<td>
+<p dir="ltr">Unique identifier assigned to the record.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Marine Setting</p>
+</td>
+<td>
+<p dir="ltr">Environmental setting in which the sample was collected (e.g., Ocean water, Ocean sediment, Beach, Nurdle Patrol).</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Sample Date</p>
+</td>
+<td>
+<p dir="ltr">Date on which the sample was collected. Date format: Month-Day-Year&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Latitude (degree)</p>
+</td>
+<td>
+<p dir="ltr">Latitude of the sampling location in decimal degrees.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Longitude (degree)</p>
+</td>
+<td>
+<p dir="ltr">Longitude of the sampling location in decimal degrees.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Sampling Method</p>
+</td>
+<td>
+<p dir="ltr">Method used to collect the sample.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Mesh Size (mm)</p>
+</td>
+<td>
+<p dir="ltr">Mesh size of the sampling equipment or filter, in millimeters.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Microplastics Measurement</p>
+</td>
+<td>
+<p dir="ltr">Measured microplastic concentration. Unit described in "Unit".</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Unit</p>
+</td>
+<td>
+<p dir="ltr">Unit associated with the microplastic measurement.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Concentration Class</p>
+</td>
+<td>
+<p dir="ltr">Five distinct concentration classes (Very Low, Low, Medium, High, Very High) of microplastic measurement of a particular medium/environment. Classification is based on data in this database only. Classification and class range is different for each data type (i.e., ocean water, ocean sediment, beach, Nurdle Patrol).&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Concentration Class Range</p>
+</td>
+<td>
+<p dir="ltr">Numerical concentration range associated with the classification category.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Ocean</p>
+</td>
+<td>
+<p dir="ltr">Ocean basin in which the sample was collected.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Region</p>
+</td>
+<td>
+<p dir="ltr">Marine region (major sea) associated with the sampling location.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Subregion</p>
+</td>
+<td>
+<p dir="ltr">Marine subregion associated with the sampling location.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Country</p>
+</td>
+<td>
+<p dir="ltr">Country associated with the sampling location, where applicable.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">State</p>
+</td>
+<td>
+<p dir="ltr">State, province, or administrative region associated with the sampling location, where applicable.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Keywords</p>
+</td>
+<td>
+<p dir="ltr">Keywords associated with the dataset.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Short Reference</p>
+</td>
+<td>
+<p dir="ltr">Abbreviated citation associated with the data source.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Long Reference</p>
+</td>
+<td>
+<p dir="ltr">Full citation associated with the data source.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Organization</p>
+</td>
+<td>
+<p dir="ltr">Organization responsible for collecting or providing the data.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">DOI</p>
+</td>
+<td>
+<p dir="ltr">Digital Object Identifier associated with the source dataset or publication.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">NCEI Accession Number</p>
+</td>
+<td>
+<p dir="ltr">NOAA NCEI archive accession number for the dataset.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">NCEI Accession Link</p>
+</td>
+<td>
+<p dir="ltr">Link to the archived dataset in NCEI archives.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Ocean Bottom Depth (m)</p>
+</td>
+<td>
+<p dir="ltr">Bottom depth of ocean at the sampling location, in meters.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Water Sample Depth (m)</p>
+</td>
+<td>
+<p dir="ltr">Depth within water where the sample was collected, in meters.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Sediment Sample Depth (m)</p>
+</td>
+<td>
+<p dir="ltr">Depth within the sediment where the sample was collected, in meters.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Beach Location</p>
+</td>
+<td>
+<p dir="ltr">Name or description of the beach sampling location.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Transect Number</p>
+</td>
+<td>
+<p dir="ltr">Transect identifier used during beach sampling.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Sampling Point on Beach</p>
+</td>
+<td>
+<p dir="ltr">Sampling point identifier within a beach transect.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Volunteers Number</p>
+</td>
+<td>
+<p dir="ltr">Number of volunteers participating in a Nurdle Patrol survey.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Collecting Time (min)</p>
+</td>
+<td>
+<p dir="ltr">Duration of a Nurdle Patrol survey, in minutes.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+                <div><div class="accordion">
+    
+
+                            
+
+  <div class="accordion" id="accordion-11381">
+    <div class="card">
+      <div class="card-header" id="heading-11381">
+        <button aria-controls="collapseOne" aria-expanded="false" class="btn btn-link collapsed" data-target="#collapse-11381" data-toggle="collapse"><div class="accordion-icon-text-wrapper">
+
+
+            <div><div class="iconify-icons">
+    
+
+<div class="iconify-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24"><path fill="#000000" d="m7 18.4l-2.4 2.4q-.275.275-.7.275t-.7-.275t-.275-.7t.275-.7L5.6 17H4q-.425 0-.713-.287T3 16t.288-.712T4 15h4q.425 0 .713.288T9 16v4q0 .425-.288.713T8 21t-.712-.288T7 20zm10 0V20q0 .425-.288.713T16 21t-.712-.288T15 20v-4q0-.425.288-.712T16 15h4q.425 0 .713.288T21 16t-.288.713T20 17h-1.6l2.4 2.4q.275.275.275.7t-.275.7t-.7.275t-.7-.275zM5.6 7L3.2 4.6q-.275-.275-.275-.7t.275-.7t.7-.275t.7.275L7 5.6V4q0-.425.288-.713T8 3t.713.288T9 4v4q0 .425-.288.713T8 9H4q-.425 0-.712-.288T3 8t.288-.712T4 7zm12.8 0H20q.425 0 .713.288T21 8t-.288.713T20 9h-4q-.425 0-.712-.288T15 8V4q0-.425.288-.712T16 3t.713.288T17 4v1.6l2.4-2.4q.275-.275.7-.275t.7.275t.275.7t-.275.7z"/></svg>
+    </div>
+</div>
+</div>
+      
+Interactive Map Controls</div></button>
+      </div>
+      <div aria-labelledby="heading-11381" class="collapse" data-parent="#paragraph-wrapper" id="collapse-11381">
+        <div class="card-body">
+        <p><p>The interactive map includes several tools and information displays that support navigation, data exploration, and record selection.</p>
+<p></p><figure role="group">
+<a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/map_tools_0.png"><img alt data-entity-type="file" data-entity-uuid="fe332a90-ab50-49cb-8a1d-c3f92aed35f7" height="325" src="/sites/default/files/inline-images/map_tools_0.png" width="686" loading="lazy"></a>
+<figcaption><a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/map_tools_0.png">Figure 10: Interactive Map Tools</a></figcaption>
+</figure>
+<br>
+<h3>Selection Tool</h3>
+<p>Use the selection tool to identify and highlight records in an area of interest. Choose a specific point, or draw a rectangle, circle, line, or polygon to select all the records between or within the area you are interested in. All the records in your selection can be viewed, summarized, or exported for further analysis.</p>
+<h3>Basemap</h3>
+<p>The basemap provides geographic context for the displayed microplastic records. Different basemap styles may be available depending on the selected map settings.</p>
+<h3>Zoom Controls</h3>
+<p>Use the Zoom In (+) and Zoom Out (-) buttons to adjust the map scale and examine records at different spatial resolutions.</p>
+<h3>Pan and Navigate</h3>
+<p>Click and drag the map to move to a different geographic region. The map can be centered on any area of interest without affecting the displayed records.</p>
+<h3>Selected Features Counter</h3>
+<p>The Selected Features counter displays the number of records currently chosen using the map selection tool or a clicked map location.<br>&nbsp;</p>
+</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+                <div><div class="accordion">
+    
+
+                            
+
+  <div class="accordion" id="accordion-11391">
+    <div class="card">
+      <div class="card-header" id="heading-11391">
+        <button aria-controls="collapseOne" aria-expanded="false" class="btn btn-link collapsed" data-target="#collapse-11391" data-toggle="collapse"><div class="accordion-icon-text-wrapper">
+
+
+            <div><div class="iconify-icons">
+    
+
+<div class="iconify-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24"><path fill="#000000" d="M7 18q-2.5 0-4.25-1.75T1 12t1.75-4.25T7 6h10q2.5 0 4.25 1.75T23 12t-1.75 4.25T17 18zm12.125-3.875Q20 13.25 20 12t-.875-2.125T17 9t-2.125.875T14 12t.875 2.125T17 15t2.125-.875"/></svg>
+    </div>
+</div>
+</div>
+      
+Filters</div></button>
+      </div>
+      <div aria-labelledby="heading-11391" class="collapse" data-parent="#paragraph-wrapper" id="collapse-11391">
+        <div class="card-body">
+        <p><div class="bs_grid ck-widget" contenteditable="false">
+<div class="row ck-widget" data-row-none="equal_equal" data-row-sm="equal_equal" data-row-md="equal_equal" data-row-lg="8_4" data-row-xl="equal_equal" data-row-xxl="equal_equal" contenteditable="false">
+<div class="col col-sm col-md col-lg-8 col-xl col-xxl">
+<p>Filters are located on the left side of the interface, immediately after the the data layers panel. Multiple filters may be applied simultaneously to narrow the displayed records by geographic location, sampling characteristics, concentration measurements, and other metadata attributes.</p>
+<p>The interactive map and data table automatically update when filters are applied. The display may take a few moments to update when you filter the full database.</p>
+<p>To return to the full dataset, use the reset filters button (<img class="iconify-icons-ckeditor" src="https://api.iconify.design/ic/baseline-refresh.svg?width=18&amp;height=18&amp;color=%23000000&amp;flip=horizontal&amp;rotate=" alt="baseline-refresh (ic)" width="18" height="18" loading="lazy">) in the bottom write corner of the panel to clear the selected filters and restore the default settings.</p>
+</div>
+<div class="col col-sm col-md col-lg-4 col-xl col-xxl"><figure role="group">
+<a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/Figure_8_Filters_0.png"><img alt data-entity-type="file" data-entity-uuid="2952ff00-e1a6-4bf6-9c60-f207f0c72cce" height="1436" src="/sites/default/files/inline-images/Figure_8_Filters_0.png" width="1594" loading="lazy"></a>
+<figcaption><a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/Figure_8_Filters_0.png">Figure 11: Filter Panel</a></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<table class="table">
+<caption>Table 2: Filters in the Marine Microplastics Map Portal<br>&nbsp;</caption>
+<thead>
+<tr>
+<th>
+<p dir="ltr"><strong>Field</strong></p>
+</th>
+<th>
+<p dir="ltr"><strong>Description</strong></p>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p dir="ltr">Dates</p>
+</td>
+<td>
+<p dir="ltr">Select a start and end date to display records collected within a specified time period. Format is written in date format of Month-Day-Year.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Latitude Limits</p>
+</td>
+<td>
+<p dir="ltr">Enter minimum and maximum latitude values to limit records to a specified geographic range. Example: -47.125 and 30.5</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Longitude Limits</p>
+</td>
+<td>
+<p dir="ltr">Enter minimum and maximum longitude values to limit records to a specified geographic range. Example -45.125 and 110.7</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Marine Setting</p>
+</td>
+<td>
+<p dir="ltr">Select a marine setting (e.g., Beach, Nurdle Patrol, Ocean sediment or Ocean water).</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Ocean</p>
+</td>
+<td>
+<p dir="ltr">Click the down arrow to choose a specific ocean from the list provided to limit results to records collected in that ocean. Note that selecting a specific ocean does not automatically subset regions in that ocean.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Region</p>
+</td>
+<td>
+<p dir="ltr">Click the down arrow to choose a specific region (major sea) within an ocean from the list provided to limit results to records collected in that major sea. Note that selecting a specific region does not automatically subset oceans in that region.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Concentration Class</p>
+</td>
+<td>
+<p dir="ltr">Click the down arrow to choose a specific microplastic concentration class range from the list provided to limit results to records within that class range. The microplastic concentration classes are defined based on the entire microplastic concentration data in the Marine Microplastics Database</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Sampling Method</p>
+</td>
+<td>
+<p dir="ltr">Click the down arrow to choose a specific sampling method from the list provided to limit results to records that were collected using that sampling method.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Organization</p>
+</td>
+<td>
+<p dir="ltr">Click the down arrow to choose a specific organization from the list provided to limit results to records that were collected and provided by that organization.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p dir="ltr">Study Type</p>
+</td>
+<td>
+<p dir="ltr">Limit records to a specific study category represented in the database (Citizen or Professional Science).</p>
+</td>
+</tr>
+</tbody>
+</table>
+</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+                <div><div class="accordion">
+    
+
+                            
+
+  <div class="accordion" id="accordion-11396">
+    <div class="card">
+      <div class="card-header" id="heading-11396">
+        <button aria-controls="collapseOne" aria-expanded="false" class="btn btn-link collapsed" data-target="#collapse-11396" data-toggle="collapse"><div class="accordion-icon-text-wrapper">
+
+
+            <div><div class="iconify-icons">
+    
+
+<div class="iconify-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24"><path fill="#000000" d="M3.288 4.713Q3 4.425 3 4t.288-.712T4 3t.713.288T5 4t-.288.713T4 5t-.712-.288m4 0Q7 4.426 7 4t.288-.712T8 3t.713.288T9 4t-.288.713T8 5t-.712-.288m4 0Q11 4.426 11 4t.288-.712T12 3t.713.288T13 4t-.288.713T12 5t-.712-.288m4 0Q15 4.426 15 4t.288-.712T16 3t.713.288T17 4t-.288.713T16 5t-.712-.288m4 0Q19 4.426 19 4t.288-.712T20 3t.713.288T21 4t-.288.713T20 5t-.712-.288m-16 4Q3 8.426 3 8t.288-.712T4 7t.713.288T5 8t-.288.713T4 9t-.712-.288m16 0Q19 8.426 19 8t.288-.712T20 7t.713.288T21 8t-.288.713T20 9t-.712-.288m-16 4Q3 12.426 3 12t.288-.712T4 11t.713.288T5 12t-.288.713T4 13t-.712-.288m16 0Q19 12.426 19 12t.288-.712T20 11t.713.288T21 12t-.288.713T20 13t-.712-.288m-16 4Q3 16.426 3 16t.288-.712T4 15t.713.288T5 16t-.288.713T4 17t-.712-.288m16 0Q19 16.426 19 16t.288-.712T20 15t.713.288T21 16t-.288.713T20 17t-.712-.288m-16 4Q3 20.426 3 20t.288-.712T4 19t.713.288T5 20t-.288.713T4 21t-.712-.288m4 0Q7 20.426 7 20t.288-.712T8 19t.713.288T9 20t-.288.713T8 21t-.712-.288m4 0Q11 20.426 11 20t.288-.712T12 19t.713.288T13 20t-.288.713T12 21t-.712-.288m4 0Q15 20.426 15 20t.288-.712T16 19t.713.288T17 20t-.288.713T16 21t-.712-.288m4 0Q19 20.426 19 20t.288-.712T20 19t.713.288T21 20t-.288.713T20 21t-.712-.288"/></svg>
+    </div>
+</div>
+</div>
+      
+Selecting Records on the Map</div></button>
+      </div>
+      <div aria-labelledby="heading-11396" class="collapse" data-parent="#paragraph-wrapper" id="collapse-11396">
+        <div class="card-body">
+        <p><p dir="ltr">There are two ways to select a record:</p>
+<h3>1. Select on map</h3>
+<p dir="ltr">To select a record, click a location on the map. The selected location will be highlighted in cyan, and a popup window will display detailed record information. This method allows only one selected record at a time. If there are multiple matches for a single location, use the left and right arrow buttons on the popup to view each record.</p>
+<p></p><figure role="group">
+<a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/Figure_click_select_popup_0.png"><img alt data-entity-type="file" data-entity-uuid="4e380440-31d4-448b-a1d8-656d43f99a5b" height="421" src="/sites/default/files/inline-images/Figure_click_select_popup_0.png" width="686" loading="lazy"></a>
+<figcaption><a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/Figure_click_select_popup_0.png">Figure 12: Select on map</a></figcaption>
+</figure>
+<br>
+<h3>2. Select using the Selection Tool</h3>
+<p dir="ltr">The Selection Tool is located in the map toolbar at the upper-left corner of the map. There are :</p>
+<ul>
+<li dir="ltr" data-list-item-id="e6668fca13d202341430e541e5edc86ad"><strong>Rectangle: </strong>Select records within a rectangular area.</li>
+<li dir="ltr" data-list-item-id="e639f35b738d5f6932213ed0db337d036"><strong>Lasso: </strong>Select records within a custom-drawn polygon.</li>
+<li dir="ltr" data-list-item-id="e5a9da300eee3d156f69f0e9542628c6b"><strong>Circle:</strong> Select records within a circular area.</li>
+<li dir="ltr" data-list-item-id="efce8442b6beab228360e34506a33b420"><strong>Line: </strong>Select records intersecting a user-defined line.</li>
+<li dir="ltr" data-list-item-id="e0f55505f37c8169ddfbee7018703edb5"><strong>Point:</strong> Select records near a specified location.</li>
+</ul>
+<p dir="ltr">Two selection modes are provided as spatial filter options to determine the geographical coverage of the resulting records within the area of interest:</p>
+<ul>
+<li dir="ltr" data-list-item-id="e1527e369349cec41c3e63f0dcf8d922c"><strong>Partially or completely within:</strong> Selects records that fall either partially or entirely within the selected area.</li>
+<li dir="ltr" data-list-item-id="ee0e3d9d80949098298c0a0f4839a196d"><strong>Completely contained by:</strong> Selects only records that are entirely contained within the selected area.</li>
+</ul>
+<p dir="ltr">To select the database records by a geographic bounding box:</p>
+<ol>
+<li dir="ltr" data-list-item-id="e6980ce7b145e7f5030ddc6421b2a54c1">Click the Selection Tool button or the down arrow to pick a selection method to activate the draw tool. This button turns blue when activated. The rectangle draw tool is selected by default.</li>
+<li dir="ltr" data-list-item-id="eff31db48d050153541e3f9bb40d7cca7">Click, hold, and drag the left mouse button over the map to draw the desired area.</li>
+<li dir="ltr" data-list-item-id="e04716d1d7c72fbf4c3752502d4bb74cf">The selected records in the geographic bounding box are highlighted.</li>
+<li dir="ltr" data-list-item-id="eade4137adf8719ecd1ee2dc7b112c7fa">The number of records in the&nbsp;<em>Selected features</em> button are automatically updated to show the current number of qualifying records in the geographic bounding box with the spatial filter applied. This number will change based on the geographic bounding box selected by the user.</li>
+<li dir="ltr" data-list-item-id="e5ee452f4dab7654f8c759a8c96e6a86d">Click the&nbsp;<em>Selected features</em> button on the bottom right corner of the map to zoom the map into the selected geographic area.&nbsp;</li>
+</ol>
+<p dir="ltr">Click the Selection Tool button to deactivate the draw tool. This button returns to white when deactivated.</p>
+<p></p><figure role="group">
+<a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/Selection_Tool_Option.png"><img alt data-entity-type="file" data-entity-uuid="0360c4f5-1b28-47bf-a570-cc4ff26b596b" height="330" src="/sites/default/files/inline-images/Selection_Tool_Option.png" width="686" loading="lazy"></a>
+<figcaption><a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/Selection_Tool_Option.png">Figure 13: Select using the Selection Tool</a></figcaption>
+</figure>
+<br>
+<h3>Selection Tool Mouse Interactions</h3>
+<ul>
+<li dir="ltr" data-list-item-id="e5c8d816dfb4977cb06136e90a4efe176"><strong>Rectangle: </strong>Click, hold and drag the left mouse button on the map to define a rectangular area. Release the mouse button when finished.</li>
+<li dir="ltr" data-list-item-id="e8acedce4ce3e1f1ccf85db9b8926e1e8"><strong>Lasso:</strong> Click the left mouse button on the map to define each vertex and double-click the last vertex to close the area.</li>
+<li dir="ltr" data-list-item-id="e0bb6431b6ddb647f6823ce280129022a"><strong>Circle:</strong> Click the left mouse button on the map to define the center of the circle, then drag the mouse to define the radius and release the button to finish the circle.</li>
+<li dir="ltr" data-list-item-id="e539b32bd2d46d26e5e97c8a454945bd9"><strong>Line:</strong> Click the left mouse button at the starting point of the line on the map, then double-click at the ending point to finish the line.</li>
+<li dir="ltr" data-list-item-id="e522ee7fe1550e33bf5ee31f54987340f"><strong>Point:</strong> When activated, a dark blue circle with a predefined radius representing the point will appear behind the pointer. Click the left mouse button at the desired location to define the point.</li>
+</ul>
+<h3>Clear Selection</h3>
+<p dir="ltr">Click the clear selection icon in the Selection Tool area to remove the selection.</p>
+</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+                <div><div class="accordion">
+    
+
+                            
+
+  <div class="accordion" id="accordion-11401">
+    <div class="card">
+      <div class="card-header" id="heading-11401">
+        <button aria-controls="collapseOne" aria-expanded="false" class="btn btn-link collapsed" data-target="#collapse-11401" data-toggle="collapse"><div class="accordion-icon-text-wrapper">
+
+
+            <div><div class="iconify-icons">
+    
+
+<div class="iconify-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24"><path fill="#000000" d="M5 21q-.825 0-1.412-.587T3 19V5q0-.825.588-1.412T5 3h14q.825 0 1.413.588T21 5v6.875q0 .425-.288.713t-.712.287t-.712-.288t-.288-.712V9h-6.25v3.5q0 .825-.587 1.413t-1.413.587H5V19h1.625q.425 0 .713.288t.287.712t-.288.713t-.712.287zm0-8.5h5.75V9H5zM5 7h14V5H5zm11 16q-1.975 0-3.687-.9T9.55 19.55q-.15-.225-.225-.488t-.075-.537t.075-.55t.225-.525q1.05-1.65 2.763-2.55T16 14t3.688.9t2.762 2.55q.15.25.225.513t.075.537t-.075.538t-.225.512q-1.05 1.65-2.762 2.55T16 23m2.688-2.65q1.262-.65 2.062-1.85q-.8-1.2-2.062-1.85T16 16t-2.687.65t-2.063 1.85q.8 1.2 2.063 1.85T16 21t2.688-.65m-3.75-.788q-.438-.437-.438-1.062t.438-1.062T16 17t1.063.438t.437 1.062t-.437 1.063T16 20t-1.062-.437"/></svg>
+    </div>
+</div>
+</div>
+      
+Interactive Table View</div></button>
+      </div>
+      <div aria-labelledby="heading-11401" class="collapse" data-parent="#paragraph-wrapper" id="collapse-11401">
+        <div class="card-body">
+        <p><p dir="ltr">The Table View displays the same data, layers, and filtering options as the interactive map in an interactive table. This display works well with screen readers and other accessibility tools.&nbsp;</p><p dir="ltr">Like the map, the table displays the records currently available based on the selected map layers and any active filters. As filters are applied or modified, the table automatically updates to reflect the qualifying records.</p><p dir="ltr">The table provides access to record attributes and metadata, allowing records to be sorted, reviewed, and exported for further analysis.</p><p dir="ltr">To view records in the table:</p><ol><li dir="ltr">Select map layer(s)</li><li dir="ltr">Apply filters</li><li dir="ltr">Select the table view</li></ol><figure role="group">
+<a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/Microplastic_tableView_buttons.png" rel="nofollow"><img alt data-entity-type="file" data-entity-uuid="bc4263f8-7efc-442e-b939-9236c240bdd0" height="192" src="/sites/default/files/inline-images/Microplastic_tableView_buttons.png" width="686" loading="lazy"></a>
+<figcaption><a href="https://www.ncei.noaa.gov/sites/default/files/inline-images/Microplastic_tableView_buttons.png">Figure 14: Table View Details</a></figcaption>
+</figure>
+<h4 dir="ltr">Sort by Column</h4><p dir="ltr">Records can be sorted by clicking the sort controls within a column heading. Sorting allows records to be organized in ascending or descending order based on values such as sample date, latitude, longitude, concentration class, or other attributes.</p><h4 dir="ltr">Show Selection/All</h4><p dir="ltr">The&nbsp;<strong>show selection/all</strong> button allows the user to switch between showing only the selected records or all the records currently on the selected layer tab.</p><h4 dir="ltr">Clear Selection</h4><p dir="ltr">This button clears the current selection.</p><h4 dir="ltr">Refresh</h4><p dir="ltr">This button refreshes the table view.</p><h4 dir="ltr">Show/Hide Columns</h4><p dir="ltr">The&nbsp;<strong>show/hide</strong>&nbsp;<strong>columns</strong> button of the table allows specific fields to be displayed or hidden.</p><p dir="ltr">This tool can be used to customize the table and focus on attributes of interest. Available fields include sampling information, geographic information, concentration measurements, classification categories, organizational information, and reference information.</p><h4 dir="ltr">Filter by Map Extent</h4><p dir="ltr">The&nbsp;<strong>filter by map extent</strong> button can be used to subset displayed records on the table that are only within the current map extent.&nbsp;</p><h4 dir="ltr">Actions Menu</h4><p dir="ltr">The&nbsp;<strong>Actions Menu</strong> provides the following options:</p><ul><li dir="ltr"><strong>Zoom to</strong> selected records on the map.</li><li dir="ltr"><strong>Pan to</strong> selected records on the map.</li><li dir="ltr"><strong>Show on map</strong> (available if selected records are present) to show the selected records as a new map layer with the suffix “ table selection” in the map layer name. This new layer is visible when the user switches to the map view.</li><li dir="ltr"><strong>View in table</strong> (available if selected records are present) to display the selected records as a new table tab with the suffix “ table selection” in the tab name.</li><li dir="ltr"><strong>Export</strong> to download selected or all records of the current layer tab in the table.</li></ul></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+                <div><div class="accordion">
+    
+
+                            
+
+  <div class="accordion" id="accordion-11406">
+    <div class="card">
+      <div class="card-header" id="heading-11406">
+        <button aria-controls="collapseOne" aria-expanded="false" class="btn btn-link collapsed" data-target="#collapse-11406" data-toggle="collapse"><div class="accordion-icon-text-wrapper">
+
+
+            <div><div class="iconify-icons">
+    
+
+<div class="iconify-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24"><path fill="#000000" d="M6 20q-.825 0-1.412-.587T4 18v-2q0-.425.288-.712T5 15t.713.288T6 16v2h12v-2q0-.425.288-.712T19 15t.713.288T20 16v2q0 .825-.587 1.413T18 20zm5-12.15L9.125 9.725q-.3.3-.712.288T7.7 9.7q-.275-.3-.288-.7t.288-.7l3.6-3.6q.15-.15.325-.212T12 4.425t.375.063t.325.212l3.6 3.6q.3.3.288.7t-.288.7q-.3.3-.712.313t-.713-.288L13 7.85V15q0 .425-.288.713T12 16t-.712-.288T11 15z"/></svg>
+    </div>
+</div>
+</div>
+      
+Adding Data</div></button>
+      </div>
+      <div aria-labelledby="heading-11406" class="collapse" data-parent="#paragraph-wrapper" id="collapse-11406">
+        <div class="card-body">
+        <p><p>Use the "Add Data" feature to import data layers by searching for personal ArcGIS contents, entering specific URLs or uploading data files directly. The supported formats are Shapefile, CSV, KML, GeoJSON, GPX (GPS Exchange Format) and FGDB.&nbsp;</p>
+</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+          </div>
+  
+
+  </div>
+  </div>
+</article>
+  </div>
+
+  
+      </div>
+    
+  </div>
+  
+</div>
+<footer class="container-fluid footer">
+  <div class="row">
+
+
+
+
+        <div class="container-fluid block--return-to-top return-to-top">
+      <div class="container">
+        <a href="#pagetop">Return to top</a>
+      </div>
+    </div>
+
+    <div class="container block" id="footerlinks-container">
+
+            <div class="row">
+        <div class="col-lg-12">
+          <div class="block"  id="block-hot-fix-launch">
+  
+    
+      
+
+            <div class="text-long"><style type="text/css">#block-ncei-page-title{ margin:32px 0px; }
+img{ max-width:100%; }
+</style></div>
+      
+  </div>
+<div class="block"  id="block-hackcsstohidelinkfarmatbottomofhomepage">
+  
+    
+      
+
+            <div class="text-long"><style type="text/css">.block-frontpage--link-farm{
+display:none !important;
+}
+</style></div>
+      
+  </div>
+
+
+        </div>
+      </div>
+      
+      <div class="row">
+        <div class="col-lg-6 col-md-12">
+                    <a href="/" alt="Home" title="Home" rel="home" class="navbar-brand"><img src="/themes/custom/ncei/components/images/logo/logo.svg" alt="National Centers for Environmental Information" title="National Centers for Environmental Information logo" class="logo logo-footer" /></a>
+        </div>
+
+                <div class="col-lg-3 col-sm-12">
+                <nav role="navigation" aria-labelledby="block-followus-menu" id="block-followus" class="block block-menu menu--footer-menu-1">
+  
+  <h2 id="block-followus-menu">Follow Us</h2>
+  
+          <ul class="nav list-unstyled flex-column menu--footer-menu-1 menu--footer-menu">
+
+          <li class="menu-item nav-item">
+      <a href="https://www.facebook.com/NOAANCEI/" class="facebook" title="Link to @NOAANCEI Facebook">@NOAANCEI</a>
+    </li>
+          <li class="menu-item nav-item">
+      <a href="https://www.instagram.com/noaadata/" class="instagram" title="Link to @NOAAData Instagram">@NOAAData</a>
+    </li>
+          <li class="menu-item nav-item">
+      <a href="https://twitter.com/NOAANCEI" class="x" title="Link to @NOAANCEI Twitter">@NOAANCEI</a>
+    </li>
+          <li class="menu-item nav-item">
+      <a href="/news.xml" class="rss" title="Link to subscribe to NCEI News Feed" data-drupal-link-system-path="news.xml">News Feed</a>
+    </li>
+  
+  </ul>
+
+
+  </nav>
+
+  
+        </div>
+        
+                <div class="col-lg-3 col-sm-12">
+                <nav role="navigation" aria-labelledby="block-contactus-menu" id="block-contactus" class="block block-menu menu--footer-menu-2">
+  
+  <h2 id="block-contactus-menu">Contact Us</h2>
+  
+          <ul class="nav list-unstyled flex-column menu--footer-menu-2 menu--footer-menu menu--contact-us">
+                <li class="menu-item nav-item">
+        <a href="/contact" class="nav-link" title="Contact NCEI NOAA via email" data-drupal-link-system-path="node/32">Email by topic</a>
+      </li>
+                <li class="menu-item nav-item">
+        <a href="tel:18282714800" class="nav-link" title="Call NCEI NOAA 828-271-4800">Phone: (828) 271-4800</a>
+      </li>
+      </ul>
+
+  </nav>
+
+  
+        </div>
+        
+      </div>    </div>  </div>
+    <div class="block block-footer-nesdis-links" id="footer-nesdis-links-container">
+    <nav role="navigation" aria-labelledby="" id="block-footernesdislinks" class="block block-menu menu--footer-nesdis-links">
+      <div class="container">
+  <div class="col-lg-12">
+    <ul class="nav list-inline menu--footer-nesdis-links">
+                      <li class="menu-item nav-item list-inline-item">
+          <a href="/sitemap" class="nav-link" data-drupal-link-system-path="node/400">Sitemap</a>
+        </li>
+                      <li class="menu-item nav-item list-inline-item">
+          <a href="/privacy" class="nav-link" data-drupal-link-system-path="node/106">Privacy Policy</a>
+        </li>
+                      <li class="menu-item nav-item list-inline-item">
+          <a href="https://www.noaa.gov/information-technology/foia" class="nav-link">Freedom of Information Act</a>
+        </li>
+                      <li class="menu-item nav-item list-inline-item">
+          <a href="https://www.noaa.gov/organization/information-technology/policy-oversight/information-quality" class="nav-link">Information Quality</a>
+        </li>
+                      <li class="menu-item nav-item list-inline-item">
+          <a href="https://www.ncei.noaa.gov/accessibility" class="nav-link">Accessibility</a>
+        </li>
+                      <li class="menu-item nav-item list-inline-item">
+          <a href="https://www.noaa.gov/disclaimer" class="nav-link">Disclaimer</a>
+        </li>
+                      <li class="menu-item nav-item list-inline-item">
+          <a href="https://www.commerce.gov/" class="nav-link">Department of Commerce</a>
+        </li>
+                      <li class="menu-item nav-item list-inline-item">
+          <a href="https://www.noaa.gov/" class="nav-link">NOAA</a>
+        </li>
+                      <li class="menu-item nav-item list-inline-item">
+          <a href="http://www.nesdis.noaa.gov/" class="nav-link">NESDIS</a>
+        </li>
+          </ul>
+  </div>
+</div>
+
+  </nav>
+
+
+  </div>
+
+
+</footer>
+
+  
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/3636","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"gtag":{"tagId":"","consentMode":false,"otherIds":[],"events":[],"additionalConfigInfo":[]},"gtm":{"tagId":null,"settings":{"data_layer":"dataLayer","include_classes":false,"allowlist_classes":"","blocklist_classes":"","include_environment":false,"environment_id":"","environment_token":""},"tagIds":["GTM-MQ2NRRD"]},"back_to_top":{"back_to_top_button_trigger":100,"back_to_top_speed":1200,"back_to_top_prevent_on_mobile":true,"back_to_top_prevent_in_admin":false,"back_to_top_button_type":"image","back_to_top_button_text":"Back to top"},"data":{"extlink":{"extTarget":true,"extTargetAppendNewWindowDisplay":true,"extTargetAppendNewWindowLabel":"(opens in a new window)","extTargetNoOverride":false,"extNofollow":false,"extTitleNoOverride":false,"extNoreferrer":false,"extFollowNoOverride":false,"extClass":"ext","extLabel":"","extImgClass":false,"extSubdomains":true,"extExclude":"(arcgis\\.com) | (weather\\.gov)","extInclude":"","extCssExclude":"","extCssInclude":"","extCssExplicit":"","extAlert":true,"extAlertText":"You are exiting the NCEI website\r\n\r\nThank you for visiting our site. We have provided a link because it has information that may interest you. NCEI does not endorse the views expressed, the information presented, or any commercial products that may be advertised or available on that site.","extHideIcons":false,"mailtoClass":"mailto","telClass":"0","mailtoLabel":"","telLabel":"(link is a phone number)","extUseFontAwesome":false,"extIconPlacement":"append","extPreventOrphan":false,"extFaLinkClasses":"fa fa-external-link","extFaMailtoClasses":"fa fa-envelope-o","extAdditionalLinkClasses":"","extAdditionalMailtoClasses":"","extAdditionalTelClasses":"","extFaTelClasses":"fa fa-phone","allowedDomains":["https:\/\/www.weather.gov","arcgis.com","doi.org"],"extExcludeNoreferrer":""}},"statistics":{"data":{"nid":"3636"},"url":"\/core\/modules\/statistics\/statistics.php"},"user":{"uid":0,"permissionsHash":"d11425fff8105bbdda04b847f6f6037f16b5ff93d4b3dd0a4538d8d14e2d5b55"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=3.7.1"></script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.6.23"></script>
+<script src="/core/misc/drupal.js?v=10.6.23"></script>
+<script src="/core/misc/drupal.init.js?v=10.6.23"></script>
+<script src="https://static.addtoany.com/menu/page.js" defer></script>
+<script src="/modules/contrib/addtoany/js/addtoany.js?v=10.6.23"></script>
+<script src="/modules/contrib/back_to_top/js/back_to_top.js?v=10.6.23"></script>
+<script src="/modules/contrib/extlink/js/extlink.js?tp34d3"></script>
+<script src="/modules/contrib/google_tag/js/gtag.js?tp34d3"></script>
+<script src="/modules/contrib/google_tag/js/gtm.js?tp34d3"></script>
+<script src="/modules/contrib/iconify_icons/js/iconify_icons.js?tp34d3"></script>
+<script src="/themes/custom/ncei/node_modules/bootstrap/dist/js/bootstrap.min.js?tp34d3"></script>
+<script src="/themes/custom/ncei/public/js/ncei.js?tp34d3"></script>
+<script src="/libraries/uswds/js/uswds-init.min.js?tp34d3"></script>
+<script src="/libraries/uswds/js/uswds.min.js?tp34d3"></script>
+<script src="//search.usa.gov/javascripts/remote.loader.js"></script>
+<script src="/themes/custom/ncei/public/js/skip-link-reorder.js?tp34d3"></script>
+<script src="https://touchpoints.app.cloud.gov/touchpoints/89426825.js"></script>
+<script src="/modules/custom/pullquote/js/pullquote.admin.js?v=1.x"></script>
+<script src="/modules/custom/pullquote/js/pullquote.styles.js?v=1.x"></script>
+<script src="/core/modules/statistics/statistics.js?v=10.6.23"></script>
+
+          <script id="_fed_an_ua_tag" type="text/javascript" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DOC&subagency=NOAA"></script></body>
+</html>

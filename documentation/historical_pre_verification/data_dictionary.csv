@@ -1,0 +1,59 @@
+column,dtype,definition,missing_representation
+sample_id,string,unique string record key; leading zeros preserved,blank CSV cell; Not Applicable is an explicit source label
+sample_date,datetime64[ns],"full source timestamp, parsed without timezone conversion",blank CSV cell; Not Applicable is an explicit source label
+latitude,Float64,WGS84 latitude in degrees,blank CSV cell; Not Applicable is an explicit source label
+longitude,Float64,WGS84 longitude in degrees,blank CSV cell; Not Applicable is an explicit source label
+ocean,string,"reported ocean basin, or validated exact-coordinate inference; Unkown means Unknown/unresolved, not United Kingdom; Not Applicable remains explicit",Unkown = Unknown/unresolved; not United Kingdom. Explicit Not Applicable is separate.
+region,string,"reported marine region or sea; vocabulary includes coastal waters and sanctuaries; Unkown means Unknown/unresolved, not United Kingdom; Not Applicable remains explicit",Unkown = Unknown/unresolved; not United Kingdom. Explicit Not Applicable is separate.
+subregion,string,"reported marine subregion; sparse and not inferred from names alone; Unkown means Unknown/unresolved, not United Kingdom; Not Applicable remains explicit",Unkown = Unknown/unresolved; not United Kingdom. Explicit Not Applicable is separate.
+country,string,"reported country or territory associated with the site; not equivalent to EEZ jurisdiction; Unkown means Unknown/unresolved, not United Kingdom; Not Applicable remains explicit",Unkown = Unknown/unresolved; not United Kingdom. Explicit Not Applicable is separate.
+state,string,"reported state/province; explicit Not Applicable retained; Unkown means Unknown/unresolved, not United Kingdom; Not Applicable remains explicit",Unkown = Unknown/unresolved; not United Kingdom. Explicit Not Applicable is separate.
+beach_location,string,"reported site/beach label; coarse coordinates may represent multiple named sites; Unkown means Unknown/unresolved, not United Kingdom; Not Applicable remains explicit",Unkown = Unknown/unresolved; not United Kingdom. Explicit Not Applicable is separate.
+marine_setting,string,"source environment: Ocean water, Beach, Ocean sediment, or Nurdle Patrol",blank CSV cell; Not Applicable is an explicit source label
+ocean_bottom_depth_m,Float64,"reported depth of seafloor below water surface, metres",blank CSV cell; Not Applicable is an explicit source label
+water_sample_depth_m,Float64,"reported water sampling depth, metres; zero denotes surface",blank CSV cell; Not Applicable is an explicit source label
+sediment_sample_depth_m,Float64,"reported depth/thickness of sediment sampled, metres",blank CSV cell; Not Applicable is an explicit source label
+sampling_method,string,source collection instrument or method; method differences retained,blank CSV cell; Not Applicable is an explicit source label
+mesh_size_mm,Float64,reported sampling mesh size in millimetres; no guessed unit correction,blank CSV cell; Not Applicable is an explicit source label
+transect_number,Int64,positive integer source transect identifier; not an amount to average,blank CSV cell; Not Applicable is an explicit source label
+sampling_point_on_beach,Int64,positive integer source sampling position within beach study,blank CSV cell; Not Applicable is an explicit source label
+volunteers_number,Int64,reported positive integer volunteer count for Nurdle Patrol effort,blank CSV cell; Not Applicable is an explicit source label
+collecting_time_min,Float64,positive collection duration in minutes; reported zero cleared with audit,blank CSV cell; Not Applicable is an explicit source label
+standardized_nurdle_amount,Float64,reported standardized nurdle count per 10 minutes; retain without recalculation,blank CSV cell; Not Applicable is an explicit source label
+microplastics_measurement,Float64,reported concentration in unit; missing for Nurdle Patrol,blank CSV cell; Not Applicable is an explicit source label
+unit,string,standardized label for the reported measurement system; no numerical conversion,blank CSV cell; Not Applicable is an explicit source label
+concentration_class_range,string,"reported numerical range label, setting dependent",blank CSV cell; Not Applicable is an explicit source label
+concentration_class,string,reported ordered concentration category; retained with source endpoints,blank CSV cell; Not Applicable is an explicit source label
+short_reference,string,source abbreviated scientific citation; retained,blank CSV cell; Not Applicable is an explicit source label
+long_reference,string,source full scientific citation; retained without guessed character repairs,blank CSV cell; Not Applicable is an explicit source label
+doi,string,source DOI link; retained,blank CSV cell; Not Applicable is an explicit source label
+organization,string,source reporting/collecting organization,blank CSV cell; Not Applicable is an explicit source label
+keywords,string,source dataset/site/vessel keywords; retained as text,blank CSV cell; Not Applicable is an explicit source label
+ncei_accession_number,string,"source accession string, as supplied; no numeric conversion or inferred padding",blank CSV cell; Not Applicable is an explicit source label
+ncei_accession_link,string,source NCEI metadata landing-page URL,blank CSV cell; Not Applicable is an explicit source label
+sample_year,Int64,nullable integer year from full sample_date,blank CSV cell; Not Applicable is an explicit source label
+sample_month,Int64,nullable integer month from full sample_date,blank CSV cell; Not Applicable is an explicit source label
+sample_day,Int64,nullable integer day of month from full sample_date,blank CSV cell; Not Applicable is an explicit source label
+sample_time,string,HH:MM:SS source timestamp component; distinct from duration,blank CSV cell; Not Applicable is an explicit source label
+ocean_status,string,originally_recorded / exact_coordinate_fill / verified_reference_fill / candidate_only / ambiguous / unknown / not_applicable; candidates/ambiguous values remain Unkown,blank CSV cell; Not Applicable is an explicit source label
+region_status,string,originally_recorded / exact_coordinate_fill / verified_reference_fill / candidate_only / ambiguous / unknown / not_applicable; candidates/ambiguous values remain Unkown,blank CSV cell; Not Applicable is an explicit source label
+subregion_status,string,originally_recorded / exact_coordinate_fill / verified_reference_fill / candidate_only / ambiguous / unknown / not_applicable; candidates/ambiguous values remain Unkown,blank CSV cell; Not Applicable is an explicit source label
+country_status,string,originally_recorded / exact_coordinate_fill / verified_reference_fill / candidate_only / ambiguous / unknown / not_applicable; candidates/ambiguous values remain Unkown,blank CSV cell; Not Applicable is an explicit source label
+state_status,string,originally_recorded / exact_coordinate_fill / verified_reference_fill / candidate_only / ambiguous / unknown / not_applicable; candidates/ambiguous values remain Unkown,blank CSV cell; Not Applicable is an explicit source label
+beach_location_status,string,originally_recorded / exact_coordinate_fill / verified_reference_fill / candidate_only / ambiguous / unknown / not_applicable; candidates/ambiguous values remain Unkown,blank CSV cell; Not Applicable is an explicit source label
+geography_inferred_flag,bool,one or more originally missing geography labels filled from validated exact-coordinate donors,blank CSV cell; Not Applicable is an explicit source label
+geography_unknown_flag,boolean,"true if any geographic field is Unkown, the project Unknown marker",blank CSV cell; Not Applicable is an explicit source label
+collecting_time_min_status,string,observed / unknown / structural_not_applicable / invalid_cleared / imputed; inferred physical inapplicability only for documented settings/methods,blank CSV cell; Not Applicable is an explicit source label
+mesh_size_mm_status,string,observed / unknown / structural_not_applicable / invalid_cleared / imputed; inferred physical inapplicability only for documented settings/methods,blank CSV cell; Not Applicable is an explicit source label
+water_sample_depth_m_status,string,observed / unknown / structural_not_applicable / invalid_cleared / imputed; inferred physical inapplicability only for documented settings/methods,blank CSV cell; Not Applicable is an explicit source label
+sediment_sample_depth_m_status,string,observed / unknown / structural_not_applicable / invalid_cleared / imputed; inferred physical inapplicability only for documented settings/methods,blank CSV cell; Not Applicable is an explicit source label
+ocean_bottom_depth_m_status,string,observed / unknown / structural_not_applicable / invalid_cleared / imputed; inferred physical inapplicability only for documented settings/methods,blank CSV cell; Not Applicable is an explicit source label
+volunteers_number_status,string,observed / unknown / structural_not_applicable / invalid_cleared / imputed; inferred physical inapplicability only for documented settings/methods,blank CSV cell; Not Applicable is an explicit source label
+microplastics_measurement_status,string,observed / unknown / structural_not_applicable / invalid_cleared / imputed; inferred physical inapplicability only for documented settings/methods,blank CSV cell; Not Applicable is an explicit source label
+standardized_nurdle_amount_status,string,observed / unknown / structural_not_applicable / invalid_cleared / imputed; inferred physical inapplicability only for documented settings/methods,blank CSV cell; Not Applicable is an explicit source label
+numeric_imputed_flag,bool,true if any numeric estimate was actually applied; candidate estimates do not set this flag,blank CSV cell; Not Applicable is an explicit source label
+invalid_value_flag,bool,at least one invalid numeric cell cleared; see invalid_value_corrections.csv,blank CSV cell; Not Applicable is an explicit source label
+depth_review_flag,boolean,water sampling depth exceeds reported bottom depth; values retained,blank CSV cell; Not Applicable is an explicit source label
+outlier_review_flag,bool,upper log1p IQR candidate within setting/unit/method/study; value retained,blank CSV cell; Not Applicable is an explicit source label
+outlier_assessment,object,outlier assessment eligibility and method,blank CSV cell; Not Applicable is an explicit source label
+source_text_review_flag,bool,"ambiguous geographic text, numeric-only beach label, or possible damaged source text; retained for review",blank CSV cell; Not Applicable is an explicit source label

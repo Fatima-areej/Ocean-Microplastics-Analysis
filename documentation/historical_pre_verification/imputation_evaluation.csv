@@ -1,0 +1,81 @@
+field,marine_setting,split,method,eligible_cases,predictions,mae,median_absolute_error,median_donor_support,median_group_spread,coverage,unit,error_tolerance
+collecting_time_min,Nurdle Patrol,heldout_locations,exact_location_median,2180,0,,,,,0.0,minutes,1.0
+collecting_time_min,Nurdle Patrol,heldout_locations,setting_method_median,2180,2180,9.21605504587156,0.0,8429.0,839.0,1.0,minutes,1.0
+collecting_time_min,Nurdle Patrol,heldout_locations,study_protocol_mean,2180,2180,13.45585793401354,11.308269152817186,4934.0,839.0,1.0,minutes,1.0
+collecting_time_min,Nurdle Patrol,heldout_locations,study_protocol_median,2180,2180,9.21605504587156,0.0,4934.0,839.0,1.0,minutes,1.0
+collecting_time_min,Nurdle Patrol,random_values,exact_location_median,500,43,4.534883720930233,0.0,3.0,0.0,0.086,minutes,1.0
+collecting_time_min,Nurdle Patrol,random_values,setting_method_median,500,500,7.248,0.0,10109.0,839.0,1.0,minutes,1.0
+collecting_time_min,Nurdle Patrol,random_values,study_protocol_mean,500,500,11.087200169340464,8.726270053475936,5984.0,839.0,1.0,minutes,1.0
+collecting_time_min,Nurdle Patrol,random_values,study_protocol_median,500,500,7.248,0.0,5984.0,839.0,1.0,minutes,1.0
+mesh_size_mm,Beach,heldout_locations,exact_location_median,162,0,,,,,0.0,mm,1e-06
+mesh_size_mm,Beach,heldout_locations,setting_method_median,162,162,0.07777777777777777,0.0,159.0,0.0,1.0,mm,1e-06
+mesh_size_mm,Beach,heldout_locations,study_protocol_mean,162,161,0.0006962710815410608,0.0,159.0,0.0,0.9938271604938271,mm,1e-06
+mesh_size_mm,Beach,heldout_locations,study_protocol_median,162,161,0.0,0.0,159.0,0.0,0.9938271604938271,mm,1e-06
+mesh_size_mm,Beach,random_values,exact_location_median,25,18,0.0,0.0,9.0,0.0,0.72,mm,1e-06
+mesh_size_mm,Beach,random_values,setting_method_median,25,25,0.06368,0.0,203.0,0.6299999999999999,1.0,mm,1e-06
+mesh_size_mm,Beach,random_values,study_protocol_mean,25,25,0.000785046728971972,0.0,203.0,0.0,1.0,mm,1e-06
+mesh_size_mm,Beach,random_values,study_protocol_median,25,25,0.0,0.0,203.0,0.0,1.0,mm,1e-06
+mesh_size_mm,Ocean sediment,heldout_locations,exact_location_median,133,0,,,,,0.0,mm,1e-06
+mesh_size_mm,Ocean sediment,heldout_locations,setting_method_median,133,120,0.02975416666666667,0.0,48.0,0.0,0.9022556390977443,mm,1e-06
+mesh_size_mm,Ocean sediment,heldout_locations,study_protocol_mean,133,128,3.2526065174565133e-19,0.0,48.0,0.0,0.9624060150375939,mm,1e-06
+mesh_size_mm,Ocean sediment,heldout_locations,study_protocol_median,133,128,0.0,0.0,48.0,0.0,0.9624060150375939,mm,1e-06
+mesh_size_mm,Ocean sediment,random_values,exact_location_median,16,8,0.0,0.0,9.0,0.0,0.5,mm,1e-06
+mesh_size_mm,Ocean sediment,random_values,setting_method_median,16,13,3.84615384615385e-05,0.0,49.5,0.0,0.8125,mm,1e-06
+mesh_size_mm,Ocean sediment,random_values,study_protocol_mean,16,15,7.228014483236696e-21,0.0,43.0,0.0,0.9375,mm,1e-06
+mesh_size_mm,Ocean sediment,random_values,study_protocol_median,16,15,0.0,0.0,43.0,0.0,0.9375,mm,1e-06
+mesh_size_mm,Ocean water,heldout_locations,exact_location_median,3446,0,,,,,0.0,mm,1e-06
+mesh_size_mm,Ocean water,heldout_locations,setting_method_median,3446,3446,0.011406558328496809,0.0,8659.0,0.425,1.0,mm,1e-06
+mesh_size_mm,Ocean water,heldout_locations,study_protocol_mean,3446,3401,0.0010952116479902444,0.0,1083.0,0.0,0.9869413813116656,mm,1e-06
+mesh_size_mm,Ocean water,heldout_locations,study_protocol_median,3446,3401,0.001202587474272273,0.0,1083.0,0.0,0.9869413813116656,mm,1e-06
+mesh_size_mm,Ocean water,random_values,exact_location_median,459,69,0.0,0.0,2.0,0.0,0.1503267973856209,mm,1e-06
+mesh_size_mm,Ocean water,random_values,setting_method_median,459,459,0.011111111111111112,0.0,10431.0,0.425,1.0,mm,1e-06
+mesh_size_mm,Ocean water,random_values,study_protocol_mean,459,458,0.0012251155920883642,0.0,2465.0,0.0,0.9978213507625272,mm,1e-06
+mesh_size_mm,Ocean water,random_values,study_protocol_median,459,458,0.0011681222707423582,0.0,2465.0,0.0,0.9978213507625272,mm,1e-06
+ocean_bottom_depth_m,Ocean sediment,heldout_locations,exact_location_median,65,0,,,,,0.0,m,1.0
+ocean_bottom_depth_m,Ocean sediment,heldout_locations,setting_method_median,65,53,91.49245283018868,0.0,37.0,0.0,0.8153846153846154,m,1.0
+ocean_bottom_depth_m,Ocean sediment,heldout_locations,study_protocol_mean,65,61,83.9356006336961,0.0,32.0,0.0,0.9384615384615385,m,1.0
+ocean_bottom_depth_m,Ocean sediment,heldout_locations,study_protocol_median,65,61,81.77786885245901,0.0,32.0,0.0,0.9384615384615385,m,1.0
+ocean_bottom_depth_m,Ocean sediment,random_values,exact_location_median,61,22,0.0,0.0,22.0,0.0,0.36065573770491804,m,1.0
+ocean_bottom_depth_m,Ocean sediment,random_values,setting_method_median,61,51,111.66470588235293,0.0,30.0,2.3,0.8360655737704918,m,1.0
+ocean_bottom_depth_m,Ocean sediment,random_values,study_protocol_mean,61,59,98.311756301608,0.006250000000000089,30.0,1.4,0.9672131147540983,m,1.0
+ocean_bottom_depth_m,Ocean sediment,random_values,study_protocol_median,61,59,96.6542372881356,0.0,30.0,1.4,0.9672131147540983,m,1.0
+ocean_bottom_depth_m,Ocean water,heldout_locations,exact_location_median,9,0,,,,,0.0,m,1.0
+ocean_bottom_depth_m,Ocean water,heldout_locations,setting_method_median,9,5,2.7300000000000004,2.3500000000000005,22.0,15.6,0.5555555555555556,m,1.0
+ocean_bottom_depth_m,Ocean water,heldout_locations,study_protocol_mean,9,7,391.5885714285714,5.422727272727274,22.0,15.6,0.7777777777777778,m,1.0
+ocean_bottom_depth_m,Ocean water,heldout_locations,study_protocol_median,9,7,391.68571428571425,6.25,22.0,15.6,0.7777777777777778,m,1.0
+ocean_bottom_depth_m,Ocean water,random_values,exact_location_median,5,0,,,,,0.0,m,1.0
+ocean_bottom_depth_m,Ocean water,random_values,setting_method_median,5,3,3.016666666666667,3.25,24.0,15.6,0.6,m,1.0
+ocean_bottom_depth_m,Ocean water,random_values,study_protocol_mean,5,5,491.62695652173915,4.434782608695652,23.0,15.6,1.0,m,1.0
+ocean_bottom_depth_m,Ocean water,random_values,study_protocol_median,5,5,491.82,5.4,23.0,15.6,1.0,m,1.0
+sediment_sample_depth_m,Beach,heldout_locations,exact_location_median,47,0,,,,,0.0,m,0.001
+sediment_sample_depth_m,Beach,heldout_locations,setting_method_median,47,47,0.0,0.0,161.0,0.0,1.0,m,0.001
+sediment_sample_depth_m,Beach,heldout_locations,study_protocol_mean,47,47,0.0,0.0,161.0,0.0,1.0,m,0.001
+sediment_sample_depth_m,Beach,heldout_locations,study_protocol_median,47,47,0.0,0.0,161.0,0.0,1.0,m,0.001
+sediment_sample_depth_m,Beach,random_values,exact_location_median,48,0,,,3.0,0.0,0.0,m,0.001
+sediment_sample_depth_m,Beach,random_values,setting_method_median,48,45,0.0,0.0,168.0,0.0,0.9375,m,0.001
+sediment_sample_depth_m,Beach,random_values,study_protocol_mean,48,48,0.0,0.0,168.0,0.0,1.0,m,0.001
+sediment_sample_depth_m,Beach,random_values,study_protocol_median,48,48,0.0,0.0,168.0,0.0,1.0,m,0.001
+sediment_sample_depth_m,Ocean sediment,heldout_locations,exact_location_median,65,0,,,,,0.0,m,0.001
+sediment_sample_depth_m,Ocean sediment,heldout_locations,setting_method_median,65,48,0.000625,0.0,48.0,0.0,0.7384615384615385,m,0.001
+sediment_sample_depth_m,Ocean sediment,heldout_locations,study_protocol_mean,65,64,3.2526065174565133e-19,0.0,48.0,0.0,0.9846153846153847,m,0.001
+sediment_sample_depth_m,Ocean sediment,heldout_locations,study_protocol_median,65,64,0.0,0.0,48.0,0.0,0.9846153846153847,m,0.001
+sediment_sample_depth_m,Ocean sediment,random_values,exact_location_median,88,48,0.0,0.0,9.0,0.0,0.5454545454545454,m,0.001
+sediment_sample_depth_m,Ocean sediment,random_values,setting_method_median,88,78,0.0,0.0,55.0,0.0,0.8863636363636364,m,0.001
+sediment_sample_depth_m,Ocean sediment,random_values,study_protocol_mean,88,87,1.5951480238867191e-19,0.0,55.0,0.0,0.9886363636363636,m,0.001
+sediment_sample_depth_m,Ocean sediment,random_values,study_protocol_median,88,87,0.0,0.0,55.0,0.0,0.9886363636363636,m,0.001
+volunteers_number,Nurdle Patrol,heldout_locations,exact_location_median,2073,0,,,,,0.0,people,0.0
+volunteers_number,Nurdle Patrol,heldout_locations,setting_method_median,2073,2073,1.9594790159189581,0.0,8542.0,104.0,1.0,people,0.0
+volunteers_number,Nurdle Patrol,heldout_locations,study_protocol_mean,2073,2073,2.867221095335344,1.459313864474057,5015.0,104.0,1.0,people,0.0
+volunteers_number,Nurdle Patrol,heldout_locations,study_protocol_median,2073,2073,1.9594790159189581,0.0,5015.0,104.0,1.0,people,0.0
+volunteers_number,Nurdle Patrol,random_values,exact_location_median,500,46,4.076086956521739,0.0,2.5,0.0,0.092,people,0.0
+volunteers_number,Nurdle Patrol,random_values,setting_method_median,500,500,2.834,0.0,10115.0,99.0,1.0,people,0.0
+volunteers_number,Nurdle Patrol,random_values,study_protocol_mean,500,500,3.6768930346413473,1.4276759884281582,5967.0,96.0,1.0,people,0.0
+volunteers_number,Nurdle Patrol,random_values,study_protocol_median,500,500,2.834,0.0,5967.0,96.0,1.0,people,0.0
+water_sample_depth_m,Ocean water,heldout_locations,exact_location_median,3387,0,,,,,0.0,m,0.01
+water_sample_depth_m,Ocean water,heldout_locations,setting_method_median,3387,3379,6.417812962414916,0.0,8598.0,0.25,0.9976380277531739,m,0.01
+water_sample_depth_m,Ocean water,heldout_locations,study_protocol_mean,3387,3374,6.606478737184132,0.0,2040.0,0.0,0.9961617950989076,m,0.01
+water_sample_depth_m,Ocean water,heldout_locations,study_protocol_median,3387,3374,6.329282750444576,0.0,2040.0,0.0,0.9961617950989076,m,0.01
+water_sample_depth_m,Ocean water,random_values,exact_location_median,500,75,0.0,0.0,2.0,0.0,0.15,m,0.01
+water_sample_depth_m,Ocean water,random_values,setting_method_median,500,500,0.56214,0.0,10385.0,0.25,1.0,m,0.01
+water_sample_depth_m,Ocean water,random_values,study_protocol_mean,500,500,1.802,0.0,2460.0,0.0,1.0,m,0.01
+water_sample_depth_m,Ocean water,random_values,study_protocol_median,500,500,0.45,0.0,2460.0,0.0,1.0,m,0.01
