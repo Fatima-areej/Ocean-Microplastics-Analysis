@@ -1,0 +1,348 @@
+{
+  "page_count": 49,
+  "pages": [
+    {
+      "page": 1,
+      "characters": 886,
+      "images": 0,
+      "overflow": [],
+      "start": "aning Technical Report Before-and-after transformations, implementation excerpts, saved evidence and"
+    },
+    {
+      "page": 2,
+      "characters": 4926,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 2 Contents 3 1. Project overview 4 2. Initial data-quality assessment  .  .  .  .  . "
+    },
+    {
+      "page": 3,
+      "characters": 2311,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 3 1. Project overview This report documents implemented cleaning and the existing vis"
+    },
+    {
+      "page": 4,
+      "characters": 2438,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 4 2. Initial data-quality assessment The original file has 29,075 rows, 36 columns an"
+    },
+    {
+      "page": 5,
+      "characters": 1506,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 5 Flag Rows Interpretation numerical_source_review_flag 2840 Review only; retained va"
+    },
+    {
+      "page": 6,
+      "characters": 2564,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 6 3. Detailed before-and-after transformations The following 18 operations separate a"
+    },
+    {
+      "page": 7,
+      "characters": 2457,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 7 3.2 Whitespace, hidden characters and missing tokens The hidden-character evidence "
+    },
+    {
+      "page": 8,
+      "characters": 2218,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 8 Count calculation. Use literal character membership on every raw beach label; token"
+    },
+    {
+      "page": 9,
+      "characters": 2864,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 9 Selectable implementation code - Ocean_Microplastics_Cleaning_Simple.ipynb, cell 7,"
+    },
+    {
+      "page": 10,
+      "characters": 2614,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 10 Figure 4. Rendered code/output excerpt: Identifier strings and numeric type conver"
+    },
+    {
+      "page": 11,
+      "characters": 2515,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 11 Figure 5. Rendered code/output excerpt: Numerical missingness and structural inapp"
+    },
+    {
+      "page": 12,
+      "characters": 2122,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 12 3.6 Invalid zero-minute collection durations 6 source durations equal zero minutes"
+    },
+    {
+      "page": 13,
+      "characters": 2374,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 13 Decision and alternatives. A zero duration is not a valid elapsed time for an effo"
+    },
+    {
+      "page": 14,
+      "characters": 3327,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 14 Selectable implementation code - Ocean_Microplastics_Cleaning_Simple.ipynb, cell 1"
+    },
+    {
+      "page": 15,
+      "characters": 2788,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 15 3.8 Evidence-backed damaged author-name repairs 59 long-reference cells are change"
+    },
+    {
+      "page": 16,
+      "characters": 2559,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 16 3.9 Source-backed classification corrections 8 records have supported class/range "
+    },
+    {
+      "page": 17,
+      "characters": 2983,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 17 rewrite is made. Count calculation. Count the 16 correction-log rows and eight dis"
+    },
+    {
+      "page": 18,
+      "characters": 2590,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 18 Count calculation. Compare both source_* fields against the raw strings for all re"
+    },
+    {
+      "page": 19,
+      "characters": 2446,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 19 Decision and alternatives. Printed adjacent ranges overlap at endpoints. Choosing "
+    },
+    {
+      "page": 20,
+      "characters": 2992,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 20 Selectable implementation code - Ocean_Microplastics_Cleaning_Simple.ipynb, cell 2"
+    },
+    {
+      "page": 21,
+      "characters": 2354,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 21 Figure 13. Rendered code/output excerpt: Dates, convenience components and study-p"
+    },
+    {
+      "page": 22,
+      "characters": 2072,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 22 Count calculation. Parse every raw timestamp, reconstruct all four parts, compare "
+    },
+    {
+      "page": 23,
+      "characters": 2724,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 23 Selectable implementation code - Ocean_Microplastics_Cleaning_Simple.ipynb, cell 9"
+    },
+    {
+      "page": 24,
+      "characters": 2982,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 24 Implementation. For at least 20 original observed values and positive IQR, log1p c"
+    },
+    {
+      "page": 25,
+      "characters": 2031,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 25 Figure 16. Rendered code/output excerpt: Archived redundant GIS/export attributes."
+    },
+    {
+      "page": 26,
+      "characters": 2156,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 26 3.17 Visualization and support column selection The agreed visualization copy has "
+    },
+    {
+      "page": 27,
+      "characters": 2716,
+      "images": 1,
+      "overflow": [],
+      "start": "y verification 27 Count calculation. Compare exact column sets, verify the sole overlap sample_id, a"
+    },
+    {
+      "page": 28,
+      "characters": 804,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 28 Count calculation. Count True for each purpose separately; explicitly inspect the "
+    },
+    {
+      "page": 29,
+      "characters": 3326,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 29 4. Numerical imputation evaluation The project evaluated numerical prediction meth"
+    },
+    {
+      "page": 30,
+      "characters": 2002,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 30 Table 26. Collection-duration donor support and range Source: documentation/imputa"
+    },
+    {
+      "page": 31,
+      "characters": 2253,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 31 Table 29. Beach mesh, held-out locations: observed prediction performance is not t"
+    },
+    {
+      "page": 32,
+      "characters": 3250,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 32 5. Validation and reproducibility The saved notebooks contain 18 executed code cel"
+    },
+    {
+      "page": 33,
+      "characters": 2690,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 33 check status evidence Dates reconstruct without timezone invention PASS All full t"
+    },
+    {
+      "page": 34,
+      "characters": 2102,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 34 Table 33. Read-only verification results (part 3) Source: reports/assets/read_only"
+    },
+    {
+      "page": 35,
+      "characters": 1810,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 35 5.1 Typed CSV reload and export joins Selectable implementation code - scripts/cle"
+    },
+    {
+      "page": 36,
+      "characters": 2778,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 36 6. Remaining limitations and readiness Table 34. Unresolved counts and the distinc"
+    },
+    {
+      "page": 37,
+      "characters": 2337,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 37 Appendix A. Compact grouped data dictionary Types are the explicit reload types fr"
+    },
+    {
+      "page": 38,
+      "characters": 2939,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 38 Source and temporal/geographic metadata Table 37. Dictionary: source and temporal/"
+    },
+    {
+      "page": 39,
+      "characters": 3249,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 39 Statuses and quality-review flags Table 38. Dictionary: statuses and quality-revie"
+    },
+    {
+      "page": 40,
+      "characters": 2640,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 40 Field Reload type Meaning microplastics_measurement_status string observed / unkno"
+    },
+    {
+      "page": 41,
+      "characters": 1534,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 41 Appendix B. Affected columns and complete export selection Table 40. Transformatio"
+    },
+    {
+      "page": 42,
+      "characters": 1089,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 42 Position Visualization field In support too? 7 longitude no 8 ocean no 9 region no"
+    },
+    {
+      "page": 43,
+      "characters": 1026,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 43 Position Support field 8 long_reference 9 doi 10 organization 11 keywords 12 ncei_"
+    },
+    {
+      "page": 44,
+      "characters": 1420,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 44 Table 43. All source-column missing counts; no marker is counted as recovered info"
+    },
+    {
+      "page": 45,
+      "characters": 3979,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 45 Appendix C. Evidence index Each transformation image is a tightly rendered excerpt"
+    },
+    {
+      "page": 46,
+      "characters": 4317,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 46 Item Evidence and source Table 11 Before and after: supported geographic recovery "
+    },
+    {
+      "page": 47,
+      "characters": 3919,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 47 Item Evidence and source Table 18 Before and after: dates, convenience components "
+    },
+    {
+      "page": 48,
+      "characters": 1575,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 48 Item Evidence and source Table 31 Read-only verification results (part 1) reports/"
+    },
+    {
+      "page": 49,
+      "characters": 2752,
+      "images": 0,
+      "overflow": [],
+      "start": "y verification 49 Appendix D. Sources and provenance Repository evidence is primary for the implemen"
+    }
+  ]
+}

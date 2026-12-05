@@ -1,0 +1,142 @@
+[
+  {
+    "check": "Row reconciliation",
+    "status": "PASS",
+    "evidence": "29,075 original = 29,075 retained + 0 excluded; original exact duplicates 0."
+  },
+  {
+    "check": "Keys and identifier strings",
+    "status": "PASS",
+    "evidence": "29,075 unique complete keys; leading-zero sample IDs 29,075; original accession strings preserved."
+  },
+  {
+    "check": "Observed changes and complete cell audit",
+    "status": "PASS",
+    "evidence": "184,130 differences (85,428 originally observed); 0 missing/mismatched audit entries."
+  },
+  {
+    "check": "Original BODC row verification",
+    "status": "PASS",
+    "evidence": "Independent exact coordinate + calendar date + country + normalized beach-name matches verify ten positive-volume zero-count observations at each site; both genuine zeros retained."
+  },
+  {
+    "check": "Eight evidence-supported class/range corrections",
+    "status": "PASS",
+    "evidence": "16 supported class/range cell edits, six endpoint records retained as High; no > operator silently rewritten as >=."
+  },
+  {
+    "check": "No remaining substantive contradictions",
+    "status": "PASS",
+    "evidence": "Independently found 0 retained class/concentration contradictions."
+  },
+  {
+    "check": "Unresolved classifications safely withheld",
+    "status": "WARNING",
+    "evidence": "712 shared-endpoint cases remain unresolved, flagged and absent from safe class columns; 0 eligibility/masking discrepancies. Flags do not resolve ambiguity."
+  },
+  {
+    "check": "Numeric values, physical rules and invalid durations",
+    "status": "PASS",
+    "evidence": "All pollution amounts, meaningful zeros and valid observed numerics preserved. Only the six original zero-minute durations become missing, with original-value audits."
+  },
+  {
+    "check": "Dates reconstruct without timezone invention",
+    "status": "PASS",
+    "evidence": "All full timestamps and components match source at second precision."
+  },
+  {
+    "check": "Source study periods and extraction cutoff",
+    "status": "WARNING",
+    "evidence": "{'within_metadata_period': 28921, 'outside_metadata_period': 147, 'source_period_unavailable': 7}; timestamps retained; metadata periods may be stale. Extraction date is undocumented, so an extraction-cutoff check cannot be established."
+  },
+  {
+    "check": "Publisher-verified damaged reference text",
+    "status": "PASS",
+    "evidence": "59 references corrected only at publisher-verified author hyphens; original text preserved in cell audit."
+  },
+  {
+    "check": "Unresolved source-text review flags",
+    "status": "WARNING",
+    "evidence": "23 unresolved source-text/country cases retained, including both numeric-only beach labels."
+  },
+  {
+    "check": "Sampling method distinctions and hidden characters",
+    "status": "PASS",
+    "evidence": "39 distinct methods preserved; no unverified alias merge; hidden/problem characters remaining: []. Valid Unicode preserved."
+  },
+  {
+    "check": "Possible replicates retained with source IDs",
+    "status": "WARNING",
+    "evidence": "1421 repeated-attribute records retained; different sample IDs alone do not prove independent observations or duplicates."
+  },
+  {
+    "check": "Unverified source-to-portal unit conversions withheld",
+    "status": "WARNING",
+    "evidence": "487 Beach records in 8 studies have source area/mass units versus portal volume units; conversion unresolved, numeric/class eligibility false, values retained."
+  },
+  {
+    "check": "Original and analysis classifications remain distinct",
+    "status": "PASS",
+    "evidence": "Both source fields match the original strings; corrected source-derived labels remain separate from masked analysis labels."
+  },
+  {
+    "check": "Geography, original donors and provenance",
+    "status": "PASS",
+    "evidence": "15 inferred cells with original donor support, 0 discrepancies; Unkown remains unresolved (98,687 cells), explicit Not Applicable remains distinct. Historical conflicts and review cases remain present."
+  },
+  {
+    "check": "Named-beach and effort safeguards",
+    "status": "PASS",
+    "evidence": "Both numeric-only beach labels excluded from named-beach eligibility; all six invalid-duration records excluded from effort eligibility, with source values preserved."
+  },
+  {
+    "check": "No rejected imputation or concentration filling",
+    "status": "PASS",
+    "evidence": "Zero numeric imputations applied; no unmeasured concentration became zero. Existing numeric holdout artifacts remain identical to independently verified pre-fix artifacts because no donor data/grouping changed."
+  },
+  {
+    "check": "Imputation donor/evaluation continuity",
+    "status": "PASS",
+    "evidence": "55,076 prediction attempts, 12 donor separation hashes, original counts/spread and rejected estimates exactly match the prior independently rebuilt artifacts; source numeric data and protocol fields are unchanged."
+  },
+  {
+    "check": "Independent outliers and units",
+    "status": "PASS",
+    "evidence": "All 1,717 plausible extremes retained; 116 original-group fences independently reproduced. Four settings remain separate despite matching unit strings."
+  },
+  {
+    "check": "Archived attributes",
+    "status": "PASS",
+    "evidence": "Original removed values preserved; independent projection error 7.45058059692e-09 m <= 0.001 m."
+  },
+  {
+    "check": "Explicit schema roundtrip",
+    "status": "PASS",
+    "evidence": "75 columns; all values/types/booleans/IDs/missing markers match after explicit reload. Invalid boolean tokens are rejected, identifiers remain strings."
+  },
+  {
+    "check": "Visualization/support schema and exact one-to-one join",
+    "status": "PASS",
+    "evidence": "Master (29075, 75), visualization (29075, 34), support (29075, 42); all values and nullable types reconstruct exactly."
+  },
+  {
+    "check": "Guarded analysis selection",
+    "status": "PASS",
+    "evidence": "Incorrect setting/unit combinations and absent explicit protocol criteria are rejected; helper filters eligibility only and performs no aggregation/sampling/PCA."
+  },
+  {
+    "check": "Current missingness decisions",
+    "status": "PASS",
+    "evidence": "Every source-column before/after count reconciles; safe analysis class fields are intentionally missing for unresolved assignments, not imputed categories."
+  },
+  {
+    "check": "Execution and current reproducibility",
+    "status": "PASS",
+    "evidence": "18 executed code cells, two fresh kernels, 76 identical CSV artifacts. Independent checks, not execution alone, determine this verdict."
+  },
+  {
+    "check": "Main/simple implementation equality",
+    "status": "PASS",
+    "evidence": "Every saved cell source is identical; saved code execution counts and errors checked separately."
+  }
+]
