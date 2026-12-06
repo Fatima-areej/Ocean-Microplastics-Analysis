@@ -92,7 +92,7 @@ This is a running record of what the exploratory analysis found. Each finding li
 | 5.5 | Hotspots cluster around Galveston Bay and the Texas and Louisiana industrial coast. The Texas City dike has a median of 16,135 pellets per search. | Interactive hotspot map, top sites table | Confirmed |
 | 5.6 | After all six Gulf hurricanes checked (Hanna, Laura, Ida, Nicholas, Beryl, Francine), median pellets per search were higher in the 30 days after landfall, mostly two to three times. Landfall dates come from NOAA and National Weather Service records. | Grouped bar chart, storm table | Needs care (small samples, volunteers choose when to search) |
 
-**Correction to an earlier remark.** Texas does not have the most pellets per search. New York, Louisiana and South Carolina are higher. Texas does have far more than Florida, Alabama, California and the other states the programme expanded into.
+**Correction to an earlier remark.** Texas does not have the most pellets per search. New York, Louisiana, South Carolina and Oregon are higher (states with 100+ searches, checked again in the explanatory notebook). Texas does have far more than Florida, Alabama, California and the other states the programme expanded into.
 
 **For the ethics and limitations section:** per volunteer minute rates mislead across team sizes, a citizen science programme whose reach changes cannot measure trends, and volunteers choosing when to search can bias storm comparisons.
 

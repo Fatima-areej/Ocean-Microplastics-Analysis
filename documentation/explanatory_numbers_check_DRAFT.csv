@@ -1,0 +1,44 @@
+chart,statement,value
+1,samples used in the analysis,"28,588"
+2,"pooled ocean water rise, latest period versus typical period before 2010 (times)",92.6
+2,Nurdle Patrol year with the highest typical count,2019
+2,ocean with the highest typical beach value,Pacific
+3,"older net, highest period versus first period (times)",4.4
+3,"newer net, 2010 to 2014 typical value",0.382
+3,"newer net, latest period typical value",0.224
+4,lowest older net share in any period before 2010 (%),93.6
+4,older net share in 2020 to 2024 (%),3.9
+5,years covered by Law et al. 2010 (years with 50+ samples),22
+5,Law et al. 2010 samples,6135
+5,correlation of year with value inside Law et al. 2010 (0 means no trend),-0.02
+6,"newer versus older net, all samples mixed (times)",24.2
+6,"newer versus older net, same 5 degree area and same year (times)",1.14
+6,areas sampled by both nets in the same year,18
+7,share explained by study (%),74.9
+7,share explained by ocean (%),1.5
+8,"share of searches in Texas, 2019 (%)",71.4
+8,"share of searches in Texas, 2025 (%)",7.1
+9,"Atlantic beach studies, lowest and highest typical value","26 and 21,840"
+10,Neuston net: latitude band with the highest typical value,20 to 40°S
+10,Manta net: latitude band with the highest typical value,20 to 40°N
+10,"newer net, 20 to 40°N versus the next highest band (times)",3.3
+11,"share of searches with more than 1,000 pellets (%)",0.58
+11,share of all pellets found in those searches (%),81.3
+12,"sites with a typical count above 1,000",29
+12,"of those, on the Texas and Louisiana coast (25 to 31.5°N, 88.5 to 98°W)",25
+12,top site with 5+ searches,"Galveston Bay, Texas City dike (5 searches)"
+12,its typical pellets per 10 minute search,16135
+12,pellets per second at that rate,26.9
+13,most searched state,Texas
+13,states with a higher typical count,"New York, Louisiana, South Carolina and Oregon"
+14,hurricanes followed by a higher typical count,6 of 6
+15,lowest month and its typical count,"July, 7"
+15,highest month(s) and typical count,"September and October, 30"
+16,share of samples from the Atlantic (%),70.6
+16,Atlantic share of world ocean area (%),23.5
+16,Southern Ocean samples,27
+17,ocean water mean,50.08
+17,ocean water median,0.0108
+17,mean divided by median (times),4637.0
+17,share of samples at or above the mean (%),2.13
+18,lowest and highest share of zero samples by study (%),0 and 61
