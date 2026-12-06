@@ -1,0 +1,56 @@
+column,origin,dtype,in_master,in_ocean_water,in_nurdle_patrol,in_ocean_sediment,in_beach,description
+sample_id,retained_from_cleaned,string,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+sample_date,retained_from_cleaned,datetime64[us],True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+latitude,retained_from_cleaned,Float64,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+longitude,retained_from_cleaned,Float64,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+ocean,retained_from_cleaned,string,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+region,retained_from_cleaned,string,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+country,retained_from_cleaned,string,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+state,retained_from_cleaned,string,True,False,True,False,True,Retained cleaned column (see data_dictionary.csv)
+beach_location,retained_from_cleaned,string,True,False,True,False,True,Retained cleaned column (see data_dictionary.csv)
+marine_setting,retained_from_cleaned,string,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+water_sample_depth_m,retained_from_cleaned,Float64,True,True,False,False,False,Retained cleaned column (see data_dictionary.csv)
+sediment_sample_depth_m,retained_from_cleaned,Float64,True,False,False,True,True,Retained cleaned column (see data_dictionary.csv)
+sampling_method,retained_from_cleaned,string,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+mesh_size_mm,retained_from_cleaned,Float64,True,True,False,True,True,Retained cleaned column (see data_dictionary.csv)
+volunteers_number,retained_from_cleaned,Int64,True,False,True,False,False,Retained cleaned column (see data_dictionary.csv)
+collecting_time_min,retained_from_cleaned,Float64,True,False,True,False,False,Retained cleaned column (see data_dictionary.csv)
+standardized_nurdle_amount,retained_from_cleaned,Float64,True,False,True,False,False,Retained cleaned column (see data_dictionary.csv)
+microplastics_measurement,retained_from_cleaned,Float64,True,True,False,True,True,Retained cleaned column (see data_dictionary.csv)
+unit,retained_from_cleaned,string,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+short_reference,retained_from_cleaned,string,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+ncei_accession_number,retained_from_cleaned,string,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+sample_year,retained_from_cleaned,Int64,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+sample_month,retained_from_cleaned,Int64,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+class_summary_eligible,retained_from_cleaned,boolean,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+class_for_analysis,retained_from_cleaned,string,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+outlier_review_flag,retained_from_cleaned,boolean,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+numeric_summary_eligible,retained_from_cleaned,boolean,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+named_beach_summary_eligible,retained_from_cleaned,boolean,True,False,True,False,True,Retained cleaned column (see data_dictionary.csv)
+effort_summary_eligible,retained_from_cleaned,boolean,True,False,True,False,False,Retained cleaned column (see data_dictionary.csv)
+possible_replicate_flag,retained_from_cleaned,boolean,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+date_review_flag,retained_from_cleaned,boolean,True,True,True,True,True,Retained cleaned column (see data_dictionary.csv)
+class_ordinal,engineered_or_transformed,Int64,True,True,True,True,True,Ordinal integer encoding of class_for_analysis (1=Very Low .. 5=Very High; <NA> if ineligible)
+sample_month_sin,engineered_or_transformed,float64,True,True,True,True,True,Cyclical sine transform of sample_month: sin(2*pi*month/12)
+sample_month_cos,engineered_or_transformed,float64,True,True,True,True,True,Cyclical cosine transform of sample_month: cos(2*pi*month/12)
+sample_decade,engineered_or_transformed,Int64,True,True,True,True,True,Calendar decade bin: (sample_year // 10) * 10
+ocean_known,engineered_or_transformed,boolean,True,True,True,True,True,Boolean: True when ocean is resolved (not NA and not 'Unkown')
+country_known,engineered_or_transformed,boolean,True,True,True,True,True,Boolean: True when country is resolved (not NA and not 'Unkown')
+log1p_microplastics_measurement,engineered_or_transformed,float64,True,True,False,True,True,log(1 + microplastics_measurement)
+is_zero_measurement,engineered_or_transformed,boolean,True,True,True,True,True,Boolean: True when target measurement equals 0.0
+log1p_standardized_nurdle_amount,engineered_or_transformed,float64,True,False,True,False,False,log(1 + standardized_nurdle_amount)
+log1p_mesh_size_mm,engineered_or_transformed,float64,True,True,False,True,True,log(1 + mesh_size_mm)
+log1p_water_sample_depth_m,engineered_or_transformed,float64,True,True,False,False,False,log(1 + water_sample_depth_m)
+log1p_sediment_sample_depth_m,engineered_or_transformed,float64,True,False,False,True,True,log(1 + sediment_sample_depth_m)
+depth_zone,engineered_or_transformed,string,True,True,False,False,False,"Ocean water depth band: surface (0 m), epipelagic (<=200 m), mesopelagic_or_deeper (>200 m)"
+nurdles_per_volunteer_min,engineered_or_transformed,Float64,True,False,True,False,False,standardized_nurdle_amount / (volunteers_number * collecting_time_min) where effort_summary_eligible
+log1p_nurdles_per_volunteer_min,engineered_or_transformed,Float64,True,False,True,False,False,log(1 + nurdles_per_volunteer_min)
+z_log1p_microplastics_measurement,engineered_or_transformed,Float64,False,True,False,True,True,Within-setting StandardScaler z-score of log1p_microplastics_measurement
+robust_log1p_microplastics_measurement,engineered_or_transformed,Float64,False,True,False,True,True,Within-setting RobustScaler score of log1p_microplastics_measurement
+pca_pc1,engineered_or_transformed,Float64,False,True,False,False,False,First principal component score (Ocean water complete-case subset)
+pca_pc2,engineered_or_transformed,Float64,False,True,False,False,False,Second principal component score (Ocean water complete-case subset)
+pca_pc3,engineered_or_transformed,Float64,False,True,False,False,False,Third principal component score (Ocean water complete-case subset)
+pca_included,engineered_or_transformed,boolean,False,True,False,False,False,"Boolean: True for the 16,934 complete-case Ocean water rows included in PCA"
+z_log1p_standardized_nurdle_amount,engineered_or_transformed,Float64,False,False,True,False,False,Within-setting StandardScaler z-score of log1p_standardized_nurdle_amount
+robust_log1p_standardized_nurdle_amount,engineered_or_transformed,Float64,False,False,True,False,False,Within-setting RobustScaler score of log1p_standardized_nurdle_amount
+ocean_bottom_depth_m,retained_from_cleaned,Float64,False,False,False,True,False,Retained cleaned column (see data_dictionary.csv)

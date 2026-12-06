@@ -1,0 +1,6 @@
+scope,raw_rows,excluded_rows,exclusion_reason,retained_rows,columns,class_eligible_rows,effort_eligible_rows,possible_replicate_rows,date_review_rows,outlier_review_rows
+master_analytical,29075,487,numeric_summary_eligible == False (487 unverified Beach unit conversions),28588,31,27876,10609,1135,149,1715
+Ocean water,16987,0,None,16987,23,16845,0,670,120,1673
+Nurdle Patrol,10615,0,None,10615,27,10050,10609,370,0,31
+Ocean sediment,580,0,None,580,24,575,0,39,29,10
+Beach,893,487,numeric_summary_eligible == False (unverified source-to-portal unit conversion),406,26,406,0,56,0,1
