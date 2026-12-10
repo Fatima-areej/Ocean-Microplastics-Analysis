@@ -102,3 +102,20 @@ The [EDA notebook](Ocean_Microplastics_EDA.ipynb) preserves the original six sec
 
 - [Global coverage and measurements explorer](figures/eda_extension/s10_global_ocean_explorer.html)
 - [Basin time series explorer](figures/eda_extension/s13_ocean_time_explorer.html)
+
+## Final analysis, report and presentation
+
+Run the existing cleaning and reduction notebooks only when reproducing their approved pipelines. The final communication stage reads their saved outputs. The recommended sequence is cleaning, reduction/transformation, EDA, final explanatory analysis, then ethics review.
+
+Install requirements.txt, requirements-eda.txt and requirements-final.txt in the active Python environment. The PDF builder uses the installed Google Chrome executable. Run from the repository root.
+
+~~~powershell
+python -m scripts.build_final_deliverables
+python -m scripts.validate_final_project
+~~~
+
+The final explanatory notebook is Ocean_Microplastics_Explanatory.ipynb. The original explanatory draft remains historical evidence. The current ethics supplement is documentation/final_ethics_and_design.md, with an executed current-review section appended to Ocean_Microplastics_Ethics.ipynb. Historical ethics cells retain their original results.
+
+Open reports/final/Microplastics_Integrated_Report.pdf or its editable HTML source. The local presentation is presentations/Microplastics_Final_Presentation.html, with a PDF fallback and separate speaker notes, timing and viva preparation. Arrow keys navigate after selecting Slide mode. Planned team roles require actual team agreement.
+
+Final figures and offline explorers live in figures/explanatory_final/. Supporting sensitivity estimates are in data/post_reduction/. The unified findings register, recommendation matrix, visualization design table, accessibility audit, validation results and rubric matrix are in documentation/.

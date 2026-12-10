@@ -1,0 +1,31 @@
+check,status,evidence
+Original and cleaned unique IDs,PASS,29075
+Leading-zero IDs preserved,PASS,All original and retained IDs
+Analytical eligibility reconciliation,PASS,28588
+Timestamp reconstruction,PASS,29075
+EDA saved checks,PASS,"13 saved checks, independent checks below"
+Independent ocean counts,PASS,16987
+Independent ocean medians,PASS,saved CSV recomputation
+Sensitivity rows valid,PASS,15
+Visualization portfolio,PASS,8
+Human team contributions and rehearsal,NOT VERIFIED,Suggested responsibilities only
+Screen-reader traversal of Plotly chart internals,NOT VERIFIED,Text alternatives and native filter controls supplied
+Earlier cleaning/reduction execution,WARNING,Saved validations inspected. These pipelines were preserved and were not rerun for this task.
+Protected files byte identical,PASS,70
+Ethics code cells have saved executions,PASS,Full isolated replay completed; historical exports preserved
+Final explanatory notebook executed,PASS,10
+reports/final/Microplastics_Integrated_Report.pdf pages,PASS,20
+reports/final/Microplastics_Integrated_Report.pdf text present,PASS,"[470, 849, 1334, 1149, 1233, 1181, 1554, 987, 881, 1200, 790, 839, 746, 969, 756, 856, 1071, 1326, 2488, 1403]"
+presentations/Microplastics_Final_Presentation.pdf pages,PASS,14
+presentations/Microplastics_Final_Presentation.pdf text present,PASS,"[137, 361, 519, 325, 162, 171, 152, 151, 155, 176, 156, 446, 741, 463]"
+s10_global_ocean_explorer row counts,PASS,898 observations from 9 accession studies · pieces/m³ of water
+s10_global_ocean_explorer study filter,PASS,618
+s10_global_ocean_explorer region filter,PASS,618
+s10_global_ocean_explorer offline JavaScript,PASS,[]
+s13_ocean_time_explorer row counts,PASS,898 observations from 9 accession studies · pieces/m³ of water
+s13_ocean_time_explorer study filter,PASS,618
+s13_ocean_time_explorer region filter,PASS,618
+s13_ocean_time_explorer equal-accession medians,PASS,"[1.740337, 0.012576, 0.040999999999999995, 1.6516414999999998, 1.415722, 0.056606500000000004]"
+s13_ocean_time_explorer offline JavaScript,PASS,[]
+reports/final/Microplastics_Integrated_Report.html content fits,PASS,[]
+presentations/Microplastics_Final_Presentation.html content fits,PASS,[]
