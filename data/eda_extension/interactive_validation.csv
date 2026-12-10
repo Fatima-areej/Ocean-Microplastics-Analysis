@@ -1,0 +1,10 @@
+test,passed,evidence
+s10_global_ocean_explorer.html combined filters,True,898 observations from 9 accession studies · pieces/m³ of water
+s10_global_ocean_explorer.html hover evidence,True,111
+s10_global_ocean_explorer.html offline rendering and setting units,True,98 observations from 3 accession studies · pieces/kg dry sediment
+s10_global_ocean_explorer.html axis titles,True,"{'xaxis': 'Longitude (°)', 'yaxis': 'Latitude (°)'}"
+s13_ocean_time_explorer.html combined filters,True,898 observations from 9 accession studies · pieces/m³ of water
+s13_ocean_time_explorer.html medians and gaps,True,"[1.764996, 0.012576, 0.0427025, 0.383834, 1.23, 0.056606500000000004]"
+s13_ocean_time_explorer.html offline rendering and setting units,True,76 observations from 3 accession studies · pieces/kg dry sediment
+s13_ocean_time_explorer.html axis titles,True,"{'xaxis': 'Year', 'yaxis': 'pieces/kg dry sediment'}"
+s13_ocean_time_explorer.html quartile bands do not bridge missing years,True,"[[2019, 2020], [2022]]"

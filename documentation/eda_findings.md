@@ -3,7 +3,9 @@
 This is a running record of what the exploratory analysis found. Each finding lists its evidence and its status, so the report and presentation only use results we have actually checked.
 
 **Notebook:** `Ocean_Microplastics_EDA.ipynb`
-**Charts:** `figures/eda/`
+**Charts:** `figures/eda/` and `figures/eda_extension/`
+
+Sections 7?19 broaden the analyses described below. See the [extension report](eda_extension_report.md), the [findings with limitations](global_pollution_findings.md) and the [findings evidence index](global_findings_evidence_index.csv).
 
 **Status key**
 * **Confirmed** means the chart and numbers clearly support it.
@@ -20,13 +22,13 @@ This is a running record of what the exploratory analysis found. Each finding li
 | 1.1 | Ocean water and Nurdle Patrol make up 96% of the data. Sediment (580) and Beach (406) are small. | Samples per setting chart, overview table | Confirmed |
 | 1.2 | A few studies dominate. Law et al. 2010 alone is 36% of ocean water samples, and two papers make up half. One study is 51% of Beach. | Top studies chart, dominance table | Confirmed |
 | 1.3 | The settings cover different time windows. Ocean water spans 1972 to 2024, while Nurdle Patrol (2018 to 2026), Sediment and Beach (2015 to 2022) are recent. Early ocean water years are thin. | Samples per year chart, decade table | Confirmed |
-| 1.4 | Coverage is very uneven. The Atlantic holds about two thirds of all samples and the Southern Ocean only 27. Country is never recorded for ocean water. | Sample map, ocean and latitude tables | Confirmed |
-| 1.5 | Nurdle Patrol is centred on Texas (40% of its samples) and includes 1,387 freshwater samples from the Great Lakes and nearby rivers, which is why their ocean is unknown. | State table, site names | Confirmed |
+| 1.4 | Coverage is very uneven. The Atlantic holds about two thirds of all samples and the Southern Ocean only 27. Only four water records have a country label in the analytical extract. | Sample map, ocean and latitude tables | Confirmed |
+| 1.5 | Nurdle Patrol is centred on Texas (40% of samples). Great Lakes and river site names establish freshwater context for some records. The unresolved ocean marker gives no freshwater evidence. | State and site names, Section 17 | Confirmed |
 
 **What this means for later sections**
 * Trends must weight studies fairly, using the study month summary.
 * Every chart shows sample counts.
-* Geography is grouped by ocean or latitude band, never by country.
+* Water analyses use basin, position or geographic bands. The expanded Nurdle Patrol analysis also uses recorded country and state.
 * Beach and Sediment results are supporting evidence only.
 * Nurdle Patrol freshwater sites should be labelled or analysed separately.
 
@@ -40,10 +42,10 @@ This is a running record of what the exploratory analysis found. Each finding li
 |---|---|---|---|
 | 2.1 | Values span up to 8 orders of magnitude. The ocean water mean is about 4,600 times its median, so medians and log scales are required. | Raw versus log chart, summary table | Confirmed |
 | 2.2 | Ocean water is several method distributions stacked together. Typical non zero values range from about 0.02 (Neuston net) to about 6 (pump) pieces per m³. Several methods come from a single study, so method and study cannot always be separated. | Method histograms, method table | Confirmed |
-| 2.3 | Zeros mean different things in different studies. The zero share ranges from 0% to 61% by study, and the water checked per sample ranges from about 1 m³ to about 1,500 m³. The link between the two is weak (correlation minus 0.33). | Zero share chart, resolution scatter | Needs care |
-| 2.4 | The highest ocean water values all come from very fine mesh studies (0.02 to 0.075 mm), so they are real measurements. Medians do not follow mesh size neatly, because mesh is tangled with study and method. | Top values table, mesh box plot | Needs care |
+| 2.3 | Study zero shares range from 0% to 61%. Their correlation with the reciprocal of the study's smallest positive value is ?0.33. This reciprocal summarizes reported concentrations. It cannot establish filtered volumes or detection limits. | Zero-share chart, resolution scatter | Needs care |
+| 2.4 | The largest recorded values come from fine-mesh studies (0.02?0.075 mm). Mesh, study and method vary together. Extreme records retain their review status. | Largest values and mesh plot | Needs care |
 | 2.5 | Nurdle Patrol follows a consistent protocol (74% of searches last 10 minutes, 64% by one volunteer). Counts show only mild rounding. Timestamps hold the date only, with no real time of day. | Recording charts, rounding check | Confirmed |
-| 2.6 | Nurdle pellets are extremely concentrated. 62 searches (0.6%) hold 81% of all pellets counted. The biggest hauls come from industrial sites such as rail lines, a barge canal, the Texas City dike and port areas. | Top counts table, site name check | Confirmed (the industrial link is a pointer, not proof) |
+| 2.6 | The 62 largest searches (0.6%) contribute 81% of the summed standardized amounts. High values occur at several named industrial sites. These measurements and site names cannot establish physical pellet totals or sources. | Top standardized values, site names | Needs care |
 
 **For the ethics and limitations section:** zeros are not comparable across studies, method and study are inseparable for several methods, means would badly mislead, and Nurdle Patrol has no usable time of day.
 
@@ -55,7 +57,7 @@ This is a running record of what the exploratory analysis found. Each finding li
 |---|---|---|---|
 | 3.1 | Method and study are tangled. 12 of the 18 largest studies used a single method, and 11 of 17 methods come from only one study. Only Manta and Neuston nets are used widely. | Study by method heatmap | Confirmed |
 | 3.2 | Who measured explains far more than which ocean. Study alone explains 75% of the variation in log concentration, method 65%, year 31%, ocean basin 2%. Inside studies, local place explains the most (41%). | Lollipop chart of explained variation | Confirmed (association, not cause) |
-| 3.3 | The Manta versus Neuston gap is mostly about where and when. Pooled, Manta reads 24 times higher. In 18 grid cells sampled by both nets in the same year, the typical ratio is about 1.1. Gaps grow when the nets were used years apart. | Bar chart of the gap in three comparisons, table of 45 overlap cells | Confirmed |
+| 3.3 | The pooled Manta-to-Neuston ratio is 24. For 18 shared five-degree cells with median sample years within one year, it is about 1.1. The rows describe broad geographic and temporal overlap. | Net comparisons, overlap table | Confirmed for these summaries |
 | 3.4 | Sample volume alone can create a 30 times gap. In Kanhai et al. 2018 (Arctic), the CTD bottle reports in steps of 21 and the pump in steps of 0.5 at the same 8 m depth. Within the CTD, depth shows no clear pattern, so an apparent rise with depth is really a change of tool. | Bar charts by tool and by depth, value steps | Confirmed (single study) |
 
 **Correction to an earlier remark.** The early look suggested Arctic values rise with depth. That was a change of tool, not of depth.
@@ -85,8 +87,8 @@ This is a running record of what the exploratory analysis found. Each finding li
 
 | # | Finding | Evidence | Status |
 |---|---|---|---|
-| 5.1 | Within each net, the subtropical gyre latitudes (20 to 40 degrees) have the highest values. For Manta nets, 20 to 40 degrees north has a median of 0.93 pieces per m³ (1,630 samples, 16 studies), over three times any other band. | Bar charts by latitude band, per net | Confirmed (northern band includes the Mediterranean) |
-| 5.2 | Nurdle Patrol has a real summer dip. Under controlled conditions (Texas, one volunteer, 10 minutes, 3,053 searches) July is lowest at 7 pellets and September and October highest at 30. | Line chart, year by month heatmap | Confirmed (about two to four times, not six) |
+| 5.1 | Among Manta records, the pooled 20?40? N band has a median of 0.93 pieces/m? (1,630 samples, 16 studies). The band includes the Mediterranean. Later offshore proxy contrasts point in different directions across basins. | Latitude-band profiles, Section 12 | Needs care |
+| 5.2 | Among Texas searches with one volunteer and ten minutes (3,053 searches), July has a median of 7 standardized pieces/10 min and September and October each 30. Sites and participation can still change by month. | Line chart, year by month heatmap | Needs care |
 | 5.3 | The Nurdle Patrol decline is partly the programme changing. Texas went from 71% of searches (2019) to 7% (2025) and solo searches from 84% to about 50 to 60%. But the controlled Texas line also fell from 32 to about 8 to 10 before partly recovering. | Two panel line chart, state table | Needs care |
 | 5.4 | Bigger teams find fewer pellets in total (15 alone, 3 for six or more), so pellets per volunteer minute exaggerates the gap more than a hundred times. | Bar charts by team size | Confirmed |
 | 5.5 | Hotspots cluster around Galveston Bay and the Texas and Louisiana industrial coast. The Texas City dike has a median of 16,135 pellets per search. | Interactive hotspot map, top sites table | Confirmed |
@@ -104,7 +106,7 @@ This is a running record of what the exploratory analysis found. Each finding li
 |---|---|---|---|
 | 6.1 | Year, mesh size and sample depth moved together (mesh vs year minus 0.68, depth vs year 0.43). Concentration correlates with year (0.43) and mesh (minus 0.42) about equally, so their effects cannot be separated. Month correlates with nothing. | Spearman correlation heatmap | Confirmed |
 | 6.2 | The Part 3 PCA captures sampling era and tool, not pollution. PC1 (27%) lines up with year (minus 0.69), mesh (0.73) and concentration (minus 0.62), and its median falls from 2.38 in the 1970s to minus 0.77 in the 2020s. PC2 (16%) is latitude (0.83). | PCA scatter coloured by method, correlation table | Confirmed |
-| 6.3 | Concentration classes are separate number bins for each setting. The cut off for High is about 1 in ocean water, 41 in Nurdle Patrol, 155 in sediment and 31,600 on beaches. Very Low means zero in ocean water and Nurdle Patrol. | Bar chart of High cut offs, stacked bar of class shares, class range table | Confirmed |
+| 6.3 | The observed minima for High are about 1 in water, 41 in Nurdle Patrol, 155 in sediment and 31,600 on beaches. Published boundaries require source documentation. Positive water observations can be classified Very Low. | Observed class minima and class range table | Needs care |
 | 6.4 | Sediment and Beach repeat the protocol lesson. Sediment medians range from about 5 (stainless steel corer) to 576 (metal spoon) pieces per kg. Beach study medians range from 0 to 21,840, and each ocean is mostly one or two studies. | Box plots by tool and by study, ocean tables | Confirmed (small samples) |
 | 6.5 | Before 2010 only the Atlantic (about 6,100 samples) and Pacific (about 2,400) are covered, and the Pacific has only 72 samples from the 1970s to the 1990s. The Indian, Arctic and Southern Oceans start in 2010, and the Southern Ocean has 27 samples in total. Possible replicates are 14% of Beach, and about 10% of ocean water values are flagged as extreme. | Ocean by decade heatmap, quality flag table | Confirmed |
 
@@ -118,7 +120,7 @@ This is a running record of what the exploratory analysis found. Each finding li
 |---|---|---|
 | The apparent rise in ocean water concentration after 2010 mostly reflects a switch from Neuston nets to Manta nets, and the real rate of increase cannot be established from this data | Section 4 | **Confirmed** (see 4.2 to 4.6) |
 | Differences between studies and sampling protocols explain more of the variation than place or time | Section 3 | **Confirmed** (see 3.2 and 3.3) |
-| Nurdle Patrol finds fewer pellets in summer, in most years | Section 5 | **Confirmed** (about two to four times under controlled conditions) |
+| Does the Texas Nurdle Patrol seasonal pattern appear in other regions? | Sections 5 and 17 | **Regional evidence**. Comparable effort is available outside Texas with different site and participation coverage. |
 | The drop in Nurdle Patrol numbers from 2019 onwards reflects who takes part rather than cleaner beaches | Section 5 | **Partly confirmed** (Texas alone also fell) |
 | Nurdle hotspots cluster around industrial and shipping sites on the Gulf Coast | Section 5 | **Confirmed** |
 

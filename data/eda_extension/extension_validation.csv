@@ -1,0 +1,14 @@
+test,passed,evidence
+analytical rows reconcile,True,28588
+all five ocean profiles present,True,"Atlantic Ocean, Pacific Ocean, Indian Ocean, Arctic Ocean, Southern Ocean"
+no date-review rows in temporal inputs,True,16867
+equal-area grid has consistent area and row count,True,694
+coastline distances bounded and nonnegative,True,21917
+coastline handles antimeridian and excludes fictional Null Island,True,"572.42 km, 55.18 km, 55.28 km"
+hemisphere seasons invert,True,"January at 40 N, 40 S and equator"
+candidate thresholds respected,True,0
+no unsupported temporal slopes,True,103
+stratified sample preserves strata and unique IDs,True,2470
+all scientific Beach rows eligible,True,406
+s10_global_ocean_explorer.html embeds interactive data,True,7253311
+s13_ocean_time_explorer.html embeds interactive data,True,7243052

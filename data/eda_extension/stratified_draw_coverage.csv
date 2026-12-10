@@ -1,0 +1,129 @@
+ocean,sampling_method,period,ncei_accession_number,full_n,sampled_n,seed,cap
+Arctic Ocean,CTD rosette sampler,2015,270539,48,25,20261210,25
+Arctic Ocean,Grab sample,2010,211009,1,1,20261210,25
+Arctic Ocean,Grab sample,2015,211009,31,25,20261210,25
+Arctic Ocean,Intake seawater pump,2015,270539,58,25,20261210,25
+Arctic Ocean,Intake seawater pump,2015,277532,60,25,20261210,25
+Arctic Ocean,Manta net,2010,314177,21,21,20261210,25
+Arctic Ocean,Manta net,2010,314179,42,25,20261210,25
+Arctic Ocean,Manta net,2015,259525,5,5,20261210,25
+Arctic Ocean,Manta net,2015,276422,36,25,20261210,25
+Arctic Ocean,Manta net,2020,276422,35,25,20261210,25
+Arctic Ocean,Neuston net,2015,259526,48,25,20261210,25
+Atlantic Ocean,Aluminum bucket,2015,276482,57,25,20261210,25
+Atlantic Ocean,Glass jar,2020,291179,1,1,20261210,25
+Atlantic Ocean,Grab sample,2010,211009,629,25,20261210,25
+Atlantic Ocean,Grab sample,2015,211009,250,25,20261210,25
+Atlantic Ocean,Intake seawater pump,2015,170967,56,25,20261210,25
+Atlantic Ocean,Intake seawater pump,2015,270542,76,25,20261210,25
+Atlantic Ocean,Manta net,2010,259524,14,14,20261210,25
+Atlantic Ocean,Manta net,2010,260245,88,25,20261210,25
+Atlantic Ocean,Manta net,2010,270520,33,25,20261210,25
+Atlantic Ocean,Manta net,2010,270530,124,25,20261210,25
+Atlantic Ocean,Manta net,2010,276422,161,25,20261210,25
+Atlantic Ocean,Manta net,2010,314556,10,10,20261210,25
+Atlantic Ocean,Manta net,2015,253140,21,21,20261210,25
+Atlantic Ocean,Manta net,2015,259524,59,25,20261210,25
+Atlantic Ocean,Manta net,2015,260245,20,20,20261210,25
+Atlantic Ocean,Manta net,2015,270528,71,25,20261210,25
+Atlantic Ocean,Manta net,2015,275966,24,24,20261210,25
+Atlantic Ocean,Manta net,2015,276019,10,10,20261210,25
+Atlantic Ocean,Manta net,2015,276422,226,25,20261210,25
+Atlantic Ocean,Manta net,2015,279322,34,25,20261210,25
+Atlantic Ocean,Manta net,2015,279323,20,20,20261210,25
+Atlantic Ocean,Manta net,2015,284765,32,25,20261210,25
+Atlantic Ocean,Manta net,2015,294865,20,20,20261210,25
+Atlantic Ocean,Manta net,2015,295115,11,11,20261210,25
+Atlantic Ocean,Manta net,2020,253923,124,25,20261210,25
+Atlantic Ocean,Manta net,2020,259524,3,3,20261210,25
+Atlantic Ocean,Manta net,2020,276265,36,25,20261210,25
+Atlantic Ocean,Manta net,2020,276422,507,25,20261210,25
+Atlantic Ocean,Manta net,2020,277995,18,18,20261210,25
+Atlantic Ocean,Neuston net,1985,211007,338,25,20261210,25
+Atlantic Ocean,Neuston net,1990,211007,1607,25,20261210,25
+Atlantic Ocean,Neuston net,1995,211007,1911,25,20261210,25
+Atlantic Ocean,Neuston net,2000,211007,1455,25,20261210,25
+Atlantic Ocean,Neuston net,2005,211007,824,25,20261210,25
+Atlantic Ocean,Neuston net,2005,211008,1,1,20261210,25
+Atlantic Ocean,Neuston net,2010,253450,74,25,20261210,25
+Atlantic Ocean,Neuston net,2010,259692,103,25,20261210,25
+Atlantic Ocean,Neuston net,2010,275968,220,25,20261210,25
+Atlantic Ocean,Neuston net,2010,314180,39,25,20261210,25
+Atlantic Ocean,Neuston net,2010,314557,17,17,20261210,25
+Atlantic Ocean,Neuston net,2015,253447,46,25,20261210,25
+Atlantic Ocean,Neuston net,2015,259692,256,25,20261210,25
+Atlantic Ocean,Neuston net,2015,279324,36,25,20261210,25
+Atlantic Ocean,Neuston net,2015,289355,4,4,20261210,25
+Atlantic Ocean,Neuston net,2020,259692,39,25,20261210,25
+Atlantic Ocean,Plankton net,2010,314555,12,12,20261210,25
+Atlantic Ocean,Plankton net,2010,314559,37,25,20261210,25
+Atlantic Ocean,Plankton net,2015,285700,34,25,20261210,25
+Atlantic Ocean,Plankton net,2015,291180,6,6,20261210,25
+Atlantic Ocean,Plankton net,2015,314555,12,12,20261210,25
+Atlantic Ocean,Plankton net,2020,291179,1,1,20261210,25
+Atlantic Ocean,Pump,2010,314176,563,25,20261210,25
+Atlantic Ocean,Van Dorn sampler,2015,285700,181,25,20261210,25
+Indian Ocean,AVANI net,2010,275967,18,18,20261210,25
+Indian Ocean,Grab sample,2010,211009,1,1,20261210,25
+Indian Ocean,Grab sample,2015,211009,36,25,20261210,25
+Indian Ocean,Intake seawater pump,2015,170967,7,7,20261210,25
+Indian Ocean,Manta net,2010,252260,39,25,20261210,25
+Indian Ocean,Manta net,2010,275967,18,18,20261210,25
+Indian Ocean,Manta net,2015,276422,37,25,20261210,25
+Indian Ocean,Manta net,2015,277997,9,9,20261210,25
+Indian Ocean,Manta net,2015,277998,15,15,20261210,25
+Indian Ocean,Manta net,2015,296746,8,8,20261210,25
+Indian Ocean,Manta net,2020,277997,9,9,20261210,25
+Indian Ocean,Manta net,2020,277998,30,25,20261210,25
+Indian Ocean,Manta net,2020,295694,6,6,20261210,25
+Indian Ocean,Neuston net,2010,252260,30,25,20261210,25
+Indian Ocean,Neuston net,2010,275968,124,25,20261210,25
+Indian Ocean,Neuston net,2015,253447,15,15,20261210,25
+Indian Ocean,Plankton net,2020,282701,72,25,20261210,25
+Indian Ocean,Stainless steel bucket,2015,295696,11,11,20261210,25
+Indian Ocean,Steel bucket,2020,313391,17,17,20261210,25
+Indian Ocean,Steel bucket,2020,313392,12,12,20261210,25
+Indian Ocean,Steel bucket,2020,313393,14,14,20261210,25
+Pacific Ocean,AVANI net,2015,275967,18,18,20261210,25
+Pacific Ocean,Bongo net,2020,305567,33,25,20261210,25
+Pacific Ocean,Grab sample,2010,211009,139,25,20261210,25
+Pacific Ocean,Grab sample,2015,211009,288,25,20261210,25
+Pacific Ocean,Intake seawater pump,2015,170967,25,25,20261210,25
+Pacific Ocean,Manta net,1985,253448,23,23,20261210,25
+Pacific Ocean,Manta net,1995,253448,5,5,20261210,25
+Pacific Ocean,Manta net,2000,253448,6,6,20261210,25
+Pacific Ocean,Manta net,2005,253448,128,25,20261210,25
+Pacific Ocean,Manta net,2010,252260,90,25,20261210,25
+Pacific Ocean,Manta net,2010,253448,28,25,20261210,25
+Pacific Ocean,Manta net,2010,276017,48,25,20261210,25
+Pacific Ocean,Manta net,2015,259525,8,8,20261210,25
+Pacific Ocean,Manta net,2015,276020,15,15,20261210,25
+Pacific Ocean,Manta net,2015,276021,18,18,20261210,25
+Pacific Ocean,Manta net,2015,276263,54,25,20261210,25
+Pacific Ocean,Manta net,2015,276264,618,25,20261210,25
+Pacific Ocean,Manta net,2015,276266,16,16,20261210,25
+Pacific Ocean,Manta net,2015,276422,141,25,20261210,25
+Pacific Ocean,Manta net,2015,314558,12,12,20261210,25
+Pacific Ocean,Manta net,2020,279321,16,16,20261210,25
+Pacific Ocean,Neuston net,1970,253448,44,25,20261210,25
+Pacific Ocean,Neuston net,2000,211008,724,25,20261210,25
+Pacific Ocean,Neuston net,2005,211008,1051,25,20261210,25
+Pacific Ocean,Neuston net,2005,275968,130,25,20261210,25
+Pacific Ocean,Neuston net,2005,314178,270,25,20261210,25
+Pacific Ocean,Neuston net,2010,211008,754,25,20261210,25
+Pacific Ocean,Neuston net,2010,252260,12,12,20261210,25
+Pacific Ocean,Neuston net,2010,275968,203,25,20261210,25
+Pacific Ocean,Neuston net,2010,279325,132,25,20261210,25
+Pacific Ocean,Neuston net,2015,253447,4,4,20261210,25
+Pacific Ocean,Neuston net,2015,275967,34,25,20261210,25
+Pacific Ocean,Neuston net,2015,276264,45,25,20261210,25
+Pacific Ocean,Niskin bottle,2015,294676,81,25,20261210,25
+Pacific Ocean,Plankton net,2015,276018,40,25,20261210,25
+Pacific Ocean,Plankton net,2020,280922,26,25,20261210,25
+Pacific Ocean,Stainless steel bucket,2015,276267,69,25,20261210,25
+Pacific Ocean,Stainless steel sampler,2015,280675,23,23,20261210,25
+Pacific Ocean,Surface water intake,2015,271964,5,5,20261210,25
+Southern Ocean,Grab sample,2010,211009,5,5,20261210,25
+Southern Ocean,Grab sample,2015,211009,9,9,20261210,25
+Southern Ocean,Neuston net,2010,275968,3,3,20261210,25
+Southern Ocean,Neuston net,2015,253447,10,10,20261210,25

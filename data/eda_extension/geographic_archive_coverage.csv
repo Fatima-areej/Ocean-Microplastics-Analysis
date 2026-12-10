@@ -1,0 +1,227 @@
+marine_setting,ocean,country,region,n,studies
+Beach,Atlantic Ocean,Albania,Mediterranean Sea,1,1
+Beach,Atlantic Ocean,Antigua and Barbuda,Caribbean Sea,2,1
+Beach,Atlantic Ocean,Ascension,Unknown,2,1
+Beach,Atlantic Ocean,Bahamas,Unknown,2,1
+Beach,Atlantic Ocean,Barbados,Caribbean Sea,2,1
+Beach,Atlantic Ocean,Bermuda,Unknown,1,1
+Beach,Atlantic Ocean,Brazil,Unknown,3,1
+Beach,Atlantic Ocean,Cape Verde,Unknown,3,1
+Beach,Atlantic Ocean,Cayman Islands,Caribbean Sea,10,1
+Beach,Atlantic Ocean,Dominican Republic,Caribbean Sea,1,1
+Beach,Atlantic Ocean,French Guiana,Unknown,2,1
+Beach,Atlantic Ocean,Gabon,Gulf of Guinea,1,1
+Beach,Atlantic Ocean,Gabon,Unknown,1,1
+Beach,Atlantic Ocean,Ghana,Gulf of Guinea,1,1
+Beach,Atlantic Ocean,Greece,Mediterranean Sea,2,1
+Beach,Atlantic Ocean,Guinea-Bissau,Unknown,1,1
+Beach,Atlantic Ocean,Israel,Mediterranean Sea,6,1
+Beach,Atlantic Ocean,Italy,Mediterranean Sea,11,1
+Beach,Atlantic Ocean,Montserrat,Caribbean Sea,3,1
+Beach,Atlantic Ocean,Nigeria,Gulf of Guinea,1,1
+Beach,Atlantic Ocean,Sao Tome and Principe,Gulf of Guinea,8,1
+Beach,Atlantic Ocean,Sao Tome and Principe,Unknown,4,1
+Beach,Atlantic Ocean,Sint Eustatius,Caribbean Sea,1,1
+Beach,Atlantic Ocean,Spain,Mediterranean Sea,3,1
+Beach,Atlantic Ocean,Spain,Unknown,50,1
+Beach,Atlantic Ocean,St Kitts and Nevis,Caribbean Sea,10,1
+Beach,Atlantic Ocean,Turkey,Mediterranean Sea,15,1
+Beach,Atlantic Ocean,US Virgin Islands,Caribbean Sea,2,1
+Beach,Atlantic Ocean,United States,Gulf of America (formerly Gulf of Mexico),15,1
+Beach,Atlantic Ocean,United States,Unknown,13,1
+Beach,Indian Ocean,Australia,Unknown,18,1
+Beach,Indian Ocean,Bangladesh,Bay of Bengal,60,1
+Beach,Indian Ocean,Chagos Archipelago,Unknown,1,1
+Beach,Indian Ocean,Israel,Red Sea,1,1
+Beach,Indian Ocean,Maldives,Laccadive Sea,1,1
+Beach,Indian Ocean,Mozambique,Mozambique Channel,2,1
+Beach,Indian Ocean,Oman,Arabian Sea,3,1
+Beach,Indian Ocean,Reunion,Unknown,2,1
+Beach,Indian Ocean,Saudi Arabia,Red Sea,4,1
+Beach,Indian Ocean,Seychelles,Unknown,6,1
+Beach,Indian Ocean,South Africa,Unknown,1,1
+Beach,Indian Ocean,Tanzania,Unknown,2,1
+Beach,Pacific Ocean,Australia,Coral Sea,2,1
+Beach,Pacific Ocean,Costa Rica,Unknown,6,1
+Beach,Pacific Ocean,Fiji,Unknown,5,1
+Beach,Pacific Ocean,Guatemala,Unknown,1,1
+Beach,Pacific Ocean,Hong Kong,South China Sea,1,1
+Beach,Pacific Ocean,Japan,Philippine Sea,1,1
+Beach,Pacific Ocean,Malaysia,Malacca Strait,1,1
+Beach,Pacific Ocean,Malaysia,Unknown,2,1
+Beach,Pacific Ocean,Mexico,Gulf of California,12,1
+Beach,Pacific Ocean,Mexico,Unknown,6,1
+Beach,Pacific Ocean,New Caledonia,Coral Sea,1,1
+Beach,Pacific Ocean,Panama,Unknown,1,1
+Beach,Pacific Ocean,Taiwan,East China Sea,84,2
+Beach,Pacific Ocean,Taiwan,South China Sea,4,1
+Beach,Pacific Ocean,United States,Unknown,1,1
+Nurdle Patrol,Arctic Ocean,Svalbard and Jan Mayen Islands,Greenland Sea,1,1
+Nurdle Patrol,Atlantic Ocean,Bahamas,Unknown,5,1
+Nurdle Patrol,Atlantic Ocean,Belize,Caribbean Sea,330,1
+Nurdle Patrol,Atlantic Ocean,Brazil,Unknown,4,1
+Nurdle Patrol,Atlantic Ocean,Canada,Bay of Fundy,16,1
+Nurdle Patrol,Atlantic Ocean,Canada,Unknown,1,1
+Nurdle Patrol,Atlantic Ocean,Colombia,Caribbean Sea,1,1
+Nurdle Patrol,Atlantic Ocean,Costa Rica,Caribbean Sea,7,1
+Nurdle Patrol,Atlantic Ocean,Cuba,Caribbean Sea,7,1
+Nurdle Patrol,Atlantic Ocean,Cuba,Unknown,13,1
+Nurdle Patrol,Atlantic Ocean,Cyprus,Mediterranean Sea,2,1
+Nurdle Patrol,Atlantic Ocean,Dominican Republic,Unknown,1,1
+Nurdle Patrol,Atlantic Ocean,Equatorial Guinea,Gulf of Guinea,1,1
+Nurdle Patrol,Atlantic Ocean,France,Bay of Biscay,18,1
+Nurdle Patrol,Atlantic Ocean,France,Celtic Sea,5,1
+Nurdle Patrol,Atlantic Ocean,France,English Channel,1,1
+Nurdle Patrol,Atlantic Ocean,France,Mediterranean Sea,3,1
+Nurdle Patrol,Atlantic Ocean,Ghana,Gulf of Guinea,7,1
+Nurdle Patrol,Atlantic Ocean,Greece,Mediterranean Sea,6,1
+Nurdle Patrol,Atlantic Ocean,Ireland,Unknown,2,1
+Nurdle Patrol,Atlantic Ocean,Italy,Mediterranean Sea,7,1
+Nurdle Patrol,Atlantic Ocean,Jamaica,Caribbean Sea,1,1
+Nurdle Patrol,Atlantic Ocean,Malta,Mediterranean Sea,2,1
+Nurdle Patrol,Atlantic Ocean,Mexico,Caribbean Sea,192,1
+Nurdle Patrol,Atlantic Ocean,Mexico,Gulf of America (formerly Gulf of Mexico),367,1
+Nurdle Patrol,Atlantic Ocean,Namibia,Unknown,2,1
+Nurdle Patrol,Atlantic Ocean,Nigeria,Gulf of Guinea,3,1
+Nurdle Patrol,Atlantic Ocean,Panama,Caribbean Sea,1,1
+Nurdle Patrol,Atlantic Ocean,Portugal,Unknown,1,1
+Nurdle Patrol,Atlantic Ocean,Puerto Rico,Unknown,1,1
+Nurdle Patrol,Atlantic Ocean,Senegal,Unknown,1,1
+Nurdle Patrol,Atlantic Ocean,South Africa,Unknown,3,1
+Nurdle Patrol,Atlantic Ocean,Spain,Mediterranean Sea,4,1
+Nurdle Patrol,Atlantic Ocean,Spain,Unknown,3,1
+Nurdle Patrol,Atlantic Ocean,United Kingdom,Bristol Channel,11,1
+Nurdle Patrol,Atlantic Ocean,United Kingdom,English Channel,9,1
+Nurdle Patrol,Atlantic Ocean,United Kingdom,Irish Sea and St. George's Channel,1,1
+Nurdle Patrol,Atlantic Ocean,United Kingdom,Mediterranean Sea,1,1
+Nurdle Patrol,Atlantic Ocean,United Kingdom,North Sea,3,1
+Nurdle Patrol,Atlantic Ocean,United States,Caribbean Sea,9,1
+Nurdle Patrol,Atlantic Ocean,United States,Gulf of America (formerly Gulf of Mexico),5451,1
+Nurdle Patrol,Atlantic Ocean,United States,Unknown,1514,1
+Nurdle Patrol,Atlantic Ocean,Virgin Islands (British),Caribbean Sea,1,1
+Nurdle Patrol,Indian Ocean,India,Arabian Sea,2,1
+Nurdle Patrol,Indian Ocean,Kenya,Unknown,3,1
+Nurdle Patrol,Indian Ocean,Maldives,Laccadive Sea,1,1
+Nurdle Patrol,Indian Ocean,Mozambique,Mozambique Channel,2,1
+Nurdle Patrol,Indian Ocean,South Africa,Unknown,2,1
+Nurdle Patrol,Indian Ocean,Sri Lanka,Laccadive Sea,3,1
+Nurdle Patrol,Indian Ocean,United Arab Emirates,Persian Gulf,1,1
+Nurdle Patrol,Pacific Ocean,Australia,Bass Strait,13,1
+Nurdle Patrol,Pacific Ocean,Australia,Tasman Sea,12,1
+Nurdle Patrol,Pacific Ocean,Chile,Unknown,4,1
+Nurdle Patrol,Pacific Ocean,Costa Rica,Unknown,16,1
+Nurdle Patrol,Pacific Ocean,Ecuador,Unknown,3,1
+Nurdle Patrol,Pacific Ocean,Guatemala,Unknown,1,1
+Nurdle Patrol,Pacific Ocean,Hong Kong,South China Sea,2,1
+Nurdle Patrol,Pacific Ocean,Japan,Unknown,1,1
+Nurdle Patrol,Pacific Ocean,Mexico,Gulf of California,49,1
+Nurdle Patrol,Pacific Ocean,Mexico,Unknown,41,1
+Nurdle Patrol,Pacific Ocean,New Zealand,Tasman Sea,2,1
+Nurdle Patrol,Pacific Ocean,New Zealand,Unknown,1,1
+Nurdle Patrol,Pacific Ocean,Nicaragua,Unknown,3,1
+Nurdle Patrol,Pacific Ocean,Taiwan,South China Sea,1,1
+Nurdle Patrol,Pacific Ocean,United States,Coastal Waters of Southeast Alaska and British Columbia,118,1
+Nurdle Patrol,Pacific Ocean,United States,Gulf of Alaska,2,1
+Nurdle Patrol,Pacific Ocean,United States,Unknown,925,1
+Nurdle Patrol,Pacific Ocean,United States minor outlying islands,Coastal Waters of Southeast Alaska and British Columbia,1,1
+Nurdle Patrol,Unknown,Canada,Unknown,360,1
+Nurdle Patrol,Unknown,Ethiopia,Unknown,1,1
+Nurdle Patrol,Unknown,Germany,Unknown,1,1
+Nurdle Patrol,Unknown,Kenya,Unknown,1,1
+Nurdle Patrol,Unknown,United Kingdom,Unknown,1,1
+Nurdle Patrol,Unknown,United States,Unknown,1023,1
+Ocean sediment,Atlantic Ocean,Spain,Mediterranean Sea,14,1
+Ocean sediment,Atlantic Ocean,United States,Unknown,83,1
+Ocean sediment,Atlantic Ocean,Unknown,Celtic Sea,20,2
+Ocean sediment,Atlantic Ocean,Unknown,Gulf of America (formerly Gulf of Mexico),9,1
+Ocean sediment,Atlantic Ocean,Unknown,Irish Sea and St. George's Channel,3,1
+Ocean sediment,Atlantic Ocean,Unknown,Mediterranean Sea,52,3
+Ocean sediment,Atlantic Ocean,Unknown,Unknown,167,5
+Ocean sediment,Indian Ocean,Oman,Gulf of Oman,7,1
+Ocean sediment,Indian Ocean,Tanzania,Unknown,10,1
+Ocean sediment,Indian Ocean,Unknown,Bay of Bengal,45,1
+Ocean sediment,Indian Ocean,Unknown,Laccadive Sea,72,1
+Ocean sediment,Pacific Ocean,New Zealand,Tasman Sea,30,1
+Ocean sediment,Pacific Ocean,New Zealand,Unknown,28,1
+Ocean sediment,Pacific Ocean,Unknown,East China Sea,26,1
+Ocean sediment,Pacific Ocean,Unknown,Unknown,14,1
+Ocean water,Arctic Ocean,Unknown,Baffin Bay,9,2
+Ocean water,Arctic Ocean,Unknown,Barents Sea,21,5
+Ocean water,Arctic Ocean,Unknown,Beaufort Sea,7,3
+Ocean water,Arctic Ocean,Unknown,Chukchi Sea,3,3
+Ocean water,Arctic Ocean,Unknown,Davis Strait,21,3
+Ocean water,Arctic Ocean,Unknown,East Siberian Sea,25,3
+Ocean water,Arctic Ocean,Unknown,Greenland Sea,51,5
+Ocean water,Arctic Ocean,Unknown,Hudson Strait,1,1
+Ocean water,Arctic Ocean,Unknown,Kara Sea,42,3
+Ocean water,Arctic Ocean,Unknown,Laptev Sea,39,3
+Ocean water,Arctic Ocean,Unknown,Northwestern Passages,29,3
+Ocean water,Arctic Ocean,Unknown,Norwegian Sea,34,3
+Ocean water,Arctic Ocean,Unknown,Unknown,98,6
+Ocean water,Arctic Ocean,Unknown,White Sea,5,2
+Ocean water,Atlantic Ocean,Spain,Mediterranean Sea,4,1
+Ocean water,Atlantic Ocean,Unknown,Baltic Sea,14,1
+Ocean water,Atlantic Ocean,Unknown,Bay of Biscay,38,4
+Ocean water,Atlantic Ocean,Unknown,Black Sea,34,2
+Ocean water,Atlantic Ocean,Unknown,Caribbean Sea,1805,4
+Ocean water,Atlantic Ocean,Unknown,Celtic Sea,160,6
+Ocean water,Atlantic Ocean,Unknown,Coastal Waters of Florida,15,2
+Ocean water,Atlantic Ocean,Unknown,English Channel,22,4
+Ocean water,Atlantic Ocean,Unknown,Florida Keys National Marine Sanctuary,9,1
+Ocean water,Atlantic Ocean,Unknown,Gulf of America (formerly Gulf of Mexico),317,3
+Ocean water,Atlantic Ocean,Unknown,Gulf of Bothnia,1,1
+Ocean water,Atlantic Ocean,Unknown,Gulf of St. Lawrence,29,3
+Ocean water,Atlantic Ocean,Unknown,Inner Seas off the West Coast of Scotland,263,3
+Ocean water,Atlantic Ocean,Unknown,Irish Sea and St. George's Channel,22,1
+Ocean water,Atlantic Ocean,Unknown,Kattegat,5,2
+Ocean water,Atlantic Ocean,Unknown,Labrador Sea,3,1
+Ocean water,Atlantic Ocean,Unknown,Mediterranean Sea,1318,21
+Ocean water,Atlantic Ocean,Unknown,New York Bight,17,2
+Ocean water,Atlantic Ocean,Unknown,North Sea,261,5
+Ocean water,Atlantic Ocean,Unknown,Norwegian Sea,1,1
+Ocean water,Atlantic Ocean,Unknown,Rio de La Plata,3,2
+Ocean water,Atlantic Ocean,Unknown,Skagerrak Strait,6,3
+Ocean water,Atlantic Ocean,Unknown,Stellwagen Bank National Marine Sanctuary,52,1
+Ocean water,Atlantic Ocean,Unknown,Unknown,6272,18
+Ocean water,Indian Ocean,Unknown,Andaman Sea,15,2
+Ocean water,Indian Ocean,Unknown,Arabian Sea,43,3
+Ocean water,Indian Ocean,Unknown,Arafura Sea,18,2
+Ocean water,Indian Ocean,Unknown,Bay of Bengal,97,5
+Ocean water,Indian Ocean,Unknown,Great Australian Bight,53,3
+Ocean water,Indian Ocean,Unknown,Laccadive Sea,72,1
+Ocean water,Indian Ocean,Unknown,Mozambique Channel,21,2
+Ocean water,Indian Ocean,Unknown,Red Sea,1,1
+Ocean water,Indian Ocean,Unknown,Timor Sea,11,2
+Ocean water,Indian Ocean,Unknown,Unknown,197,10
+Ocean water,Pacific Ocean,Unknown,Bali Sea,1,1
+Ocean water,Pacific Ocean,Unknown,Bass Strait,5,2
+Ocean water,Pacific Ocean,Unknown,Bering Sea,29,3
+Ocean water,Pacific Ocean,Unknown,Bismarck Sea,2,1
+Ocean water,Pacific Ocean,Unknown,Celebes Sea,1,1
+Ocean water,Pacific Ocean,Unknown,Channel Islands National Marine Sanctuary,3,2
+Ocean water,Pacific Ocean,Unknown,Coastal Waters of Southeast Alaska and British Columbia,48,3
+Ocean water,Pacific Ocean,Unknown,Coral Sea,112,7
+Ocean water,Pacific Ocean,Unknown,East China Sea,37,3
+Ocean water,Pacific Ocean,Unknown,Flores Sea,3,1
+Ocean water,Pacific Ocean,Unknown,Greater Farallones National Marine Sanctuary,2,2
+Ocean water,Pacific Ocean,Unknown,Gulf of Alaska,51,1
+Ocean water,Pacific Ocean,Unknown,Gulf of California,26,2
+Ocean water,Pacific Ocean,Unknown,Gulf of Thailand,1,1
+Ocean water,Pacific Ocean,Unknown,Halmahera Sea,4,2
+Ocean water,Pacific Ocean,Unknown,Hawaiian Islands Humpback Whale National Marine Sanctuary,1,1
+Ocean water,Pacific Ocean,Unknown,Inland Sea,5,1
+Ocean water,Pacific Ocean,Unknown,Java Sea,4,1
+Ocean water,Pacific Ocean,Unknown,Malacca Strait,2,1
+Ocean water,Pacific Ocean,Unknown,Molukka Sea,3,1
+Ocean water,Pacific Ocean,Unknown,Monterey Bay National Marine Sanctuary,11,2
+Ocean water,Pacific Ocean,Unknown,Olympic Coast National Marine Sanctuary,2,1
+Ocean water,Pacific Ocean,Unknown,Papahanaumokuakea Marine National Monument,5,1
+Ocean water,Pacific Ocean,Unknown,Philippine Sea,146,5
+Ocean water,Pacific Ocean,Unknown,Savu Sea,2,1
+Ocean water,Pacific Ocean,Unknown,Sea of Japan,2,1
+Ocean water,Pacific Ocean,Unknown,Solomon Sea,6,1
+Ocean water,Pacific Ocean,Unknown,South China Sea,115,6
+Ocean water,Pacific Ocean,Unknown,Sulu Sea,2,1
+Ocean water,Pacific Ocean,Unknown,Tasman Sea,102,4
+Ocean water,Pacific Ocean,Unknown,Unknown,4643,21
+Ocean water,Southern Ocean,Unknown,Unknown,27,3

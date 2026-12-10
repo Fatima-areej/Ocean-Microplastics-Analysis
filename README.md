@@ -94,3 +94,11 @@ The 712 shared-endpoint assignments remain unresolved. Additionally, 487 Beach r
 NCEI metadata supplies periods for 95 of 96 accessions. There are 147 outside-period timestamps and seven records with unavailable period metadata: date_review_flag is true for 154 records. All timestamps remain unchanged; metadata may be stale. The input extraction date is undocumented, so no extraction cutoff was invented. Join support and review these cases before date-dependent analysis. possible_replicate_flag identifies 1,421 retained rows with repeated scientific attributes, not proven duplicate observations. numerical_source_review_flag identifies protocol/value candidates; a flag is not proof of invalidity.
 
 Use load_cleaned_csv(path, schema_path, allow_subset=True) for either visualization export; the full master uses the default strict schema. The loader validates nullable types and flags and blocks summary eligibility for unverified unit conversions. Normal reruns use cached source evidence offline. scripts/review_cleaning_sources.py optionally refreshes NCEI/Crossref evidence over the network; refreshes need review before adopting changed source periods. No numerical imputation, new record removal, winsorization or reduction was performed.
+
+
+## Exploratory analysis
+
+The [EDA notebook](Ocean_Microplastics_EDA.ipynb) preserves the original six sections and adds Sections 7?19. Install the supplemental [EDA requirements](requirements-eda.txt) and start the kernel from the project root. The [extension report](documentation/eda_extension_report.md) documents inputs, methods and checks. The [findings](documentation/global_pollution_findings.md) link to reproducible tables and charts.
+
+- [Global coverage and measurements explorer](figures/eda_extension/s10_global_ocean_explorer.html)
+- [Basin time series explorer](figures/eda_extension/s13_ocean_time_explorer.html)

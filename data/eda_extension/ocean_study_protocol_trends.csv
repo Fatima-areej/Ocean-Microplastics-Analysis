@@ -1,0 +1,104 @@
+ocean,ncei_accession_number,sampling_method,mesh_size_mm,depth_band,years,span,n,studies,slope_per_year,spearman,status
+Arctic Ocean,211009,Grab sample,0.00045,Shallow (>0–10 m),2,1,31,1,,,insufficient yearly support
+Arctic Ocean,259525,Manta net,0.33,Surface (0 m),1,0,5,1,,,insufficient yearly support
+Arctic Ocean,259526,Neuston net,0.2,Shallow (>0–10 m),1,0,48,1,,,insufficient yearly support
+Arctic Ocean,270539,CTD rosette sampler,0.25,Shallow (>0–10 m),1,0,7,1,,,insufficient yearly support
+Arctic Ocean,270539,CTD rosette sampler,0.25,Intermediate (>10–200 m),1,0,15,1,,,insufficient yearly support
+Arctic Ocean,270539,CTD rosette sampler,0.25,Deep (>200 m),1,0,26,1,,,insufficient yearly support
+Arctic Ocean,270539,Intake seawater pump,0.25,Shallow (>0–10 m),1,0,58,1,,,insufficient yearly support
+Arctic Ocean,276422,Manta net,0.33,Surface (0 m),6,8,61,1,-0.00037799999999999986,0.028571428571428574,descriptive slope
+Arctic Ocean,277532,Intake seawater pump,0.08,Shallow (>0–10 m),1,0,60,1,,,insufficient yearly support
+Arctic Ocean,314177,Manta net,0.333,Shallow (>0–10 m),1,0,21,1,,,insufficient yearly support
+Arctic Ocean,314179,Manta net,0.33,Shallow (>0–10 m),1,0,40,1,,,insufficient yearly support
+Atlantic Ocean,170967,Intake seawater pump,0.1,Shallow (>0–10 m),2,1,56,1,,,insufficient yearly support
+Atlantic Ocean,211007,Neuston net,0.335,Surface (0 m),22,22,6135,1,-0.0,-0.1535540551264738,descriptive slope
+Atlantic Ocean,211008,Neuston net,0.335,Surface (0 m),0,0,0,0,,,insufficient yearly support
+Atlantic Ocean,211009,Grab sample,0.00045,Shallow (>0–10 m),5,4,879,1,,,insufficient yearly support
+Atlantic Ocean,253140,Manta net,0.335,Surface (0 m),1,0,21,1,,,insufficient yearly support
+Atlantic Ocean,253447,Neuston net,0.2,Surface (0 m),2,1,46,1,,,insufficient yearly support
+Atlantic Ocean,253450,Neuston net,0.2,Surface (0 m),1,0,74,1,,,insufficient yearly support
+Atlantic Ocean,253923,Manta net,0.333,Surface (0 m),2,1,124,1,,,insufficient yearly support
+Atlantic Ocean,259524,Manta net,0.333,Surface (0 m),4,5,73,1,,,insufficient yearly support
+Atlantic Ocean,259692,Neuston net,0.335,Shallow (>0–10 m),7,6,398,1,0.001171,0.21428571428571433,descriptive slope
+Atlantic Ocean,260245,Manta net,0.333,Shallow (>0–10 m),3,2,108,1,,,insufficient yearly support
+Atlantic Ocean,270520,Manta net,0.333,Shallow (>0–10 m),1,0,33,1,,,insufficient yearly support
+Atlantic Ocean,270528,Manta net,0.1,Surface (0 m),2,1,23,1,,,insufficient yearly support
+Atlantic Ocean,270528,Manta net,0.2,Surface (0 m),1,0,12,1,,,insufficient yearly support
+Atlantic Ocean,270528,Manta net,0.33,Surface (0 m),2,1,36,1,,,insufficient yearly support
+Atlantic Ocean,270530,Manta net,0.333,Shallow (>0–10 m),1,0,124,1,,,insufficient yearly support
+Atlantic Ocean,270542,Intake seawater pump,0.25,Intermediate (>10–200 m),1,0,76,1,,,insufficient yearly support
+Atlantic Ocean,275966,Manta net,0.33,Surface (0 m),1,0,24,1,,,insufficient yearly support
+Atlantic Ocean,275968,Neuston net,0.33,Surface (0 m),3,3,220,1,,,insufficient yearly support
+Atlantic Ocean,276019,Manta net,0.3,Surface (0 m),1,0,10,1,,,insufficient yearly support
+Atlantic Ocean,276265,Manta net,0.333,Surface (0 m),1,0,36,1,,,insufficient yearly support
+Atlantic Ocean,276422,Manta net,0.33,Surface (0 m),14,13,894,1,-0.030702125,-0.5472527472527472,descriptive slope
+Atlantic Ocean,276482,Aluminum bucket,0.064,Surface (0 m),1,0,57,1,,,insufficient yearly support
+Atlantic Ocean,277995,Manta net,0.3,Surface (0 m),2,1,18,1,,,insufficient yearly support
+Atlantic Ocean,279322,Manta net,0.33,Surface (0 m),1,0,34,1,,,insufficient yearly support
+Atlantic Ocean,279323,Manta net,0.33,Surface (0 m),1,0,20,1,,,insufficient yearly support
+Atlantic Ocean,279324,Neuston net,0.335,Shallow (>0–10 m),2,1,36,1,,,insufficient yearly support
+Atlantic Ocean,284765,Manta net,0.335,Surface (0 m),1,0,32,1,,,insufficient yearly support
+Atlantic Ocean,285700,Plankton net,0.33,Shallow (>0–10 m),2,1,34,1,,,insufficient yearly support
+Atlantic Ocean,285700,Van Dorn sampler,0.0012,Shallow (>0–10 m),2,1,181,1,,,insufficient yearly support
+Atlantic Ocean,289355,Neuston net,0.08,Surface (0 m),0,0,0,0,,,insufficient yearly support
+Atlantic Ocean,291179,Glass jar,0.008,Surface (0 m),0,0,0,0,,,insufficient yearly support
+Atlantic Ocean,291179,Plankton net,0.1,Surface (0 m),0,0,0,0,,,insufficient yearly support
+Atlantic Ocean,291180,Plankton net,0.335,Shallow (>0–10 m),1,0,6,1,,,insufficient yearly support
+Atlantic Ocean,295115,Manta net,0.3,Surface (0 m),1,0,11,1,,,insufficient yearly support
+Atlantic Ocean,314176,Pump,0.0012,Shallow (>0–10 m),1,0,563,1,,,insufficient yearly support
+Atlantic Ocean,314180,Neuston net,0.2,Shallow (>0–10 m),1,0,39,1,,,insufficient yearly support
+Atlantic Ocean,314555,Plankton net,0.2,Shallow (>0–10 m),2,1,24,1,,,insufficient yearly support
+Atlantic Ocean,314556,Manta net,0.5,Shallow (>0–10 m),1,0,6,1,,,insufficient yearly support
+Atlantic Ocean,314557,Neuston net,0.3,Shallow (>0–10 m),2,1,14,1,,,insufficient yearly support
+Atlantic Ocean,314559,Plankton net,0.2,Shallow (>0–10 m),2,1,37,1,,,insufficient yearly support
+Indian Ocean,170967,Intake seawater pump,0.1,Shallow (>0–10 m),1,0,7,1,,,insufficient yearly support
+Indian Ocean,211009,Grab sample,0.00045,Shallow (>0–10 m),3,2,36,1,,,insufficient yearly support
+Indian Ocean,252260,Manta net,0.333,Surface (0 m),1,0,39,1,,,insufficient yearly support
+Indian Ocean,252260,Neuston net,0.335,Surface (0 m),1,0,30,1,,,insufficient yearly support
+Indian Ocean,253447,Neuston net,0.2,Surface (0 m),1,0,13,1,,,insufficient yearly support
+Indian Ocean,275967,AVANI net,0.335,Shallow (>0–10 m),1,0,18,1,,,insufficient yearly support
+Indian Ocean,275967,Manta net,0.335,Shallow (>0–10 m),1,0,18,1,,,insufficient yearly support
+Indian Ocean,275968,Neuston net,0.33,Surface (0 m),4,3,124,1,,,insufficient yearly support
+Indian Ocean,276422,Manta net,0.33,Surface (0 m),1,0,37,1,,,insufficient yearly support
+Indian Ocean,277997,Manta net,0.3,Shallow (>0–10 m),2,1,18,1,,,insufficient yearly support
+Indian Ocean,277998,Manta net,0.3,Shallow (>0–10 m),2,1,45,1,,,insufficient yearly support
+Indian Ocean,282701,Plankton net,0.048,Surface (0 m),1,0,72,1,,,insufficient yearly support
+Indian Ocean,295694,Manta net,0.3,Surface (0 m),1,0,6,1,,,insufficient yearly support
+Indian Ocean,295696,Stainless steel bucket,0.25,Surface (0 m),1,0,11,1,,,insufficient yearly support
+Indian Ocean,296746,Manta net,0.3,Shallow (>0–10 m),1,0,8,1,,,insufficient yearly support
+Indian Ocean,313391,Steel bucket,0.3,Shallow (>0–10 m),1,0,17,1,,,insufficient yearly support
+Indian Ocean,313392,Steel bucket,0.1,Shallow (>0–10 m),1,0,12,1,,,insufficient yearly support
+Indian Ocean,313393,Steel bucket,0.3,Shallow (>0–10 m),1,0,14,1,,,insufficient yearly support
+Pacific Ocean,170967,Intake seawater pump,0.1,Shallow (>0–10 m),1,0,24,1,,,insufficient yearly support
+Pacific Ocean,211008,Neuston net,0.335,Surface (0 m),12,11,2529,1,-0.0,0.4803844614152615,descriptive slope
+Pacific Ocean,211009,Grab sample,0.00045,Shallow (>0–10 m),5,4,427,1,,,insufficient yearly support
+Pacific Ocean,252260,Manta net,0.333,Surface (0 m),1,0,90,1,,,insufficient yearly support
+Pacific Ocean,252260,Neuston net,0.335,Surface (0 m),1,0,12,1,,,insufficient yearly support
+Pacific Ocean,253447,Neuston net,0.2,Surface (0 m),0,0,0,0,,,insufficient yearly support
+Pacific Ocean,253448,Manta net,0.333,Shallow (>0–10 m),6,23,190,1,0.007799999999999999,0.7714285714285715,descriptive slope
+Pacific Ocean,253448,Neuston net,0.333,Shallow (>0–10 m),2,1,44,1,,,insufficient yearly support
+Pacific Ocean,259525,Manta net,0.33,Surface (0 m),1,0,8,1,,,insufficient yearly support
+Pacific Ocean,271964,Surface water intake,0.075,Shallow (>0–10 m),0,0,0,0,,,insufficient yearly support
+Pacific Ocean,275967,AVANI net,0.335,Shallow (>0–10 m),1,0,18,1,,,insufficient yearly support
+Pacific Ocean,275967,Neuston net,0.3,Shallow (>0–10 m),1,0,34,1,,,insufficient yearly support
+Pacific Ocean,275968,Neuston net,0.33,Surface (0 m),5,5,333,1,-0.05707829999999999,-0.6,descriptive slope
+Pacific Ocean,276017,Manta net,0.333,Shallow (>0–10 m),1,0,48,1,,,insufficient yearly support
+Pacific Ocean,276018,Plankton net,0.15,Surface (0 m),1,0,40,1,,,insufficient yearly support
+Pacific Ocean,276020,Manta net,0.33,Surface (0 m),1,0,15,1,,,insufficient yearly support
+Pacific Ocean,276021,Manta net,0.33,Surface (0 m),1,0,18,1,,,insufficient yearly support
+Pacific Ocean,276263,Manta net,0.333,Surface (0 m),2,4,54,1,,,insufficient yearly support
+Pacific Ocean,276264,Manta net,0.333,Surface (0 m),3,4,618,1,,,insufficient yearly support
+Pacific Ocean,276264,Neuston net,0.333,Surface (0 m),1,0,45,1,,,insufficient yearly support
+Pacific Ocean,276266,Manta net,0.333,Shallow (>0–10 m),1,0,16,1,,,insufficient yearly support
+Pacific Ocean,276267,Stainless steel bucket,0.1,Surface (0 m),1,0,69,1,,,insufficient yearly support
+Pacific Ocean,276422,Manta net,0.33,Surface (0 m),4,3,141,1,,,insufficient yearly support
+Pacific Ocean,279321,Manta net,0.05,Surface (0 m),1,0,16,1,,,insufficient yearly support
+Pacific Ocean,279325,Neuston net,0.45,Surface (0 m),1,0,132,1,,,insufficient yearly support
+Pacific Ocean,280675,Stainless steel sampler,0.02,Surface (0 m),1,0,23,1,,,insufficient yearly support
+Pacific Ocean,280922,Plankton net,0.3,Surface (0 m),1,0,26,1,,,insufficient yearly support
+Pacific Ocean,294676,Niskin bottle,0.00045,Shallow (>0–10 m),1,0,81,1,,,insufficient yearly support
+Pacific Ocean,314178,Neuston net,0.505,Shallow (>0–10 m),2,1,270,1,,,insufficient yearly support
+Pacific Ocean,314558,Manta net,0.335,Shallow (>0–10 m),1,0,12,1,,,insufficient yearly support
+Southern Ocean,211009,Grab sample,0.00045,Shallow (>0–10 m),2,3,13,1,,,insufficient yearly support
+Southern Ocean,253447,Neuston net,0.2,Surface (0 m),1,0,10,1,,,insufficient yearly support
+Southern Ocean,275968,Neuston net,0.33,Surface (0 m),0,0,0,0,,,insufficient yearly support
