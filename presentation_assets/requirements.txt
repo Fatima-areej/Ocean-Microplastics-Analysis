@@ -1,0 +1,8 @@
+ï»¿pandas==2.3.3
+numpy==2.5.1
+matplotlib==3.11.1
+pyshp==3.1.11
+pyproj
+Pillow
+nbformat==5.10.4
+playwright

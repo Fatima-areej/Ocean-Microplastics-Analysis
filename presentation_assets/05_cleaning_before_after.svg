@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="504pt" viewBox="0 0 864 504" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T22:23:37.592486</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 504 
+L 864 504 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 34.56 175.68 
+L 265.0752 175.68 
+L 265.0752 146.88 
+L 34.56 146.88 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-weight: 700; font-size: 14px; font-family: 'Arial'; text-anchor: middle; fill: #142b45" x="149.8176" y="164.903047" transform="rotate(-0 149.8176 164.903047)">Attribute</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 265.0752 175.68 
+L 535.3344 175.68 
+L 535.3344 146.88 
+L 265.0752 146.88 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-weight: 700; font-size: 14px; font-family: 'Arial'; text-anchor: middle; fill: #142b45" x="400.2048" y="164.90291" transform="rotate(-0 400.2048 164.90291)">Before cleaning</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 535.3344 175.68 
+L 829.44 175.68 
+L 829.44 146.88 
+L 535.3344 146.88 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-weight: 700; font-size: 14px; font-family: 'Arial'; text-anchor: middle; fill: #142b45" x="682.3872" y="164.90291" transform="rotate(-0 682.3872 164.90291)">After cleaning</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 34.56 204.48 
+L 265.0752 204.48 
+L 265.0752 175.68 
+L 34.56 175.68 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #142b45" x="57.61152" y="193.70291" transform="rotate(-0 57.61152 193.70291)">Country</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 265.0752 204.48 
+L 535.3344 204.48 
+L 535.3344 175.68 
+L 265.0752 175.68 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #142b45" x="292.10112" y="193.703047" transform="rotate(-0 292.10112 193.703047)">USA</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 535.3344 204.48 
+L 829.44 204.48 
+L 829.44 175.68 
+L 535.3344 175.68 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #0072b2" x="564.74496" y="193.703047" transform="rotate(-0 564.74496 193.703047)">United States</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 34.56 233.28 
+L 265.0752 233.28 
+L 265.0752 204.48 
+L 34.56 204.48 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #142b45" x="57.61152" y="222.50291" transform="rotate(-0 57.61152 222.50291)">Country</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 265.0752 233.28 
+L 535.3344 233.28 
+L 535.3344 204.48 
+L 265.0752 204.48 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #142b45" x="292.10112" y="222.503047" transform="rotate(-0 292.10112 222.503047)">Columbia</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 535.3344 233.28 
+L 829.44 233.28 
+L 829.44 204.48 
+L 535.3344 204.48 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #0072b2" x="564.74496" y="222.503047" transform="rotate(-0 564.74496 222.503047)">Colombia</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 34.56 262.08 
+L 265.0752 262.08 
+L 265.0752 233.28 
+L 34.56 233.28 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #142b45" x="57.61152" y="251.30291" transform="rotate(-0 57.61152 251.30291)">Country</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 265.0752 262.08 
+L 535.3344 262.08 
+L 535.3344 233.28 
+L 265.0752 233.28 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #142b45" x="292.10112" y="251.303047" transform="rotate(-0 292.10112 251.303047)">Guatamala</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 535.3344 262.08 
+L 829.44 262.08 
+L 829.44 233.28 
+L 535.3344 233.28 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #0072b2" x="564.74496" y="251.303047" transform="rotate(-0 564.74496 251.303047)">Guatemala</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 34.56 290.88 
+L 265.0752 290.88 
+L 265.0752 262.08 
+L 34.56 262.08 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #142b45" x="57.61152" y="280.103047" transform="rotate(-0 57.61152 280.103047)">Unit label</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 265.0752 290.88 
+L 535.3344 290.88 
+L 535.3344 262.08 
+L 265.0752 262.08 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #142b45" x="292.10112" y="280.103047" transform="rotate(-0 292.10112 280.103047)">pieces/10 mins</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 535.3344 290.88 
+L 829.44 290.88 
+L 829.44 262.08 
+L 535.3344 262.08 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #0072b2" x="564.74496" y="280.103047" transform="rotate(-0 564.74496 280.103047)">pieces/10 min</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 34.56 319.68 
+L 265.0752 319.68 
+L 265.0752 290.88 
+L 34.56 290.88 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #142b45" x="57.61152" y="308.903047" transform="rotate(-0 57.61152 308.903047)">Collection duration</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 265.0752 319.68 
+L 535.3344 319.68 
+L 535.3344 290.88 
+L 265.0752 290.88 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #142b45" x="292.10112" y="308.903047" transform="rotate(-0 292.10112 308.903047)">0 minutes</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 535.3344 319.68 
+L 829.44 319.68 
+L 829.44 290.88 
+L 535.3344 290.88 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #0072b2" x="564.74496" y="308.90291" transform="rotate(-0 564.74496 308.90291)">Missing</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 34.56 348.48 
+L 265.0752 348.48 
+L 265.0752 319.68 
+L 34.56 319.68 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #142b45" x="57.61152" y="337.70291" transform="rotate(-0 57.61152 337.70291)">Class (measured zero)</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 265.0752 348.48 
+L 535.3344 348.48 
+L 535.3344 319.68 
+L 265.0752 319.68 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #142b45" x="292.10112" y="337.70291" transform="rotate(-0 292.10112 337.70291)">Very High</text>
+    </g>
+    <g id="patch_22">
+     <path d="M 535.3344 348.48 
+L 829.44 348.48 
+L 829.44 319.68 
+L 535.3344 319.68 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #0072b2" x="564.74496" y="337.70291" transform="rotate(-0 564.74496 337.70291)">Very Low</text>
+    </g>
+    <g id="patch_23">
+     <path d="M 34.56 377.28 
+L 265.0752 377.28 
+L 265.0752 348.48 
+L 34.56 348.48 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #142b45" x="57.61152" y="366.507012" transform="rotate(-0 57.61152 366.507012)">Ocean</text>
+    </g>
+    <g id="patch_24">
+     <path d="M 265.0752 377.28 
+L 535.3344 377.28 
+L 535.3344 348.48 
+L 265.0752 348.48 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #142b45" x="292.10112" y="366.503047" transform="rotate(-0 292.10112 366.503047)">Blank</text>
+    </g>
+    <g id="patch_25">
+     <path d="M 535.3344 377.28 
+L 829.44 377.28 
+L 829.44 348.48 
+L 535.3344 348.48 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: start; fill: #0072b2" x="564.74496" y="366.507012" transform="rotate(-0 564.74496 366.507012)">Atlantic Ocean</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_25">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'Arial'; text-anchor: start; fill: #142b45" x="47.52" y="41.944629" transform="rotate(-0 47.52 41.944629)">Verified examples of cleaning</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #475569" x="47.52" y="489.505781" transform="rotate(-0 47.52 489.505781)">Source: NOAA NCEI project exports. Examples: duration 0259486-0002825; class 0308031-0000061; ocean 0259486-0005185.</text>
+  </g>
+ </g>
+</svg>

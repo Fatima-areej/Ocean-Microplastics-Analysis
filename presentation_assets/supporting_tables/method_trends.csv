@@ -1,0 +1,17 @@
+period_start,size,median,studies,method
+1985,338.0,0.00432,1.0,Neuston net
+1990,1607.0,0.0027,1.0,Neuston net
+1995,1911.0,0.00432,1.0,Neuston net
+2000,2179.0,0.002076,2.0,Neuston net
+2005,2276.0,0.00216,4.0,Neuston net
+2010,1711.0,0.019063,8.0,Neuston net
+2015,498.0,0.009341499999999999,7.0,Neuston net
+2020,39.0,,1.0,Neuston net
+1985,23.0,,1.0,Manta net
+1990,,,,Manta net
+1995,5.0,,1.0,Manta net
+2000,6.0,,1.0,Manta net
+2005,128.0,1.9460000000000002,1.0,Manta net
+2010,716.0,0.38172649999999997,12.0,Manta net
+2015,1540.0,0.4838195,22.0,Manta net
+2020,784.0,0.2240545,9.0,Manta net
