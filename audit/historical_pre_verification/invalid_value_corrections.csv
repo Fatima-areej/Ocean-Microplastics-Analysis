@@ -1,7 +1,0 @@
-sample_id,field,original_value,reason,corrected_value
-0259486-0002825,collecting_time_min,0,nonpositive_duration_mesh_or_count,
-0259486-0002946,collecting_time_min,0,nonpositive_duration_mesh_or_count,
-0259486-0002947,collecting_time_min,0,nonpositive_duration_mesh_or_count,
-0259486-0003613,collecting_time_min,0,nonpositive_duration_mesh_or_count,
-0259486-0004200,collecting_time_min,0,nonpositive_duration_mesh_or_count,
-0259486-0004657,collecting_time_min,0,nonpositive_duration_mesh_or_count,

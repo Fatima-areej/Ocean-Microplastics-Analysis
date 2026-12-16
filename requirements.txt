@@ -1,13 +1,11 @@
-pandas==2.3.3
-numpy==2.5.1
-matplotlib==3.11.1
-nbformat==5.10.4
-nbclient==0.11.0
-ipykernel==7.3.0
-notebook==7.6.1
-pyshp==3.1.11
-shapely==2.2.0
-
-# optional authoritative metadata refresh
-requests==2.34.2
-beautifulsoup4==4.15.0
+# Tested with Python 3.12
+pandas>=2.2,<3
+numpy>=2.0
+matplotlib>=3.10
+scipy>=1.14
+scikit-learn>=1.5
+plotly>=6.1
+kaleido>=1.0
+pyshp>=2.3
+pillow>=11
+notebook>=7.2

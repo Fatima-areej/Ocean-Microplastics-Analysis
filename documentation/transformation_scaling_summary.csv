@@ -1,5 +1,0 @@
-setting,target_column,log_column,n_scaled,raw_skew,log1p_skew,std_mean,std_scale,robust_median,robust_iqr
-Ocean water,microplastics_measurement,log1p_microplastics_measurement,16987,91.7762,4.7911,0.393556,1.133438,0.010742,0.162422
-Nurdle Patrol,standardized_nurdle_amount,log1p_standardized_nurdle_amount,10615,52.2634,0.3508,2.310319,1.693273,2.397895,2.917771
-Ocean sediment,microplastics_measurement,log1p_microplastics_measurement,580,19.2938,-0.0514,3.852026,2.140034,3.983886,2.836456
-Beach,microplastics_measurement,log1p_microplastics_measurement,406,14.6809,-0.2274,5.129428,3.779366,6.125052,8.071219

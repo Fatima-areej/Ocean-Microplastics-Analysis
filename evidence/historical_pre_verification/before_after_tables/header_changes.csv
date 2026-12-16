@@ -1,9 +1,0 @@
-before,after
-Unique ID,sample_id
-Sample Date,sample_date
-Latitude (degree),latitude
-Longitude (degree),longitude
-Ocean,ocean
-Region,region
-Subregion,subregion
-Country,country

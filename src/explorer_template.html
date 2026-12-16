@@ -1,0 +1,92 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__TITLE__</title><style>
+body{font:16px system-ui;color:#16313d;background:#fff;margin:2em auto;max-width:1150px;padding:0 1em}
+label{display:inline-block;margin:0 1em .8em 0} select{display:block;font:inherit;max-width:17em;padding:.35em}
+#chart{min-height:520px} small{display:block;max-width:85ch} :focus-visible{outline:3px solid #0072b2}
+[hidden]{display:none}
+</style><h1>__TITLE__</h1>
+<p id="instructions">Filter observations by setting, ocean, method and year.</p>
+<label>Setting<select id="setting"></select></label><label>Ocean<select id="ocean"></select></label>
+<label>Method<select id="method"></select></label><label>Region<select id="region"></select></label><label>Study<select id="study"></select></label><label>From year<select id="first"></select></label>
+<label>Through year<select id="last"></select></label><label id="metricLabel">Metric<select id="metric"></select></label>
+<label id="weightLabel">Weighting<select id="weight"><option>Observation</option><option>Equal study</option></select></label><p id="summary" aria-live="polite"></p><div id="chart" aria-label="Filtered microplastics chart"></div>
+<small>Data: NOAA NCEI Marine Microplastics. Every map square covers the same area. Samples were taken with different
+tools, so differences between places or years are not always differences in pollution. Concentration maps use a log scale.
+The time view leaves out samples with uncertain dates and shows years with fewer than five samples as gaps.</small>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script><script>
+const data=__DATA__, byId=id=>document.getElementById(id);
+const setOptions=(id,items,selected)=>{byId(id).replaceChildren(...items.map(v=>new Option(v,v)));
+ if(items.includes(selected))byId(id).value=selected;};
+setOptions('setting',Object.keys(data.records),'Ocean water');
+setOptions('metric',['Observations','Median concentration','Study count'],'Observations');
+byId('metricLabel').hidden=data.temporal;
+byId('weightLabel').hidden=!data.temporal;
+byId('instructions').textContent+=data.temporal
+ ? ' The time series shows annual medians for years with five or more observations.'
+ : ' The map shows sampled cells. Blank areas have no displayed evidence.';
+function filters(){
+ const r=data.records[byId('setting').value], sorted=i=>[...new Set(r.map(d=>d[i]))].sort();
+ for(const [id,i] of [['ocean',0],['method',1]])setOptions(id,['All',...sorted(i)],byId(id).value);
+ setOptions('study',['All',...sorted(5)],'All');setOptions('region',['All',...sorted(7)],'All');
+ const years=sorted(2).map(String);
+ setOptions('first',years,years[0]);setOptions('last',years,years.at(-1));draw();
+}
+function draw(){
+ const setting=byId('setting').value, ocean=byId('ocean').value, method=byId('method').value;
+ const first=+byId('first').value,last=+byId('last').value, metric=byId('metric').value, groups=new Map();
+ let n=0, studies=new Set();
+ for(const [o,m,y,x,s,k,v,region] of data.records[setting]){
+  if((byId('region').value!=='All'&&region!==byId('region').value)||(byId('study').value!=='All'&&String(k)!==byId('study').value)||(ocean!=='All'&&o!==ocean)||(method!=='All'&&m!==method)||y<first||y>last)continue;
+  const key=data.temporal?y:s*72+x;
+  if(!groups.has(key))groups.set(key,{values:[],studies:new Set(),min:y,max:y,methods:new Set(),byStudy:new Map()});
+  const g=groups.get(key);g.values.push(v);if(!g.byStudy.has(k))g.byStudy.set(k,[]);g.byStudy.get(k).push(v);g.studies.add(k);g.methods.add(m);
+  g.min=Math.min(g.min,y);g.max=Math.max(g.max,y);n++;studies.add(k);
+ }
+ const q=(v,f)=>{const p=(v.length-1)*f,i=Math.floor(p);return v[i]+(v[Math.ceil(p)]-v[i])*(p-i);};
+ const x=[],y=[],c=[],lo=[],hi=[],hover=[];
+ const keys=data.temporal?Array.from({length:Math.max(0,last-first+1)},(_,i)=>first+i):groups.keys();
+ for(const key of keys){
+  const g=groups.get(key);
+  if(data.temporal&&(!g||g.values.length<5)){x.push(key);y.push(null);lo.push(null);hi.push(null);hover.push('Insufficient observations');continue;}
+  g.observationN=g.values.length;if(byId('weight').value==='Equal study'){g.values=[...g.byStudy.values()].map(v=>q(v.sort((a,b)=>a-b),.5));}g.values.sort((a,b)=>a-b);const median=q(g.values,.5);
+  const parts=[g.observationN+' observations',g.studies.size+' studies',g.min+' to '+g.max,
+               'Median '+median.toPrecision(4)+' '+data.units[setting],
+               'Middle half '+q(g.values,.25).toPrecision(3)+' to '+q(g.values,.75).toPrecision(3),
+               'Top tenth above '+q(g.values,.90).toPrecision(3),[...g.methods].join(', ')];
+  if(data.temporal){x.push(key);y.push(median);lo.push(q(g.values,.25));hi.push(q(g.values,.75));}
+  else{x.push((key%72+.5)*5-180);y.push(Math.asin((Math.floor(key/72)+.5)/12-1)*180/Math.PI);
+       c.push(metric==='Median concentration'?Math.log10(1+median):metric==='Study count'?g.studies.size:g.values.length);}
+  hover.push(parts.join('<br>'));
+ }
+ byId('summary').textContent=n.toLocaleString()+' observations from '+studies.size+' data packages, '+data.units[setting];
+ const layout={margin:{t:55,l:95,r:70,b:70},height:560,paper_bgcolor:'#fff',plot_bgcolor:'#fff',
+               title:{text:setting+', '+(ocean==='All'?'All oceans':ocean)}};
+ const series={x,y,text:hover,hovertemplate:'%{text}<extra></extra>',name:'Median'};
+ if(data.temporal){
+  layout.xaxis={title:{text:'Year'},dtick:last-first<12?1:5,automargin:true};
+  layout.yaxis={title:{text:data.units[setting]},rangemode:'nonnegative',automargin:true};
+  const bands=[];
+  for(let start=0;start<x.length;){
+   if(y[start]===null){start++;continue;}
+   let end=start+1;
+   while(end<x.length&&y[end]!==null)end++;
+   const years=x.slice(start,end), lower=lo.slice(start,end), upper=hi.slice(start,end);
+   bands.push({x:years,y:lower,mode:'lines',line:{width:0},showlegend:false,hoverinfo:'skip'},
+    {x:years,y:upper,mode:'lines',line:{width:0},fill:'tonexty',fillcolor:'rgba(0,114,178,.16)',
+     name:'Middle 50%',legendgroup:'spread',showlegend:bands.length===0,hoverinfo:'skip'});
+   start=end;
+  }
+  Plotly.react('chart',[...bands,{...series,mode:'lines+markers',connectgaps:false,
+   line:{color:'#0072b2'}}],layout,{responsive:true});
+ }else{
+  layout.xaxis={title:{text:'Longitude (°)'},range:[-180,180],automargin:true};
+  layout.yaxis={title:{text:'Latitude (°)'},range:[-90,90],automargin:true};
+  Plotly.react('chart',[{x:data.x,y:data.y,mode:'lines',line:{color:'#abb8be',width:1},hoverinfo:'skip',showlegend:false},
+   {...series,mode:'markers',showlegend:false,marker:{symbol:'square',size:9,color:c,colorscale:'Cividis',showscale:true,
+      colorbar:{title:{text:metric==='Median concentration'?'log₁₀(1 + median)':metric}}}}],layout,{responsive:true});
+ }
+}
+for(const id of ['ocean','method','region','study','first','last','metric','weight'])byId(id).onchange=draw;
+byId('setting').onchange=filters;filters();
+</script></html>

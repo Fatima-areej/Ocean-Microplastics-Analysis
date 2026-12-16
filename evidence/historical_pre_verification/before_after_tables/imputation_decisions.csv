@@ -1,7 +1,0 @@
-sample_id,field,source_index,estimate,method,donor_count,group_spread,eligible,reason,original_value,final_value,decision
-0259486-0002825,collecting_time_min,17386,10.0,study_protocol_median,4346,729.0,False,donor spread exceeds design-parameter tolerance,0,,"candidate estimate rejected; invalid source duration cleared, not imputed"
-0259486-0002946,collecting_time_min,17543,10.0,study_protocol_median,4346,729.0,False,donor spread exceeds design-parameter tolerance,0,,"candidate estimate rejected; invalid source duration cleared, not imputed"
-0259486-0002947,collecting_time_min,17549,10.0,study_protocol_median,4346,729.0,False,donor spread exceeds design-parameter tolerance,0,,"candidate estimate rejected; invalid source duration cleared, not imputed"
-0259486-0003613,collecting_time_min,18269,10.0,study_protocol_median,4346,729.0,False,donor spread exceeds design-parameter tolerance,0,,"candidate estimate rejected; invalid source duration cleared, not imputed"
-0259486-0004200,collecting_time_min,18910,10.0,study_protocol_median,6263,839.0,False,donor spread exceeds design-parameter tolerance,0,,"candidate estimate rejected; invalid source duration cleared, not imputed"
-0259486-0004657,collecting_time_min,19585,10.0,study_protocol_median,4346,729.0,False,donor spread exceeds design-parameter tolerance,0,,"candidate estimate rejected; invalid source duration cleared, not imputed"
